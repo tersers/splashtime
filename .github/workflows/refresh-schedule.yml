@@ -1,0 +1,79 @@
+# Fetches every pool's swim lessons once a day. When anything changed, it
+# deploys the site and commits src/data/schedule.json to main.
+#
+# Deploying needs two repository secrets (Settings → Secrets and variables →
+# Actions). Without them the workflow still commits new data, and you deploy by
+# hand with `pnpm pages:deploy`.
+#   CLOUDFLARE_API_TOKEN   an API token with "Cloudflare Pages: Edit"
+#   CLOUDFLARE_ACCOUNT_ID  the account that owns the `splashtime` Pages project
+#
+# A failed run (a booking site down, or a class name src/data/levels.ts doesn't
+# know) changes nothing, and GitHub emails you about it.
+
+name: Refresh schedule
+
+on:
+  schedule:
+    # 13:17 UTC: early morning in Victoria. Off the hour, when GitHub's
+    # scheduler is least likely to delay or drop the run.
+    - cron: '17 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-schedule
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: pnpm/action-setup@v4 # reads the version from package.json's packageManager
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .node-version
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Fetch schedules
+        run: pnpm ingest
+
+      - name: Check for changes
+        id: diff
+        run: |
+          if git diff --quiet -- src/data/schedule.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No schedule changes."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git diff --stat -- src/data/schedule.json
+          fi
+
+      - name: Test
+        if: steps.diff.outputs.changed == 'true'
+        run: pnpm test
+
+      # Deploy before committing: if the deploy fails, nothing is committed, so
+      # tomorrow's run sees the same change and tries again.
+      - name: Build and deploy
+        if: steps.diff.outputs.changed == 'true' && env.CLOUDFLARE_API_TOKEN != ''
+        run: pnpm pages:deploy
+
+      - name: Commit
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add src/data/schedule.json
+          git commit -m 'Refresh swim schedule'
+          git push

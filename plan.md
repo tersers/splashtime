@@ -47,7 +47,7 @@ Users should be able to select the classes, one per qualifying child (selecting 
 
 ## Data source
 
-We're going to load this in from programming PDFs provided by the pools, or scraped. This step isn't as important, we can figure it out later. Until then, the app uses real Greater Victoria pool names with a mock schedule, and shows a "sample data" banner. Data is validated at build time. The data model is as follows:
+Lesson times are fetched at build time from each pool's booking site (PerfectMind, Active Communities, Intelligenz) by `pnpm ingest`, and committed as `src/data/schedule.json`. Terms are configured in `src/data/terms.ts`; a pool with no classes posted for the chosen term is greyed out in the pool list, with the date its schedule is expected when known. Data is validated at build time. The data model is as follows:
 
 ### Pool
 

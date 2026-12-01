@@ -39,6 +39,7 @@ export function validateCatalog(c: Catalog): string[] {
   const poolIds = unique('pool', c.pools.map((p) => p.id));
   const sessionIds = unique('session', c.sessions.map((s) => s.id));
   const categoryIds = unique('category', c.categories.map((x) => x.id));
+  const levelOrder = unique('level', c.levelOrder);
   unique('program', c.programs.map((p) => p.id));
 
   for (const p of c.pools) {
@@ -49,20 +50,36 @@ export function validateCatalog(c: Catalog): string[] {
     if (!isHttpsUrl(p.website)) err(`Pool ${p.id}: website must be an https URL`);
   }
 
-  const termNames = new Map<string, string>();
+  const validDateTime = (s: string) => DATETIME.test(s) && validDate(s.slice(0, 10));
+
+  const termsById = new Map(c.terms.map((t) => [t.id, t]));
+  unique('term', c.terms.map((t) => t.id));
+  for (const [i, t] of c.terms.entries()) {
+    if (!t.name) err(`Term ${t.id}: missing name`);
+    if (!validDate(t.startDate) || !validDate(t.endDate)) err(`Term ${t.id}: invalid start or end date`);
+    else if (t.startDate > t.endDate) err(`Term ${t.id}: starts after it ends`);
+    if (i > 0 && t.startDate < c.terms[i - 1].startDate) err(`Term ${t.id}: terms must be listed oldest first`);
+    for (const [poolId, info] of Object.entries(t.pools ?? {})) {
+      if (!poolIds.has(poolId)) err(`Term ${t.id}: unknown pool ${poolId}`);
+      if (info.expectedPosting !== undefined && !validDate(info.expectedPosting)) err(`Term ${t.id}, ${poolId}: expectedPosting must be YYYY-MM-DD`);
+      if (info.registrationOpens !== undefined && !validDateTime(info.registrationOpens)) {
+        err(`Term ${t.id}, ${poolId}: registrationOpens must be YYYY-MM-DDTHH:MM`);
+      }
+    }
+  }
+
   const sessionsById = new Map(c.sessions.map((s) => [s.id, s]));
   for (const s of c.sessions) {
     if (!poolIds.has(s.poolId)) err(`Session ${s.id}: unknown pool ${s.poolId}`);
     if (!s.termId || !s.termName || !s.name) err(`Session ${s.id}: missing term id, term name or name`);
-    const known = termNames.get(s.termId);
-    if (known && known !== s.termName) err(`Term ${s.termId} has two names: "${known}" and "${s.termName}"`);
-    termNames.set(s.termId, s.termName);
+    const term = termsById.get(s.termId);
+    if (!term) err(`Session ${s.id}: term ${s.termId} isn't in terms.ts`);
+    else if (term.name !== s.termName) err(`Session ${s.id}: term name "${s.termName}" doesn't match terms.ts ("${term.name}")`);
     if (!validDate(s.startDate) || !validDate(s.endDate)) err(`Session ${s.id}: invalid start or end date`);
     else if (s.startDate > s.endDate) err(`Session ${s.id}: starts after it ends`);
-    if (!DATETIME.test(s.registrationOpens) || !validDate(s.registrationOpens.slice(0, 10))) {
-      err(`Session ${s.id}: registrationOpens must be YYYY-MM-DDTHH:MM`);
-    } else if (s.registrationOpens.slice(0, 10) > s.startDate) {
-      err(`Session ${s.id}: registration opens after the session starts`);
+    if (s.registrationOpens !== undefined) {
+      if (!validDateTime(s.registrationOpens)) err(`Session ${s.id}: registrationOpens must be YYYY-MM-DDTHH:MM`);
+      else if (s.registrationOpens.slice(0, 10) > s.endDate) err(`Session ${s.id}: registration opens after the session ends`);
     }
     if (!isHttpsUrl(s.registrationUrl)) err(`Session ${s.id}: registration URL must be https`);
   }
@@ -80,11 +97,13 @@ export function validateCatalog(c: Catalog): string[] {
     orders.add(cat.order);
   }
 
+  const closedPools = new Set(c.pools.filter((p) => p.closed).map((p) => p.id));
   for (const p of c.programs) {
     const where = `Program ${p.id} (${p.name})`;
     if (!p.name) err(`${where}: missing name`);
     if (!poolIds.has(p.poolId)) err(`${where}: unknown pool ${p.poolId}`);
     if (!categoryIds.has(p.categoryId)) err(`${where}: unknown category ${p.categoryId}`);
+    if (closedPools.has(p.poolId)) err(`${where}: pool ${p.poolId} is closed`);
     const session = sessionsById.get(p.sessionId);
     if (!sessionIds.has(p.sessionId) || !session) err(`${where}: unknown session ${p.sessionId}`);
     else if (session.poolId !== p.poolId) err(`${where}: session ${p.sessionId} belongs to another pool`);
@@ -103,6 +122,16 @@ export function validateCatalog(c: Catalog): string[] {
     }
     if (p.registrationUrl !== undefined && !isHttpsUrl(p.registrationUrl)) err(`${where}: registration URL must be https`);
     if (p.price !== undefined && !(p.price >= 0)) err(`${where}: price must be non-negative`);
+    if (p.levels !== undefined) {
+      if (p.levels.length === 0) err(`${where}: levels is empty`);
+      for (const l of p.levels) if (!levelOrder.has(l)) err(`${where}: level "${l}" isn't in levelOrder`);
+    }
+    if (p.startDate !== undefined || p.endDate !== undefined) {
+      if (!p.startDate || !p.endDate || !validDate(p.startDate) || !validDate(p.endDate)) err(`${where}: needs a valid start and end date`);
+      else if (p.startDate > p.endDate) err(`${where}: starts after it ends`);
+      else if (session && (p.startDate < session.startDate || p.endDate > session.endDate)) err(`${where}: runs outside its session`);
+    }
+    if (p.classCount !== undefined && !(Number.isInteger(p.classCount) && p.classCount > 0)) err(`${where}: classCount must be a positive whole number`);
   }
 
   return errors;

@@ -2,7 +2,8 @@ import type { Pool } from '../types.ts';
 
 /**
  * Real Greater Victoria public pools. Coordinates are approximate and stored
- * here so the app never has to look anything up at runtime.
+ * here so the app never has to look anything up at runtime. Where each pool
+ * publishes its lessons lives in scripts/ingest/sources.ts.
  */
 export const pools: Pool[] = [
   {
@@ -22,15 +23,6 @@ export const pools: Pool[] = [
     lat: 48.4842,
     lng: -123.3138,
     website: 'https://www.saanich.ca/',
-  },
-  {
-    id: 'crystal',
-    name: 'Crystal Pool & Fitness Centre',
-    shortName: 'Crystal Pool',
-    address: '2275 Quadra St, Victoria, BC',
-    lat: 48.4366,
-    lng: -123.3602,
-    website: 'https://www.victoria.ca/',
   },
   {
     id: 'oak-bay',

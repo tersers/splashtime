@@ -1,0 +1,9 @@
+{
+  // Node-side scripts: type-checked separately so Node's types stay out of the app.
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2024"],
+    "types": ["node"]
+  },
+  "include": ["."]
+}

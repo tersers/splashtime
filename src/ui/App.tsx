@@ -8,6 +8,7 @@ import {
   deriveKid,
   listTerms,
   parentCountNeeded,
+  poolAvailability,
   type CalItem,
 } from '../logic/model';
 import { paintRange } from '../logic/availability';
@@ -19,7 +20,6 @@ import { Summary } from './Summary';
 
 const idx = new CatalogIndex(catalog);
 const terms = listTerms(catalog);
-const allPoolIds = new Set(catalog.pools.map((p) => p.id));
 const ALL_DAYS: Weekday[] = [0, 1, 2, 3, 4, 5, 6];
 
 export function App() {
@@ -42,13 +42,19 @@ export function App() {
 
   const termId = terms.some((t) => t.id === state.termId) ? state.termId : defaultTermId(terms, today);
   const term = terms.find((t) => t.id === termId);
-  const selectedPools = useMemo(() => new Set(state.selectedPoolIds), [state.selectedPoolIds]);
+  const poolStatus = useMemo(() => new Map(catalog.pools.map((p) => [p.id, poolAvailability(catalog, term, p.id)])), [term]);
+  const postedPools = useMemo(() => new Set(catalog.pools.filter((p) => poolStatus.get(p.id)?.posted).map((p) => p.id)), [poolStatus]);
+  // Picks at pools that haven't posted this term stay saved but don't count until they do.
+  const selectedPools = useMemo(
+    () => new Set(state.selectedPoolIds.filter((id) => postedPools.has(id))),
+    [state.selectedPoolIds, postedPools],
+  );
 
   const kids = useMemo(() => {
-    // With no pools picked yet, use every pool so the age questions can still be answered.
-    const candidates = idx.programsFor(termId, selectedPools.size > 0 ? selectedPools : allPoolIds);
+    // With no pools picked yet, use every posted pool so the age questions can still be answered.
+    const candidates = idx.programsFor(termId, selectedPools.size > 0 ? selectedPools : postedPools);
     return state.children.map((c, i) => deriveKid(c, i, candidates, idx));
-  }, [state.children, termId, selectedPools]);
+  }, [state.children, termId, selectedPools, postedPools]);
 
   const countParents = parentCountNeeded(kids, selectedPools.size);
 
@@ -128,6 +134,7 @@ export function App() {
             state={state}
             set={set}
             pools={catalog.pools}
+            poolStatus={poolStatus}
             kids={kids}
             today={today}
             countParents={countParents}

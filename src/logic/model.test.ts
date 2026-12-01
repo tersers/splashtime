@@ -37,9 +37,9 @@ describe('ages', () => {
 });
 
 describe('eligibility', () => {
-  const tot = prog({ name: 'Parent & Tot 3', categoryId: 'tot', level: 'Parent & Tot 3', ageMinMonths: 24, ageMaxMonths: 30, start: '09:30', days: [1] });
-  const pre1 = prog({ name: 'Preschool 1', level: 'Preschool 1', ageMinMonths: 24, ageMaxMonths: 72, start: '10:00', days: [1] });
-  const pre3 = prog({ name: 'Preschool 3', level: 'Preschool 3', ageMinMonths: 36, ageMaxMonths: 72, start: '10:30', days: [1] });
+  const tot = prog({ name: 'Parent & Tot 3', categoryId: 'tot', levels: ['Parent & Tot 3'], ageMinMonths: 24, ageMaxMonths: 30, start: '09:30', days: [1] });
+  const pre1 = prog({ name: 'Preschool 1', levels: ['Preschool 1'], ageMinMonths: 24, ageMaxMonths: 72, start: '10:00', days: [1] });
+  const pre3 = prog({ name: 'Preschool 3', levels: ['Preschool 3'], ageMinMonths: 36, ageMaxMonths: 72, start: '10:30', days: [1] });
   const all = [tot, pre1, pre3];
 
   it('uses age on the session start date, not today', () => {

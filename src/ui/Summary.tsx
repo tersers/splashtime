@@ -26,7 +26,8 @@ export function Summary({
           const g = item.group;
           const kidName = item.kid.displayName;
           const url = g.program.registrationUrl ?? g.session.registrationUrl;
-          const classes = countOccurrences(g.session.startDate, g.session.endDate, g.days);
+          const classes = g.program.classCount ?? countOccurrences(g.startDate, g.endDate, g.days);
+          const opens = g.session.registrationOpens;
           const codes = g.sections.map((s) => s.courseCode).filter(Boolean);
           const base = `${slug(kidName)}-${slug(g.program.name)}`;
           return (
@@ -58,7 +59,7 @@ export function Summary({
                   {formatDays(g.days)} {formatRange(g.start, g.end)}
                   <br />
                   <span class="muted">
-                    {formatDate(g.session.startDate, false)} – {formatDate(g.session.endDate)} · {classes} classes
+                    {formatDate(g.startDate, false)} – {formatDate(g.endDate)} · {classes} classes
                   </span>
                 </dd>
                 {g.parentInWater && (
@@ -81,20 +82,26 @@ export function Summary({
                 )}
                 <dt>Registration</dt>
                 <dd>
-                  <strong>Opens {formatLocalDateTime(g.session.registrationOpens)}</strong>
+                  {opens ? (
+                    <strong>Opens {formatLocalDateTime(opens)}</strong>
+                  ) : (
+                    <span class="muted">The pool hasn't said when it opens. Check its site.</span>
+                  )}
                 </dd>
               </dl>
               <div class="pick-actions">
                 <a class="btn btn-primary" href={url} target="_blank" rel="noopener noreferrer">
                   Register ↗
                 </a>
-                <button
-                  type="button"
-                  class="btn"
-                  onClick={() => downloadIcs(`register-${base}.ics`, registrationReminderIcs(g, kidName))}
-                >
-                  ⏰ Registration reminder (.ics)
-                </button>
+                {opens && (
+                  <button
+                    type="button"
+                    class="btn"
+                    onClick={() => downloadIcs(`register-${base}.ics`, registrationReminderIcs(g, kidName))}
+                  >
+                    ⏰ Registration reminder (.ics)
+                  </button>
+                )}
                 <button
                   type="button"
                   class="btn"

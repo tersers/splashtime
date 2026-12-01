@@ -7,10 +7,11 @@ import type {
   Program,
   ProgramCategory,
   Session,
+  TermConfig,
   Weekday,
 } from '../types';
 import { minParents } from './availability';
-import { parseTime } from './time';
+import { formatDate, parseTime } from './time';
 
 export interface ClassGroup {
   /** Identifies identical parallel sections: same pool, session, class, days and time. */
@@ -20,6 +21,9 @@ export interface ClassGroup {
   pool: Pool;
   session: Session;
   category: ProgramCategory;
+  /** First and last class (the program's own dates, else the session's). */
+  startDate: DateString;
+  endDate: DateString;
   days: Weekday[];
   start: number;
   end: number;
@@ -57,11 +61,13 @@ export interface CalItem {
   selected: boolean;
 }
 
-export interface Term {
-  id: string;
-  name: string;
-  startDate: DateString;
-  endDate: DateString;
+export type Term = TermConfig;
+
+/** Whether a pool can be picked in a term, and why not. */
+export interface PoolAvailability {
+  posted: boolean;
+  /** Shown on a pool that can't be picked: "Closed for good…", "Schedule expected Sat, Dec 5". */
+  note?: string;
 }
 
 // ---------------------------------------------------------------------------
@@ -85,17 +91,23 @@ export function birthFromAge(years: number, months: number, today: DateString): 
   return { year: Math.floor(total / 12), month: (total % 12) + 1 };
 }
 
+/** The terms in the picker, from src/data/terms.ts. */
 export function listTerms(catalog: Catalog): Term[] {
-  const map = new Map<string, Term>();
-  for (const s of catalog.sessions) {
-    const t = map.get(s.termId);
-    if (!t) map.set(s.termId, { id: s.termId, name: s.termName, startDate: s.startDate, endDate: s.endDate });
-    else {
-      if (s.startDate < t.startDate) t.startDate = s.startDate;
-      if (s.endDate > t.endDate) t.endDate = s.endDate;
-    }
-  }
-  return [...map.values()].sort((a, b) => a.startDate.localeCompare(b.startDate));
+  return catalog.terms;
+}
+
+/**
+ * A pool is posted for a term once its booking site lists classes for it. Until
+ * then it's greyed out, with the date it's due if terms.ts knows it.
+ */
+export function poolAvailability(catalog: Catalog, term: Term | undefined, poolId: string): PoolAvailability {
+  const pool = catalog.pools.find((p) => p.id === poolId);
+  if (pool?.closed) return { posted: false, note: pool.closed };
+  if (!term) return { posted: false, note: 'No schedule' };
+  const session = catalog.sessions.find((s) => s.poolId === poolId && s.termId === term.id);
+  if (session && catalog.programs.some((p) => p.sessionId === session.id)) return { posted: true };
+  const expected = term.pools?.[poolId]?.expectedPosting;
+  return { posted: false, note: expected ? `${term.name} schedule expected ${formatDate(expected, false)}` : `${term.name} schedule not posted yet` };
 }
 
 /** The first term that hasn't ended yet, else the latest. */
@@ -103,8 +115,14 @@ export function defaultTermId(terms: Term[], today: DateString): string | null {
   return (terms.find((t) => t.endDate >= today) ?? terms[terms.length - 1])?.id ?? null;
 }
 
-function compareLevels(a: string, b: string): number {
-  return a.localeCompare(b, undefined, { numeric: true });
+function compareLevels(order: readonly string[]) {
+  return (a: string, b: string) => {
+    const ia = order.indexOf(a);
+    const ib = order.indexOf(b);
+    if (ia >= 0 && ib >= 0) return ia - ib;
+    if (ia >= 0 || ib >= 0) return ia >= 0 ? -1 : 1;
+    return a.localeCompare(b, undefined, { numeric: true });
+  };
 }
 
 // ---------------------------------------------------------------------------
@@ -139,7 +157,7 @@ export class CatalogIndex {
 }
 
 export function groupKey(p: Program): string {
-  return [p.poolId, p.sessionId, p.name, [...p.days].sort().join(''), p.start, p.durationMin].join('|');
+  return [p.poolId, p.sessionId, p.name, [...p.days].sort().join(''), p.start, p.durationMin, p.startDate ?? '', p.endDate ?? ''].join('|');
 }
 
 export function groupSections(programs: Program[], idx: CatalogIndex): ClassGroup[] {
@@ -152,13 +170,16 @@ export function groupSections(programs: Program[], idx: CatalogIndex): ClassGrou
       continue;
     }
     const start = parseTime(p.start);
+    const session = idx.session(p);
     map.set(key, {
       key,
       program: p,
       sections: [p],
       pool: idx.pools.get(p.poolId)!,
-      session: idx.session(p),
+      session,
       category: idx.category(p),
+      startDate: p.startDate ?? session.startDate,
+      endDate: p.endDate ?? session.endDate,
       days: [...p.days].sort() as Weekday[],
       start,
       end: start + p.durationMin,
@@ -189,9 +210,9 @@ export function deriveKid(child: Child, index: number, candidates: Program[], id
   const chosenIds = new Set(chosen.map((c) => c.id));
   const inCategory = eligible.filter((p) => chosenIds.has(p.categoryId));
 
-  const levelOptions = [...new Set(inCategory.map((p) => p.level).filter((l): l is string => !!l))].sort(compareLevels);
+  const levelOptions = [...new Set(inCategory.flatMap((p) => p.levels ?? []))].sort(compareLevels(idx.catalog.levelOrder));
   const levelActive = levelOptions.length > 1 && child.level !== null && levelOptions.includes(child.level);
-  const shown = levelActive ? inCategory.filter((p) => p.level === child.level) : inCategory;
+  const shown = levelActive ? inCategory.filter((p) => p.levels?.includes(child.level!)) : inCategory;
 
   return { child, index, displayName, hasAge, categoryOptions, levelOptions, groups: groupSections(shown, idx) };
 }
@@ -212,7 +233,7 @@ function sharedDays(a: ClassGroup, b: ClassGroup): Weekday[] {
   return a.days.filter((d) => b.days.includes(d));
 }
 
-function datesOverlap(a: Session, b: Session): boolean {
+function datesOverlap(a: { startDate: DateString; endDate: DateString }, b: { startDate: DateString; endDate: DateString }): boolean {
   return a.startDate <= b.endDate && b.startDate <= a.endDate;
 }
 
@@ -276,7 +297,7 @@ export function isCompatible(
   countParents: boolean,
 ): boolean {
   for (const d of g.days) {
-    const concurrent = selected.filter((s) => s.days.includes(d) && overlaps(s, g) && datesOverlap(s.session, g.session));
+    const concurrent = selected.filter((s) => s.days.includes(d) && overlaps(s, g) && datesOverlap(s, g));
     if (concurrent.length === 0) continue;
     const points = new Set<number>([g.start]);
     for (const s of concurrent) {

@@ -2,7 +2,6 @@ import type { Catalog, Child, Program, Weekday } from '../types';
 import { CatalogIndex, groupSections, type ClassGroup } from './model';
 
 export const testCatalog: Catalog = {
-  isSample: true,
   pools: [
     { id: 'a', name: 'Pool A', shortName: 'A', address: '1 A St', lat: 48.43, lng: -123.36, website: 'https://a.example' },
     { id: 'b', name: 'Pool B', shortName: 'B', address: '2 B St', lat: 48.45, lng: -123.4, website: 'https://b.example' },
@@ -16,6 +15,8 @@ export const testCatalog: Catalog = {
     { id: 'pre', name: 'Preschool', order: 1, parentInWater: false },
   ],
   programs: [],
+  terms: [{ id: 'w', name: 'Winter', startDate: '2027-01-04', endDate: '2027-03-14' }],
+  levelOrder: ['Parent & Tot 3', 'Preschool 1', 'Preschool 2', 'Preschool 3', 'Swimmer 1', 'Swimmer 2'],
 };
 
 export const idx = new CatalogIndex(testCatalog);

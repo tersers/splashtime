@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks';
 import type { Child, Pool } from '../types';
-import type { KidInfo } from '../logic/model';
+import type { KidInfo, PoolAvailability } from '../logic/model';
 import { ageInMonths, birthFromAge } from '../logic/model';
 import { distanceKm, lookupPostalCode } from '../logic/geo';
 import { KID_COLORS, newChild, type AppState } from '../state';
@@ -11,6 +11,8 @@ interface Props {
   state: AppState;
   set: Setter;
   pools: Pool[];
+  /** Pools that haven't posted the chosen term's schedule can't be picked. */
+  poolStatus: Map<string, PoolAvailability>;
   kids: KidInfo[];
   today: string;
   countParents: boolean;
@@ -132,12 +134,13 @@ function SortByDistance({ state, set }: Pick<Props, 'state' | 'set'>) {
   );
 }
 
-function PoolsSection({ state, set, pools }: Props) {
+function PoolsSection({ state, set, pools, poolStatus }: Props) {
   const loc = state.location;
   const list = pools
     .map((p) => ({ pool: p, km: loc ? distanceKm(loc, p) : null }))
     .sort((a, b) => (a.km !== null && b.km !== null ? a.km - b.km : a.pool.name.localeCompare(b.pool.name)));
   const selected = new Set(state.selectedPoolIds);
+  const posted = (id: string) => poolStatus.get(id)?.posted ?? false;
   const toggle = (id: string, on: boolean) =>
     set((s) => ({
       selectedPoolIds: on ? [...s.selectedPoolIds, id] : s.selectedPoolIds.filter((x) => x !== id),
@@ -150,7 +153,13 @@ function PoolsSection({ state, set, pools }: Props) {
       </h2>
       <SortByDistance state={state} set={set} />
       <div class="row-links">
-        <button type="button" class="link" onClick={() => set(() => ({ selectedPoolIds: pools.map((p) => p.id) }))}>
+        <button
+          type="button"
+          class="link"
+          onClick={() =>
+            set((s) => ({ selectedPoolIds: [...new Set([...s.selectedPoolIds, ...pools.filter((p) => posted(p.id)).map((p) => p.id)])] }))
+          }
+        >
           Select all
         </button>
         <button type="button" class="link" onClick={() => set(() => ({ selectedPoolIds: [] }))}>
@@ -158,20 +167,36 @@ function PoolsSection({ state, set, pools }: Props) {
         </button>
       </div>
       <ul class="pool-list">
-        {list.map(({ pool, km }) => (
-          <li key={pool.id}>
-            <label class="check pool">
-              <input type="checkbox" checked={selected.has(pool.id)} onChange={(e) => toggle(pool.id, e.currentTarget.checked)} />
-              <span>
-                <span class="pool-name">{pool.name}</span>
-                <span class="pool-meta">
-                  {km !== null && <strong>{km < 10 ? km.toFixed(1) : Math.round(km)} km · </strong>}
-                  {pool.address}
+        {list.map(({ pool, km }) => {
+          const status = poolStatus.get(pool.id);
+          const open = status?.posted ?? false;
+          const noteId = `pool-note-${pool.id}`;
+          return (
+            <li key={pool.id}>
+              <label class={`check pool ${open ? '' : 'unposted'}`}>
+                <input
+                  type="checkbox"
+                  checked={open && selected.has(pool.id)}
+                  disabled={!open}
+                  aria-describedby={open ? undefined : noteId}
+                  onChange={(e) => toggle(pool.id, e.currentTarget.checked)}
+                />
+                <span>
+                  <span class="pool-name">{pool.name}</span>
+                  <span class="pool-meta">
+                    {km !== null && <strong>{km < 10 ? km.toFixed(1) : Math.round(km)} km · </strong>}
+                    {pool.address}
+                  </span>
+                  {!open && status?.note && (
+                    <span class="pool-note" id={noteId}>
+                      {status.note}
+                    </span>
+                  )}
                 </span>
-              </span>
-            </label>
-          </li>
-        ))}
+              </label>
+            </li>
+          );
+        })}
       </ul>
     </section>
   );

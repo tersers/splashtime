@@ -1,14 +1,16 @@
-import type { Catalog } from '../types.ts';
+import type { Catalog, Program, Session } from '../types.ts';
 import { categories } from './categories.ts';
-import { buildMockSchedule } from './mockSchedule.ts';
+import { levelOrder } from './levels.ts';
 import { pools } from './pools.ts';
+import schedule from './schedule.json' with { type: 'json' };
+import { terms } from './terms.ts';
 
-const { sessions, programs } = buildMockSchedule();
-
+/** Classes fetched from the pools' booking sites by `pnpm ingest`. */
 export const catalog: Catalog = {
   pools,
-  sessions,
+  sessions: schedule.sessions as Session[],
   categories,
-  programs,
-  isSample: true,
+  programs: schedule.programs as Program[],
+  terms,
+  levelOrder,
 };

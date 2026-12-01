@@ -74,9 +74,9 @@ function courseCodes(g: ClassGroup): string {
   return g.sections.map((s) => s.courseCode).filter(Boolean).join(', ');
 }
 
-/** First date on or after the session start that falls on one of the class days. */
+/** First date on or after the class's start that falls on one of its days. */
 export function firstClassDate(g: ClassGroup): string {
-  let d = g.session.startDate;
+  let d = g.startDate;
   for (let i = 0; i < 7 && !g.days.includes(weekdayOf(d)); i++) d = addDays(d, 1);
   return d;
 }
@@ -84,7 +84,7 @@ export function firstClassDate(g: ClassGroup): string {
 export function classScheduleIcs(g: ClassGroup, kidName: string, now = new Date()): string {
   const first = firstClassDate(g);
   // UNTIL must be UTC when DTSTART has a TZID; the morning after the last day (UTC) covers PST and PDT.
-  const until = `${addDays(g.session.endDate, 1).replace(/-/g, '')}T075959Z`;
+  const until = `${addDays(g.endDate, 1).replace(/-/g, '')}T075959Z`;
   const codes = courseCodes(g);
   const description = [
     `${g.program.name} for ${kidName} at ${g.pool.name}.`,
@@ -112,8 +112,11 @@ export function classScheduleIcs(g: ClassGroup, kidName: string, now = new Date(
   ]);
 }
 
+/** Needs `g.session.registrationOpens`; callers only offer the reminder when it's known. */
 export function registrationReminderIcs(g: ClassGroup, kidName: string, now = new Date()): string {
-  const [date, time] = g.session.registrationOpens.split('T');
+  const opens = g.session.registrationOpens;
+  if (!opens) throw new Error(`No registration date for ${g.session.id}`);
+  const [date, time] = opens.split('T');
   const [h, m] = time.split(':').map(Number);
   const start = h * 60 + m;
   const codes = courseCodes(g);

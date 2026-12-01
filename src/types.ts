@@ -17,6 +17,8 @@ export interface Pool {
   lat: number;
   lng: number;
   website: string;
+  /** Set when the pool no longer runs lessons, e.g. "Closed for good in September 2026". */
+  closed?: string;
 }
 
 /** A season of programs at one pool (e.g. Winter 2027 at Oak Bay). */
@@ -29,7 +31,8 @@ export interface Session {
   name: string;
   startDate: DateString;
   endDate: DateString;
-  registrationOpens: LocalDateTimeString;
+  /** Unknown when the booking site doesn't publish it and terms.ts doesn't say. */
+  registrationOpens?: LocalDateTimeString;
   registrationUrl: string;
 }
 
@@ -47,7 +50,11 @@ export interface Program {
   poolId: string;
   sessionId: string;
   categoryId: string;
-  level?: string;
+  /**
+   * Skill levels the class covers, for the level filter. Usually one; a combined
+   * class (e.g. "Sea Lion & Narwhal") lists each.
+   */
+  levels?: string[];
   /** Inclusive lower bound, in months. */
   ageMinMonths: number;
   /** Exclusive upper bound, in months (e.g. "up to 2.5 years" = 30). */
@@ -62,6 +69,11 @@ export interface Program {
   courseCode?: string;
   /** CAD, for the whole course. */
   price?: number;
+  /** First and last class; default to the session's. Some classes start mid-term. */
+  startDate?: DateString;
+  endDate?: DateString;
+  /** Number of classes, when the booking site says (it skips holidays). */
+  classCount?: number;
 }
 
 export interface Catalog {
@@ -69,8 +81,33 @@ export interface Catalog {
   sessions: Session[];
   categories: ProgramCategory[];
   programs: Program[];
-  /** True while the schedule is mock data. */
-  isSample: boolean;
+  /** Terms offered in the term picker, oldest first. */
+  terms: TermConfig[];
+  /** Level names in teaching order, for sorting the level filter. */
+  levelOrder: string[];
+}
+
+/** One season in the term picker (src/data/terms.ts). */
+export interface TermConfig {
+  /** e.g. `winter-2027`. */
+  id: string;
+  /** e.g. "Winter 2027". */
+  name: string;
+  /**
+   * The term's span, shown beside the picker. A class belongs to the term when
+   * its first class falls between a week before `startDate` and `endDate`.
+   */
+  startDate: DateString;
+  endDate: DateString;
+  /** Per-pool facts the booking sites don't publish. Keyed by pool id. */
+  pools?: Record<string, PoolTermInfo>;
+}
+
+export interface PoolTermInfo {
+  /** When the pool says this term's schedule goes online, if it hasn't yet. */
+  expectedPosting?: DateString;
+  /** When registration opens, for booking sites that don't publish it. */
+  registrationOpens?: LocalDateTimeString;
 }
 
 export type CategoryPreference = 'younger' | 'older' | null;

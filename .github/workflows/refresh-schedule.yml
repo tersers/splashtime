@@ -1,11 +1,6 @@
-# Fetches every pool's swim lessons once a day. When anything changed, it
-# deploys the site and commits src/data/schedule.json to main.
-#
-# Deploying needs two repository secrets (Settings → Secrets and variables →
-# Actions). Without them the workflow still commits new data, and you deploy by
-# hand with `pnpm pages:deploy`.
-#   CLOUDFLARE_API_TOKEN   an API token with "Cloudflare Pages: Edit"
-#   CLOUDFLARE_ACCOUNT_ID  the account that owns the `splashtime` Pages project
+# Fetches every pool's swim lessons once a day and commits
+# src/data/schedule.json to main when anything changed. Cloudflare Pages builds
+# and deploys from main, so that commit is all it takes.
 #
 # A failed run (a booking site down, or a class name src/data/levels.ts doesn't
 # know) changes nothing, and GitHub emails you about it.
@@ -30,9 +25,6 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    env:
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
       - uses: actions/checkout@v5
 
@@ -62,12 +54,6 @@ jobs:
       - name: Test
         if: steps.diff.outputs.changed == 'true'
         run: pnpm test
-
-      # Deploy before committing: if the deploy fails, nothing is committed, so
-      # tomorrow's run sees the same change and tries again.
-      - name: Build and deploy
-        if: steps.diff.outputs.changed == 'true' && env.CLOUDFLARE_API_TOKEN != ''
-        run: pnpm pages:deploy
 
       - name: Commit
         if: steps.diff.outputs.changed == 'true'

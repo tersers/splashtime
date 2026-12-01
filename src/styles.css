@@ -96,10 +96,11 @@ p {
   border-color: transparent;
   color: var(--primary);
 }
-.btn.icon {
+/* Square icon-only button. (Not ".icon": that class is for the SVG inside.) */
+.btn-icon {
   width: 36px;
   padding: 0;
-  font-size: 20px;
+  font-size: 16px;
 }
 
 .link {

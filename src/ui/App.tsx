@@ -194,11 +194,15 @@ export function App() {
             </div>
             {state.view !== 'week' && (
               <div class="nav">
-                <button type="button" class="btn icon" aria-label="Previous day" onClick={() => shift(-1)}>
-                  ‹
+                <button type="button" class="btn btn-icon" aria-label="Previous day" onClick={() => shift(-1)}>
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M10 3 L5 8 L10 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
                 </button>
-                <button type="button" class="btn icon" aria-label="Next day" onClick={() => shift(1)}>
-                  ›
+                <button type="button" class="btn btn-icon" aria-label="Next day" onClick={() => shift(1)}>
+                  <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M6 3 L11 8 L6 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
                 </button>
               </div>
             )}

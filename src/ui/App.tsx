@@ -26,6 +26,14 @@ export function App() {
   const [state, setState] = useState<AppState>(loadState);
   const [paintMode, setPaintMode] = useState(false);
   const [drawerOpen, setDrawerOpen] = useState(false);
+  /** Wide screens only: the details panel is hidden to give the calendar room. */
+  const [panelCollapsed, setPanelCollapsed] = useState(false);
+  const narrow = useMediaQuery(NARROW);
+  /** Show or hide the panel on wide screens, keeping focus on the control that replaces the one clicked. */
+  const setPanel = (open: boolean) => {
+    setPanelCollapsed(!open);
+    requestAnimationFrame(() => document.getElementById(open ? 'panel-hide' : 'panel-rail')?.focus());
+  };
   const today = todayString();
 
   const set = useCallback((fn: (s: AppState) => Partial<AppState>) => setState((s) => ({ ...s, ...fn(s) })), []);
@@ -85,7 +93,7 @@ export function App() {
   const shift = (by: number) => set((s) => ({ viewStart: (s.viewStart + by + 7) % 7 }));
 
   return (
-    <div class={`app ${drawerOpen ? 'drawer-open' : ''} ${setupDone ? '' : 'setup-pending'}`}>
+    <div class={`app ${drawerOpen ? 'drawer-open' : ''} ${panelCollapsed ? 'panel-collapsed' : ''} ${setupDone ? '' : 'setup-pending'}`}>
       <header class="topbar">
         <button type="button" class="btn menu-btn" aria-expanded={drawerOpen} aria-controls="panel" onClick={() => setDrawerOpen(!drawerOpen)}>
           ☰ <span>Your details</span>
@@ -95,17 +103,25 @@ export function App() {
         </h1>
         <p class="tagline">Swim lessons that fit your family, across Greater Victoria.</p>
       </header>
-      {catalog.isSample && (
-        <div class="banner" role="note">
-          <strong>Sample data.</strong> Pool names and locations are real, but the lesson schedule is made up for now.
-          Always check with the pool before registering.
-        </div>
-      )}
       <div class="layout">
         <aside id="panel" class="panel" aria-label="Your details">
           <div class="panel-close">
             <button type="button" class="btn" onClick={() => setDrawerOpen(false)}>
               Show calendar
+            </button>
+          </div>
+          <div class="panel-head">
+            <h2>Your details</h2>
+            <button
+              type="button"
+              id="panel-hide"
+              class="btn btn-quiet"
+              aria-expanded="true"
+              aria-controls="panel"
+              aria-label="Hide your details"
+              onClick={() => setPanel(false)}
+            >
+              <span aria-hidden="true">«</span> Hide
             </button>
           </div>
           <SidePanel
@@ -126,6 +142,24 @@ export function App() {
             }}
           />
         </aside>
+        {panelCollapsed && (
+          <button
+            type="button"
+            id="panel-rail"
+            class="panel-rail"
+            aria-expanded="false"
+            aria-controls="panel"
+            aria-label="Show your details"
+            onClick={() => setPanel(true)}
+          >
+            <span class="panel-rail-icon" aria-hidden="true">
+              »
+            </span>
+            <span class="panel-rail-label" aria-hidden="true">
+              Your details
+            </span>
+          </button>
+        )}
         {drawerOpen && <div class="backdrop" onClick={() => setDrawerOpen(false)} />}
         <main class="main">
           <div class="toolbar">
@@ -237,7 +271,8 @@ export function App() {
             emptyMessage={emptyMessage}
             setup={setupDone ? null : setup}
             onGoToQuestion={(which) => {
-              if (matchMedia(NARROW).matches) setDrawerOpen(true);
+              if (narrow) setDrawerOpen(true);
+              else setPanelCollapsed(false);
               requestAnimationFrame(() => goToQuestion(which));
             }}
           />
@@ -305,4 +340,16 @@ function goToQuestion(which: SetupQuestion) {
   card.classList.remove('flash');
   void card.offsetWidth; // restart the animation on repeat clicks
   card.classList.add('flash');
+}
+
+function useMediaQuery(query: string) {
+  const [matches, setMatches] = useState(() => matchMedia(query).matches);
+  useEffect(() => {
+    const mq = matchMedia(query);
+    const update = () => setMatches(mq.matches);
+    update();
+    mq.addEventListener('change', update);
+    return () => mq.removeEventListener('change', update);
+  }, [query]);
+  return matches;
 }

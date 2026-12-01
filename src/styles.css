@@ -223,16 +223,24 @@ p {
   color: var(--muted);
   font-size: 14px;
 }
+/* Opens the details drawer on narrow screens; wide screens use .panel-head and .panel-rail. */
 .menu-btn {
   display: none;
 }
-
-.banner {
-  padding: 8px 20px;
-  background: #fef7e0;
-  border-bottom: 1px solid #f9e2a0;
-  font-size: 13px;
-  color: #5c4400;
+@media (min-width: 901px) {
+  .panel-collapsed .layout {
+    grid-template-columns: 40px minmax(0, 1fr);
+  }
+  .panel-collapsed .panel {
+    display: none;
+  }
+  /* With the panel hidden, the setup card can't point "on the left". */
+  .panel-collapsed .setup .wide-only {
+    display: none;
+  }
+  .panel-collapsed .setup .narrow-only {
+    display: inline;
+  }
 }
 
 .layout {
@@ -246,7 +254,7 @@ p {
   background: var(--panel-bg);
   border-right: 3px solid var(--line);
   overflow-y: auto;
-  max-height: calc(100vh - 90px);
+  max-height: calc(100vh - 52px); /* the top bar's height */
   position: sticky;
   top: 0;
 }
@@ -258,6 +266,57 @@ p {
 }
 .panel-close {
   display: none;
+}
+.panel-head {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 8px 8px 16px;
+  background: var(--panel-bg);
+  border-bottom: 1px solid var(--line-soft);
+}
+.panel-head h2 {
+  font-size: 15px;
+  font-weight: 600;
+}
+.panel-head .btn {
+  min-height: 30px;
+  padding: 4px 10px;
+  font-size: 13px;
+}
+/* What's left of the panel when it's hidden; click anywhere on it to bring the panel back. */
+.panel-rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border: 0;
+  border-right: 3px solid var(--line);
+  background: var(--panel-bg);
+  color: var(--primary);
+  font: inherit;
+  cursor: pointer;
+}
+.panel-rail:hover {
+  background: #eef3fc;
+}
+.panel-rail:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: -2px;
+}
+.panel-rail-icon {
+  font-size: 18px;
+  line-height: 1;
+}
+.panel-rail-label {
+  writing-mode: vertical-rl;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
 }
 
 .card {
@@ -856,6 +915,10 @@ legend {
   }
   .menu-btn {
     display: inline-flex;
+  }
+  .panel-head,
+  .panel-rail {
+    display: none;
   }
   .tagline {
     display: none;

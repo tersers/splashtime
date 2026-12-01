@@ -43,8 +43,11 @@ interface Props {
   emptyMessage: string | null;
   /** What's been answered so far, or null once the calendar can show classes. */
   setup: { pools: boolean; ages: boolean } | null;
-  onOpenDetails: () => void;
+  /** Bring a setup question into view (opening the drawer on narrow screens). */
+  onGoToQuestion: (which: SetupQuestion) => void;
 }
+
+export type SetupQuestion = 'pools' | 'ages';
 
 interface Box {
   start: number;
@@ -253,7 +256,7 @@ export function Calendar(props: Props) {
           </div>
         </div>
       </div>
-      {props.setup && !paintMode && <SetupPrompt setup={props.setup} onOpenDetails={props.onOpenDetails} />}
+      {props.setup && !paintMode && <SetupPrompt setup={props.setup} onGoTo={props.onGoToQuestion} />}
       {props.emptyMessage && !paintMode && (
         <div class="cal-empty" role="status">
           {props.emptyMessage}
@@ -263,33 +266,40 @@ export function Calendar(props: Props) {
   );
 }
 
-function SetupPrompt({ setup, onOpenDetails }: { setup: { pools: boolean; ages: boolean }; onOpenDetails: () => void }) {
-  const steps = [
-    { done: setup.pools, label: 'Pick the pools that work for you' },
-    { done: setup.ages, label: "Enter your swimmers' ages" },
+function SetupPrompt({ setup, onGoTo }: { setup: { pools: boolean; ages: boolean }; onGoTo: (which: SetupQuestion) => void }) {
+  const steps: { key: SetupQuestion; done: boolean; label: string }[] = [
+    { key: 'pools', done: setup.pools, label: 'Pick the pools that work for you' },
+    { key: 'ages', done: setup.ages, label: "Enter your swimmers' ages" },
   ];
+  const next = steps.find((s) => !s.done)!;
   return (
     <div class="setup" role="status">
-      <svg class="setup-arrow" viewBox="0 0 64 40" aria-hidden="true">
-        <path d="M60 30 C 44 34, 24 30, 10 14" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" />
-        <path d="M6 26 L 9 12 L 22 16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-      </svg>
       <div class="setup-card">
         <p class="setup-title">Answer these questions first</p>
+        <p class="hint wide-only">
+          They're <span class="step">1</span> and <span class="step">2</span> on the left.
+        </p>
         <ul class="setup-steps">
           {steps.map((s) => (
-            <li class={s.done ? 'done' : ''} key={s.label}>
+            <li class={s.done ? 'done' : ''} key={s.key}>
               <span class="setup-check" aria-hidden="true">
                 {s.done ? '✓' : ''}
               </span>
-              {s.label}
+              {s.done ? (
+                s.label
+              ) : (
+                <button type="button" class="link setup-step" onClick={() => onGoTo(s.key)}>
+                  {s.label}
+                </button>
+              )}
               <span class="sr-only">{s.done ? ' (done)' : ' (to do)'}</span>
             </li>
           ))}
         </ul>
         <p class="hint">Then the classes that fit show up here.</p>
-        <button type="button" class="btn btn-primary setup-open" onClick={onOpenDetails}>
-          Open your details
+        <button type="button" class="btn btn-primary setup-open" onClick={() => onGoTo(next.key)}>
+          <span class="narrow-only">Open your details</span>
+          <span class="wide-only">{next.key === 'pools' ? 'Start with pools' : 'Enter ages'}</span>
         </button>
       </div>
     </div>

@@ -13,7 +13,7 @@ import {
 import { paintRange } from '../logic/availability';
 import { formatDate, todayString } from '../logic/time';
 import { forgetEverything, loadState, persistState, type AppState, type ViewMode } from '../state';
-import { Calendar, OUTLINE_LABEL, OutlineIcon } from './Calendar';
+import { Calendar, OUTLINE_LABEL, OutlineIcon, type SetupQuestion } from './Calendar';
 import { SidePanel } from './SidePanel';
 import { Summary } from './Summary';
 
@@ -85,7 +85,7 @@ export function App() {
   const shift = (by: number) => set((s) => ({ viewStart: (s.viewStart + by + 7) % 7 }));
 
   return (
-    <div class={`app ${drawerOpen ? 'drawer-open' : ''}`}>
+    <div class={`app ${drawerOpen ? 'drawer-open' : ''} ${setupDone ? '' : 'setup-pending'}`}>
       <header class="topbar">
         <button type="button" class="btn menu-btn" aria-expanded={drawerOpen} aria-controls="panel" onClick={() => setDrawerOpen(!drawerOpen)}>
           ☰ <span>Your details</span>
@@ -115,8 +115,6 @@ export function App() {
             kids={kids}
             today={today}
             countParents={countParents}
-            needsPools={!setup.pools}
-            needsAges={kids.some((k) => !k.hasAge)}
             paintMode={paintMode}
             onPaintMode={(on) => {
               setPaintMode(on);
@@ -238,7 +236,10 @@ export function App() {
             onSelect={onSelect}
             emptyMessage={emptyMessage}
             setup={setupDone ? null : setup}
-            onOpenDetails={() => setDrawerOpen(true)}
+            onGoToQuestion={(which) => {
+              if (matchMedia(NARROW).matches) setDrawerOpen(true);
+              requestAnimationFrame(() => goToQuestion(which));
+            }}
           />
           <Summary
             selected={selected}
@@ -288,4 +289,20 @@ function Legend({ kids, multiKid }: { kids: ReturnType<typeof deriveKid>[]; mult
       </li>
     </ul>
   );
+}
+
+/** Matches the drawer breakpoint in styles.css. */
+const NARROW = '(max-width: 900px)';
+
+/** Scroll a setup question's card into view, focus its first unanswered control, and flash it. */
+function goToQuestion(which: SetupQuestion) {
+  const card = document.getElementById(`q-${which}`);
+  if (!card) return;
+  const smooth = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  card.scrollIntoView({ block: 'nearest', behavior: smooth ? 'smooth' : 'auto' });
+  const target = card.querySelector<HTMLElement>(which === 'pools' ? 'input[type=checkbox]' : '[data-needs-age]');
+  target?.focus({ preventScroll: true });
+  card.classList.remove('flash');
+  void card.offsetWidth; // restart the animation on repeat clicks
+  card.classList.add('flash');
 }

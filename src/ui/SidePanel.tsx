@@ -14,8 +14,6 @@ interface Props {
   kids: KidInfo[];
   today: string;
   countParents: boolean;
-  needsPools: boolean;
-  needsAges: boolean;
   paintMode: boolean;
   onPaintMode: (on: boolean) => void;
   onForget: () => void;
@@ -25,7 +23,6 @@ export function SidePanel(props: Props) {
   return (
     <div class="panel-inner">
       <PrivacyCard {...props} />
-      <LocationSection {...props} />
       <PoolsSection {...props} />
       <KidsSection {...props} />
       <AvailabilitySection {...props} />
@@ -66,7 +63,8 @@ function PrivacyCard({ state, set, onForget }: Props) {
   );
 }
 
-function LocationSection({ state, set }: Props) {
+/** Optional: sorts the pool list by distance. Lives inside the pools question. */
+function SortByDistance({ state, set }: Pick<Props, 'state' | 'set'>) {
   const [message, setMessage] = useState<string | null>(null);
   const [locating, setLocating] = useState(false);
 
@@ -100,11 +98,10 @@ function LocationSection({ state, set }: Props) {
   };
 
   return (
-    <section class="card">
-      <h2>
-        <span class="step">1</span> Where are you?
-      </h2>
-      <p class="hint">Used only to sort pools by distance, right here in your browser.</p>
+    <div class="sort-near">
+      <p class="hint">
+        <strong>Closest first?</strong> Optional. Your location stays in this browser.
+      </p>
       <button type="button" class="btn" onClick={useGeolocation} disabled={locating}>
         {locating ? 'Locating…' : '📍 Use my location'}
       </button>
@@ -115,7 +112,7 @@ function LocationSection({ state, set }: Props) {
         <input
           id="postal"
           class="input"
-          placeholder="or postal code, e.g. V8R 1A1"
+          placeholder="or postal code"
           autocomplete="postal-code"
           value={state.postalInput}
           maxLength={8}
@@ -131,15 +128,11 @@ function LocationSection({ state, set }: Props) {
         </p>
       )}
       {state.location && !message && <p class="ok">Sorting pools by distance from {state.location.label}.</p>}
-    </section>
+    </div>
   );
 }
 
-function NeededChip() {
-  return <span class="needed">Needed</span>;
-}
-
-function PoolsSection({ state, set, pools, needsPools }: Props) {
+function PoolsSection({ state, set, pools }: Props) {
   const loc = state.location;
   const list = pools
     .map((p) => ({ pool: p, km: loc ? distanceKm(loc, p) : null }))
@@ -151,11 +144,11 @@ function PoolsSection({ state, set, pools, needsPools }: Props) {
     }));
 
   return (
-    <section class={`card ${needsPools ? 'needs-answer' : ''}`}>
+    <section id="q-pools" class="card">
       <h2>
-        <span class="step">2</span> Which pools work for you?
-        {needsPools && <NeededChip />}
+        <span class="step">1</span> Which pools work for you?
       </h2>
+      <SortByDistance state={state} set={set} />
       <div class="row-links">
         <button type="button" class="link" onClick={() => set(() => ({ selectedPoolIds: pools.map((p) => p.id) }))}>
           Select all
@@ -184,7 +177,7 @@ function PoolsSection({ state, set, pools, needsPools }: Props) {
   );
 }
 
-function KidsSection({ state, set, kids, today, needsAges }: Props) {
+function KidsSection({ state, set, kids, today }: Props) {
   const setCount = (n: number) =>
     set((s) => {
       const count = Math.max(1, Math.min(KID_COLORS.length, n));
@@ -196,10 +189,9 @@ function KidsSection({ state, set, kids, today, needsAges }: Props) {
     });
 
   return (
-    <section class={`card ${needsAges ? 'needs-answer' : ''}`}>
+    <section id="q-ages" class="card">
       <h2>
-        <span class="step">3</span> Your swimmers
-        {needsAges && <NeededChip />}
+        <span class="step">2</span> Your swimmers
       </h2>
       <div class="row">
         <label for="kid-count">How many kids?</label>
@@ -265,6 +257,7 @@ function KidCard({ kid, set, today, usedColors }: { kid: KidInfo; set: Setter; t
         <select
           class="input"
           aria-label="Years"
+          data-needs-age={kid.hasAge ? undefined : ''}
           value={years}
           onChange={(e) => setAge(Number(e.currentTarget.value), Number(months || 0))}
         >
@@ -365,7 +358,7 @@ function AvailabilitySection({ state, set, countParents, paintMode, onPaintMode 
   return (
     <section class="card">
       <h2>
-        <span class="step">4</span> When can you go?
+        <span class="step">3</span> When can you go?
       </h2>
       <p class="hint">
         {painted

@@ -400,6 +400,7 @@ p {
   gap: 2px;
 }
 .check.pool {
+  display: flex; /* full-width row, so the hover highlight spans the card */
   align-items: flex-start;
   padding: 6px 4px;
   border-radius: 6px;

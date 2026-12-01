@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "splashtime-preview", "runtimeExecutable": "pnpm", "runtimeArgs": ["preview", "--port", "4173", "--strictPort"], "port": 4173 },
+    { "name": "splashtime-dev", "runtimeExecutable": "pnpm", "runtimeArgs": ["dev", "--port", "5173", "--strictPort"], "port": 5173 }
+  ]
+}

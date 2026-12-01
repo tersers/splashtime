@@ -1,0 +1,9 @@
+{
+  // Cloudflare Pages: a static upload of dist/ (no Workers, no server code).
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "splashtime",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-11-30",
+  // Don't send wrangler usage metrics to Cloudflare.
+  "send_metrics": false
+}

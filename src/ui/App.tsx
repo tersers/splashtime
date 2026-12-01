@@ -1,0 +1,291 @@
+import { useCallback, useEffect, useMemo, useState } from 'preact/hooks';
+import type { Weekday } from '../types';
+import { catalog } from '../data/catalog';
+import {
+  CatalogIndex,
+  buildCalendarItems,
+  defaultTermId,
+  deriveKid,
+  listTerms,
+  parentCountNeeded,
+  type CalItem,
+} from '../logic/model';
+import { paintRange } from '../logic/availability';
+import { formatDate, todayString } from '../logic/time';
+import { forgetEverything, loadState, persistState, type AppState, type ViewMode } from '../state';
+import { Calendar, OUTLINE_LABEL, OutlineIcon } from './Calendar';
+import { SidePanel } from './SidePanel';
+import { Summary } from './Summary';
+
+const idx = new CatalogIndex(catalog);
+const terms = listTerms(catalog);
+const allPoolIds = new Set(catalog.pools.map((p) => p.id));
+const ALL_DAYS: Weekday[] = [0, 1, 2, 3, 4, 5, 6];
+
+export function App() {
+  const [state, setState] = useState<AppState>(loadState);
+  const [paintMode, setPaintMode] = useState(false);
+  const [drawerOpen, setDrawerOpen] = useState(false);
+  const today = todayString();
+
+  const set = useCallback((fn: (s: AppState) => Partial<AppState>) => setState((s) => ({ ...s, ...fn(s) })), []);
+
+  useEffect(() => persistState(state), [state]);
+
+  const termId = terms.some((t) => t.id === state.termId) ? state.termId : defaultTermId(terms, today);
+  const term = terms.find((t) => t.id === termId);
+  const selectedPools = useMemo(() => new Set(state.selectedPoolIds), [state.selectedPoolIds]);
+
+  const kids = useMemo(() => {
+    // With no pools picked yet, use every pool so the age questions can still be answered.
+    const candidates = idx.programsFor(termId, selectedPools.size > 0 ? selectedPools : allPoolIds);
+    return state.children.map((c, i) => deriveKid(c, i, candidates, idx));
+  }, [state.children, termId, selectedPools]);
+
+  const countParents = parentCountNeeded(kids, selectedPools.size);
+
+  const items = useMemo(
+    () => (selectedPools.size > 0 ? buildCalendarItems(kids, state.selections, state.availability, countParents) : []),
+    [kids, selectedPools, state.selections, state.availability, countParents],
+  );
+
+  const multiKid = kids.length > 1;
+  const visible = items.filter(
+    (i) =>
+      i.selected || ((!state.hideUnavailable || i.available) && (!(state.combosOnly && multiKid) || i.outline !== null)),
+  );
+  const selected = items.filter((i) => i.selected);
+
+  const dayCount = state.view === 'week' ? 7 : state.view === '3day' ? 3 : 1;
+  const firstDay = state.view === 'week' ? 0 : state.viewStart;
+  const days = Array.from({ length: dayCount }, (_, i) => ALL_DAYS[(firstDay + i) % 7]);
+
+  const setup = { pools: selectedPools.size > 0, ages: kids.some((k) => k.hasAge) };
+  const setupDone = setup.pools && setup.ages;
+
+  let emptyMessage: string | null = null;
+  if (!setupDone) {
+    // The setup prompt covers this case.
+  } else if (items.length === 0) emptyMessage = `No classes match in ${term?.name ?? 'this term'}. Try more pools, another level, or another term.`;
+  else if (visible.filter((i) => i.group.days.some((d) => days.includes(d))).length === 0)
+    emptyMessage = 'Nothing to show here with the current filters.';
+
+  const onSelect = (item: CalItem) =>
+    set((s) => {
+      const selections = { ...s.selections };
+      if (item.selected) delete selections[item.kid.child.id];
+      else selections[item.kid.child.id] = item.group.key;
+      return { selections };
+    });
+
+  const onPaint = (paintDays: Weekday[], start: number, end: number, parents: 0 | 1 | 2) =>
+    set((s) => ({ availability: paintDays.reduce((acc, d) => paintRange(acc, d, start, end, parents), s.availability) }));
+
+  const setView = (view: ViewMode) => set((s) => ({ view, viewStart: view === 'week' ? 0 : s.viewStart }));
+  const shift = (by: number) => set((s) => ({ viewStart: (s.viewStart + by + 7) % 7 }));
+
+  return (
+    <div class={`app ${drawerOpen ? 'drawer-open' : ''}`}>
+      <header class="topbar">
+        <button type="button" class="btn menu-btn" aria-expanded={drawerOpen} aria-controls="panel" onClick={() => setDrawerOpen(!drawerOpen)}>
+          ☰ <span>Your details</span>
+        </button>
+        <h1 class="logo">
+          <span aria-hidden="true">🏊 </span>Splashtime
+        </h1>
+        <p class="tagline">Swim lessons that fit your family, across Greater Victoria.</p>
+      </header>
+      {catalog.isSample && (
+        <div class="banner" role="note">
+          <strong>Sample data.</strong> Pool names and locations are real, but the lesson schedule is made up for now.
+          Always check with the pool before registering.
+        </div>
+      )}
+      <div class="layout">
+        <aside id="panel" class="panel" aria-label="Your details">
+          <div class="panel-close">
+            <button type="button" class="btn" onClick={() => setDrawerOpen(false)}>
+              Show calendar
+            </button>
+          </div>
+          <SidePanel
+            state={state}
+            set={set}
+            pools={catalog.pools}
+            kids={kids}
+            today={today}
+            countParents={countParents}
+            needsPools={!setup.pools}
+            needsAges={kids.some((k) => !k.hasAge)}
+            paintMode={paintMode}
+            onPaintMode={(on) => {
+              setPaintMode(on);
+              if (on) setDrawerOpen(false);
+            }}
+            onForget={() => {
+              setPaintMode(false);
+              setState(forgetEverything());
+            }}
+          />
+        </aside>
+        {drawerOpen && <div class="backdrop" onClick={() => setDrawerOpen(false)} />}
+        <main class="main">
+          <div class="toolbar">
+            <label class="term">
+              <span class="sr-only">Term</span>
+              <select class="input" value={termId ?? ''} onChange={(e) => set(() => ({ termId: e.currentTarget.value }))}>
+                {terms.map((t) => (
+                  <option value={t.id} key={t.id}>
+                    {t.name}
+                  </option>
+                ))}
+              </select>
+            </label>
+            {term && (
+              <span class="term-dates muted">
+                {formatDate(term.startDate, false)} – {formatDate(term.endDate)} · a typical week
+              </span>
+            )}
+            <div class="spacer" />
+            <div class="seg seg-compact" role="group" aria-label="Calendar view">
+              {(
+                [
+                  ['day', 'Day'],
+                  ['3day', '3 days'],
+                  ['week', 'Week'],
+                ] as const
+              ).map(([v, label]) => (
+                <button type="button" key={v} class={`seg-item ${state.view === v ? 'on' : ''}`} aria-pressed={state.view === v} onClick={() => setView(v)}>
+                  {label}
+                </button>
+              ))}
+            </div>
+            {state.view !== 'week' && (
+              <div class="nav">
+                <button type="button" class="btn icon" aria-label="Previous day" onClick={() => shift(-1)}>
+                  ‹
+                </button>
+                <button type="button" class="btn icon" aria-label="Next day" onClick={() => shift(1)}>
+                  ›
+                </button>
+              </div>
+            )}
+          </div>
+          <div class="toolbar toolbar-2">
+            <button
+              type="button"
+              class={`btn ${paintMode ? 'btn-on' : ''}`}
+              aria-pressed={paintMode}
+              onClick={() => setPaintMode(!paintMode)}
+            >
+              {paintMode ? '✓ Done painting' : '🖌 Parent availability'}
+            </button>
+            {paintMode && countParents && (
+              <div class="seg seg-compact" role="group" aria-label="Parents for painted times">
+                {([1, 2] as const).map((n) => (
+                  <button
+                    type="button"
+                    key={n}
+                    class={`seg-item ${state.paintParents === n ? 'on' : ''}`}
+                    aria-pressed={state.paintParents === n}
+                    onClick={() => set(() => ({ paintParents: n }))}
+                  >
+                    {n} parent{n > 1 ? 's' : ''}
+                  </button>
+                ))}
+              </div>
+            )}
+            {paintMode && state.availability.length > 0 && (
+              <button type="button" class="btn btn-quiet" onClick={() => set(() => ({ availability: [] }))}>
+                Reset parent availability
+              </button>
+            )}
+            <label class="check">
+              <input
+                type="checkbox"
+                checked={state.hideUnavailable}
+                onChange={(e) => set(() => ({ hideUnavailable: e.currentTarget.checked }))}
+              />
+              Hide unavailable
+            </label>
+            {multiKid && (
+              <label class="check">
+                <input
+                  type="checkbox"
+                  checked={state.combosOnly}
+                  onChange={(e) => set(() => ({ combosOnly: e.currentTarget.checked }))}
+                />
+                Combos only
+              </label>
+            )}
+          </div>
+          {paintMode && (
+            <p class="paint-hint" role="status">
+              Painting{countParents ? ` with ${state.paintParents} parent${state.paintParents > 1 ? 's' : ''}` : ''}: drag
+              to paint, start on a painted spot to erase. On touch screens, tap half-hours.
+            </p>
+          )}
+          <Legend kids={kids} multiKid={multiKid} />
+          <Calendar
+            days={days}
+            items={visible}
+            blocks={state.availability}
+            countParents={countParents}
+            paintMode={paintMode}
+            paintParents={state.paintParents}
+            showKidNames={multiKid}
+            onPaint={onPaint}
+            onSelect={onSelect}
+            emptyMessage={emptyMessage}
+            setup={setupDone ? null : setup}
+            onOpenDetails={() => setDrawerOpen(true)}
+          />
+          <Summary
+            selected={selected}
+            kids={kids}
+            onRemove={(id) =>
+              set((s) => {
+                const selections = { ...s.selections };
+                delete selections[id];
+                return { selections };
+              })
+            }
+          />
+        </main>
+      </div>
+    </div>
+  );
+}
+
+function Legend({ kids, multiKid }: { kids: ReturnType<typeof deriveKid>[]; multiKid: boolean }) {
+  return (
+    <ul class="legend" aria-label="Legend">
+      {kids.map((k) => (
+        <li key={k.child.id} style={{ '--kid': k.child.color }}>
+          <span class="swatch" aria-hidden="true" />
+          {k.displayName}
+        </li>
+      ))}
+      {multiKid && (
+        <>
+          <li>
+            <span class="legend-outline combo" aria-hidden="true">
+              <OutlineIcon kind="combo" />
+            </span>
+            {OUTLINE_LABEL.combo}
+          </li>
+          <li>
+            <span class="legend-outline near" aria-hidden="true">
+              <OutlineIcon kind="near" />
+            </span>
+            {OUTLINE_LABEL.near}
+          </li>
+        </>
+      )}
+      <li>
+        <span class="legend-dim" aria-hidden="true" />
+        Faded: outside your availability or clashes with a pick
+      </li>
+    </ul>
+  );
+}

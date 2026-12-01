@@ -1,0 +1,27 @@
+{
+  "name": "splashtime",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Find swim lesson times that fit your family at Greater Victoria pools. Frontend-only.",
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc",
+    "pages:deploy": "pnpm build && wrangler pages deploy --branch main",
+    "pages:preview": "pnpm build && wrangler pages deploy --branch preview"
+  },
+  "dependencies": {
+    "preact": "^11.2.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.169.1"
+  }
+}

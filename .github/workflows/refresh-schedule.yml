@@ -9,9 +9,9 @@ name: Refresh schedule
 
 on:
   schedule:
-    # 13:17 UTC: early morning in Victoria. Off the hour, when GitHub's
-    # scheduler is least likely to delay or drop the run.
-    - cron: '17 13 * * *'
+    # 11 PM Victoria time, all year: PDT in summer, PST in winter.
+    - cron: '0 23 * * *'
+      timezone: America/Vancouver
   workflow_dispatch:
 
 permissions:

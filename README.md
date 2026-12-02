@@ -30,7 +30,7 @@ pnpm ingest     # fetch every pool's classes into src/data/schedule.json
 
 It writes nothing if a site fails, if a class name matches no rule in `src/data/levels.ts` (add a rule or extend the ignore list), or if the result doesn't validate. Commit `schedule.json` when it changes.
 
-**Daily refresh:** `.github/workflows/refresh-schedule.yml` runs `pnpm ingest` every morning and commits `schedule.json` to `main` when it changed; Cloudflare Pages deploys from there. Run it by hand from the Actions tab with "Run workflow".
+**Daily refresh:** `.github/workflows/refresh-schedule.yml` runs `pnpm ingest` every night at 11 PM Victoria time and commits `schedule.json` to `main` when it changed; Cloudflare Pages deploys from there. Run it by hand from the Actions tab with "Run workflow".
 
 **New term:** add it to `src/data/terms.ts` (name, dates, and any pool's expected posting date or registration opening that its site doesn't publish), then run `pnpm ingest`. Pools that haven't posted that term's classes are greyed out in the pool list until a later run finds them.
 

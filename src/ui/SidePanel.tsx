@@ -16,9 +16,6 @@ interface Props {
   poolStatus: Map<string, PoolAvailability>;
   kids: KidInfo[];
   today: string;
-  countParents: boolean;
-  paintMode: boolean;
-  onPaintMode: (on: boolean) => void;
   onForget: () => void;
 }
 
@@ -28,7 +25,6 @@ export function SidePanel(props: Props) {
       <PrivacyCard {...props} />
       <PoolsSection {...props} />
       <KidsSection {...props} />
-      <AvailabilitySection {...props} />
     </div>
   );
 }
@@ -413,62 +409,5 @@ function KidCard({
         ))}
       </div>
     </div>
-  );
-}
-
-function AvailabilitySection({ state, set, countParents, paintMode, onPaintMode }: Props) {
-  const painted = state.availability.length > 0;
-  return (
-    <section class="card">
-      <h2>
-        <span class="step">3</span> When can you go?
-      </h2>
-      <p class="hint">
-        {painted
-          ? 'Only your painted times count as available.'
-          : countParents
-            ? 'Right now any time works, with 2 parents. Paint your free times to narrow things down.'
-            : 'Right now every time counts as available. Paint your free times to narrow things down.'}
-      </p>
-      <button
-        type="button"
-        class={`btn ${paintMode ? 'btn-on' : 'btn-primary'}`}
-        aria-pressed={paintMode}
-        onClick={() => onPaintMode(!paintMode)}
-      >
-        {paintMode ? '✓ Done painting' : '🖌 Parent availability'}
-      </button>
-      {paintMode && (
-        <p class="hint">
-          Drag on the calendar to paint in 15-minute steps (across several days at once, too). On a touch screen, tap
-          to toggle half-hours. Start on a painted spot to erase.
-        </p>
-      )}
-      {countParents && (
-        <fieldset class="choice">
-          <legend>How many parents can come during the times you paint?</legend>
-          <div class="seg">
-            {([1, 2] as const).map((n) => (
-              <label class={`seg-item ${state.paintParents === n ? 'on' : ''}`} key={n}>
-                <input
-                  type="radio"
-                  name="paint-parents"
-                  checked={state.paintParents === n}
-                  onChange={() => set(() => ({ paintParents: n }))}
-                />
-                {n} parent{n > 1 ? 's' : ''}
-              </label>
-            ))}
-          </div>
-          <p class="hint">
-            Two parents let kids swim at the same time when a parent must be in the water, or at two different pools,
-            and let one parent watch the kids out of the water while the other is in it.
-          </p>
-        </fieldset>
-      )}
-      <button type="button" class="btn btn-quiet" disabled={!painted} onClick={() => set(() => ({ availability: [] }))}>
-        Reset parent availability
-      </button>
-    </section>
   );
 }

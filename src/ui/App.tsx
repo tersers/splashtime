@@ -142,6 +142,10 @@ export function App() {
   else if (visible.filter((i) => i.group.days.some((d) => days.includes(d))).length === 0)
     emptyMessage = 'Nothing to show here with the current filters.';
 
+  // Painting is optional, so it's offered once there are classes to narrow down rather than asked up front.
+  const showNarrowNudge =
+    setupDone && items.length > 0 && state.availability.length === 0 && !paintMode && !state.narrowNudgeDismissed;
+
   const onSelect = (item: CalItem) => {
     if (item.selected) setPickNote(null);
     else {
@@ -213,12 +217,6 @@ export function App() {
             poolStatus={poolStatus}
             kids={kids}
             today={today}
-            countParents={countParents}
-            paintMode={paintMode}
-            onPaintMode={(on) => {
-              setPaintMode(on);
-              if (on) setDrawerOpen(false);
-            }}
             onForget={() => {
               setPaintMode(false);
               setState(forgetEverything());
@@ -364,13 +362,36 @@ export function App() {
               </label>
             )}
           </div>
+          {showNarrowNudge && (
+            <div class="nudge" role="note">
+              <p>
+                <strong>Want fewer options?</strong>{' '}
+                {countParents
+                  ? "Right now we're assuming 2 parents can go any time. Paint the times you're free and the rest fade out."
+                  : "Right now every time counts. Paint the times you're free and the rest fade out."}
+              </p>
+              <div class="nudge-actions">
+                <button type="button" class="btn btn-primary" onClick={() => setPaintMode(true)}>
+                  🖌 Paint my free times
+                </button>
+                <button type="button" class="btn btn-quiet" onClick={() => set(() => ({ narrowNudgeDismissed: true }))}>
+                  No thanks
+                </button>
+              </div>
+            </div>
+          )}
           {paintMode && (
             <p class="paint-hint" role="status">
               Painting{countParents ? ` with ${state.paintParents} parent${state.paintParents > 1 ? 's' : ''}` : ''}: drag
               to paint, start on a painted spot to erase. On touch screens, tap half-hours.
             </p>
           )}
-          <Legend kids={kids} multiKid={multiKid} crossPool={crossPool} unpainted={state.availability.length === 0} />
+          <Legend
+            kids={kids}
+            multiKid={multiKid}
+            crossPool={crossPool}
+            unpainted={state.availability.length === 0 && !showNarrowNudge}
+          />
           <Calendar
             days={days}
             items={visible}

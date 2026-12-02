@@ -23,6 +23,8 @@ export interface AppState {
   /** First visible day in day / 3-day views. */
   viewStart: number;
   remember: boolean;
+  /** "No thanks" on the suggestion to paint free times. */
+  narrowNudgeDismissed: boolean;
 }
 
 const STORAGE_KEY = 'splashtime:v1';
@@ -59,6 +61,7 @@ export function initialState(): AppState {
     view: typeof window !== 'undefined' && window.innerWidth < 900 ? '3day' : 'week',
     viewStart: 0,
     remember: false,
+    narrowNudgeDismissed: false,
   };
 }
 

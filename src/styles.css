@@ -582,6 +582,32 @@ legend {
   color: #0d652d;
 }
 
+.nudge {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 8px 8px 8px 12px;
+  background: #e8f0fe;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #041e49;
+}
+.nudge p {
+  flex: 1 1 260px;
+  margin: 0;
+}
+.nudge-actions {
+  display: flex;
+  gap: 4px;
+}
+.nudge .btn-quiet {
+  background: transparent;
+}
+.nudge .btn-quiet:hover {
+  background: rgba(11, 87, 208, 0.08);
+}
+
 .legend {
   display: flex;
   flex-wrap: wrap;

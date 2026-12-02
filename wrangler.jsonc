@@ -1,5 +1,5 @@
 {
-  // Cloudflare Pages: a static upload of dist/ (no Workers, no server code).
+  // Cloudflare Pages, built from GitHub on every push to main: a static dist/ (no Workers, no server code).
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "splashtime",
   "pages_build_output_dir": "./dist",

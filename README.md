@@ -38,15 +38,9 @@ It writes nothing if a site fails, if a class name matches no rule in `src/data/
 
 ## Deploy (Cloudflare Pages)
 
-The site is a static upload of `dist/` to Cloudflare Pages (free tier). The build also writes `dist/_headers`, so Cloudflare sends the security headers (CSP, `no-referrer`, no framing) as real HTTP headers.
+Cloudflare Pages (free tier) is connected to this GitHub repository: every push to `main` builds the site (`pnpm build`) and publishes `dist/`. That includes the daily `schedule.json` commits, so fresh schedules go live without anyone deploying. Settings live in `wrangler.jsonc`.
 
-```bash
-pnpm exec wrangler login     # once: opens Cloudflare in your browser
-pnpm pages:deploy            # build and publish to production
-pnpm pages:preview           # build and publish a preview URL instead
-```
-
-The first deploy asks to create the `splashtime` Pages project. Settings live in `wrangler.jsonc` (wrangler's usage metrics are turned off there).
+The build also writes `dist/_headers`, so Cloudflare sends the security headers (CSP, `no-referrer`, no framing) as real HTTP headers.
 
 ## Layout
 

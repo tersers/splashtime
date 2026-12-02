@@ -1277,3 +1277,47 @@ legend {
     animation: none;
   }
 }
+
+/* Shared hover/focus tooltip (src/ui/Tooltip.tsx). */
+.tooltip {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 100;
+  max-width: min(300px, calc(100vw - 16px));
+  padding: 7px 10px;
+  border-radius: 6px;
+  background: #202124;
+  color: #e8eaed;
+  font-size: 12px;
+  line-height: 1.4;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+  pointer-events: none;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(3px);
+  transition:
+    opacity 0.1s ease-out,
+    transform 0.1s ease-out;
+}
+.tooltip.below {
+  transform: translateY(-3px);
+}
+.tooltip.shown {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+}
+.tooltip-head {
+  color: #fff;
+  font-weight: 600;
+  font-size: 13px;
+}
+.tooltip-head + .tooltip-line {
+  margin-top: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tooltip {
+    transition: none;
+  }
+}

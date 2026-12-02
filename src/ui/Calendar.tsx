@@ -358,7 +358,7 @@ function DayColumn(props: {
         key={item.key}
         tabIndex={props.paintMode ? -1 : 0}
         aria-pressed={item.selected}
-        title={text}
+        data-tip={props.paintMode ? undefined : text}
         aria-label={text.replace(/\n/g, '. ')}
         style={{ '--kid': item.kid.child.color, ...style } as CSSProperties}
         onClick={() => !props.paintMode && props.onSelect(item)}

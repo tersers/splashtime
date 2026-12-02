@@ -227,7 +227,14 @@ export function App() {
             </span>
           </button>
         )}
-        {drawerOpen && <div class="backdrop" onClick={() => setDrawerOpen(false)} />}
+        {drawerOpen && (
+          <div class="backdrop" onClick={() => setDrawerOpen(false)}>
+            {/* Hints that tapping the grey area closes the panel. */}
+            <span class="backdrop-hint" aria-hidden="true">
+              «
+            </span>
+          </div>
+        )}
         <main class="main">
           <div class="toolbar">
             <label class="term">

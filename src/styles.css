@@ -24,6 +24,8 @@
 
 * {
   box-sizing: border-box;
+  /* No double-tap zoom on phones (it also removes the tap delay). Pinch zoom still works. */
+  touch-action: manipulation;
 }
 
 body {
@@ -134,6 +136,12 @@ p {
 .color-dot:focus-visible {
   outline: 2px solid var(--primary);
   outline-offset: 2px;
+}
+/* iPhones zoom into any text field under 16px when it's tapped. */
+@media (pointer: coarse) {
+  .input {
+    font-size: 16px;
+  }
 }
 .input.num {
   width: 56px;
@@ -255,6 +263,7 @@ p {
   background: var(--panel-bg);
   border-right: 3px solid var(--line);
   overflow-y: auto;
+  overscroll-behavior: contain;
   max-height: calc(100vh - 52px); /* the top bar's height */
   position: sticky;
   top: 0;
@@ -627,6 +636,8 @@ legend {
 .cal-scroll {
   max-height: max(420px, calc(100vh - 240px));
   overflow: auto;
+  /* Scrolling to the calendar's edge shouldn't drag the page or pull to refresh. */
+  overscroll-behavior: contain;
 }
 .cal-inner {
   min-width: calc(var(--gutter) + var(--days) * 96px);
@@ -686,6 +697,8 @@ legend {
     100% 36px;
   user-select: none;
   -webkit-user-select: none;
+  /* No copy/lookup menu when a class is long-pressed on iPhone. */
+  -webkit-touch-callout: none;
 }
 .cal-col {
   position: relative;
@@ -898,6 +911,7 @@ legend {
 .summary {
   width: min(1000px, calc(100vw - 32px));
   max-height: calc(100vh - 48px);
+  overscroll-behavior: contain;
   padding: 0 20px 20px;
   border: 0;
   border-radius: 16px;
@@ -1077,6 +1091,34 @@ legend {
     background: rgba(0, 0, 0, 0.35);
     z-index: 40;
   }
+  /* Centered in the strip of backdrop the panel leaves visible, and no wider than it. */
+  .backdrop-hint {
+    --strip: calc(100% - min(360px, 92vw));
+    --size: min(40px, calc(var(--strip) - 4px));
+    position: absolute;
+    top: 50%;
+    left: calc(100% - var(--strip) / 2);
+    width: var(--size);
+    height: var(--size);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    color: var(--text);
+    font-size: 20px;
+    line-height: 1;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    animation: backdrop-hint-in 0.25s ease-out 0.1s backwards;
+  }
+  @keyframes backdrop-hint-in {
+    from {
+      opacity: 0;
+      transform: translate(calc(-50% + 8px), -50%);
+    }
+  }
   .topbar {
     padding: 8px 12px;
   }
@@ -1194,6 +1236,9 @@ legend {
 @media (prefers-reduced-motion: reduce) {
   .panel {
     transition: none;
+  }
+  .backdrop-hint {
+    animation: none;
   }
   .picks-count,
   .toast {

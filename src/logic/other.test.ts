@@ -43,7 +43,7 @@ describe('painting availability', () => {
     expect(minParents(b, 5, 570, 630, true)).toBe(1);
     expect(minParents(b, 5, 570, 660, true)).toBe(0);
     expect(minParents(b, 5, 540, 600, false)).toBe(1);
-    expect(minParents([], 3, 0, 1440, true)).toBe(1);
+    expect(minParents([], 3, 0, 1440, true)).toBe(2); // unpainted: two parents any time
   });
 
   it('knows when a range is already painted', () => {

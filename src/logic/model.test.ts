@@ -8,14 +8,27 @@ import {
   comboRuns,
   deriveKid,
   groupSections,
+  adultsNeeded,
   isAvailable,
+  needsSupervision,
   isCompatible,
   pairOutline,
+  pairOutlineOnDay,
   parentCountNeeded,
 } from './model';
 import { child, group, idx, prog } from './fixtures.test-helpers';
+import type { ClassGroup, KidInfo } from './model';
 
+/** One parent free all week (unpainted time counts as two). */
+const one: AvailabilityBlock[] = ([0, 1, 2, 3, 4, 5, 6] as const).map((day) => ({ day, start: 0, end: 1440, parents: 1 }));
 const open: AvailabilityBlock[] = [];
+
+/** Pair outline for two different kids. */
+const po = (a: ClassGroup, b: ClassGroup, blocks: AvailabilityBlock[], countParents: boolean) =>
+  pairOutline({ kidId: 'x', group: a }, { kidId: 'y', group: b }, blocks, countParents);
+/** Compatibility where every class is a different kid's. */
+const ic = (g: ClassGroup, selected: ClassGroup[], blocks: AvailabilityBlock[], countParents: boolean) =>
+  isCompatible({ kidId: 'g', group: g }, selected.map((s, i) => ({ kidId: `s${i}`, group: s })), blocks, countParents);
 
 describe('ages', () => {
   it('measures age in whole months on a given date', () => {
@@ -91,33 +104,33 @@ describe('parent count question', () => {
 
 describe('combo outlines', () => {
   it('treats back-to-back (0-minute gap) and ≤30 minutes as a combo', () => {
-    expect(pairOutline(group({ start: '09:00', days: [5] }), group({ start: '09:30', days: [5] }), open, false)).toBe('combo');
-    expect(pairOutline(group({ start: '09:00', days: [5] }), group({ start: '10:00', days: [5] }), open, false)).toBe('combo');
+    expect(po(group({ start: '09:00', days: [5] }), group({ start: '09:30', days: [5] }), open, false)).toBe('combo');
+    expect(po(group({ start: '09:00', days: [5] }), group({ start: '10:00', days: [5] }), open, false)).toBe('combo');
   });
 
   it('treats a 31–60 minute gap as near', () => {
-    expect(pairOutline(group({ start: '09:00', days: [5] }), group({ start: '10:01', days: [5] }), open, false)).toBe('near');
-    expect(pairOutline(group({ start: '09:00', days: [5] }), group({ start: '10:30', days: [5] }), open, false)).toBe('near');
-    expect(pairOutline(group({ start: '09:00', days: [5] }), group({ start: '10:31', days: [5] }), open, false)).toBeNull();
+    expect(po(group({ start: '09:00', days: [5] }), group({ start: '10:01', days: [5] }), open, false)).toBe('near');
+    expect(po(group({ start: '09:00', days: [5] }), group({ start: '10:30', days: [5] }), open, false)).toBe('near');
+    expect(po(group({ start: '09:00', days: [5] }), group({ start: '10:31', days: [5] }), open, false)).toBeNull();
   });
 
   it('never outlines across pools or different days', () => {
-    expect(pairOutline(group({ start: '09:00', days: [5] }), group({ start: '09:30', days: [5], poolId: 'b', sessionId: 'b-w' }), open, false)).toBeNull();
-    expect(pairOutline(group({ start: '09:00', days: [5] }), group({ start: '09:30', days: [6] }), open, false)).toBeNull();
+    expect(po(group({ start: '09:00', days: [5] }), group({ start: '09:30', days: [5], poolId: 'b', sessionId: 'b-w' }), open, false)).toBeNull();
+    expect(po(group({ start: '09:00', days: [5] }), group({ start: '09:30', days: [6] }), open, false)).toBeNull();
   });
 
   it('outlines simultaneous classes only with enough parents', () => {
     const tot = (s: string) => group({ start: s, days: [5], categoryId: 'tot' });
     const pre = group({ start: '09:00', days: [5] });
-    expect(pairOutline(pre, group({ start: '09:15', days: [5] }), open, false)).toBe('combo');
+    expect(po(pre, group({ start: '09:15', days: [5] }), open, false)).toBe('combo');
     // One parent-in-water class: 1 parent is enough.
-    expect(pairOutline(tot('09:00'), pre, open, false)).toBe('combo');
+    expect(po(tot('09:00'), pre, open, false)).toBe('combo');
     // Two parent-in-water classes at once need 2 parents.
-    expect(pairOutline(tot('09:00'), tot('09:00'), open, false)).toBeNull();
+    expect(po(tot('09:00'), tot('09:00'), one, true)).toBeNull();
     const two: AvailabilityBlock[] = [{ day: 5, start: 480, end: 600, parents: 2 }];
-    expect(pairOutline(tot('09:00'), tot('09:00'), two, true)).toBe('combo');
+    expect(po(tot('09:00'), tot('09:00'), two, true)).toBe('combo');
     // When the parent count isn't asked, every block counts as 1 parent.
-    expect(pairOutline(tot('09:00'), tot('09:00'), two, false)).toBeNull();
+    expect(po(tot('09:00'), tot('09:00'), two, false)).toBeNull();
   });
 
   it('prefers the prominent outline and skips same-kid pairs', () => {
@@ -196,24 +209,24 @@ describe('compatibility with selections', () => {
 
   it('allows non-overlapping classes regardless of pool', () => {
     const sel = group({ start: '09:00', days: [5] });
-    expect(isCompatible(group({ start: '09:30', days: [5], poolId: 'b', sessionId: 'b-w' }), [sel], open, false)).toBe(true);
+    expect(ic(group({ start: '09:30', days: [5], poolId: 'b', sessionId: 'b-w' }), [sel], open, false)).toBe(true);
   });
 
   it('needs one parent per pool for overlapping classes at different pools', () => {
     const sel = group({ start: '09:00', days: [5] });
     const other = group({ start: '09:15', days: [5], poolId: 'b', sessionId: 'b-w' });
-    expect(isCompatible(other, [sel], open, false)).toBe(false);
-    expect(isCompatible(other, [sel], blocks2, true)).toBe(true);
+    expect(ic(other, [sel], one, true)).toBe(false);
+    expect(ic(other, [sel], blocks2, true)).toBe(true);
   });
 
   it('adds parents for extra parent-in-water kids at the same pool', () => {
     const tot = group({ start: '09:00', days: [5], categoryId: 'tot' });
-    expect(isCompatible(group({ start: '09:00', days: [5] }), [tot], open, false)).toBe(true);
-    expect(isCompatible(group({ start: '09:00', days: [5], categoryId: 'tot' }), [tot], open, false)).toBe(false);
-    expect(isCompatible(group({ start: '09:00', days: [5], categoryId: 'tot' }), [tot], blocks2, true)).toBe(true);
+    expect(ic(group({ start: '09:00', days: [5] }), [tot], open, false)).toBe(true);
+    expect(ic(group({ start: '09:00', days: [5], categoryId: 'tot' }), [tot], one, true)).toBe(false);
+    expect(ic(group({ start: '09:00', days: [5], categoryId: 'tot' }), [tot], blocks2, true)).toBe(true);
     // Parent-in-water at a second pool needs a third parent.
     const totB = group({ start: '09:00', days: [5], categoryId: 'tot', poolId: 'b', sessionId: 'b-w' });
-    expect(isCompatible(totB, [tot, group({ start: '09:00', days: [5], categoryId: 'tot' })], blocks2, true)).toBe(false);
+    expect(ic(totB, [tot, group({ start: '09:00', days: [5], categoryId: 'tot' })], blocks2, true)).toBe(false);
   });
 
   it('dims conflicting classes for other kids only', () => {
@@ -221,7 +234,130 @@ describe('compatibility with selections', () => {
     const kidB = deriveKid(child(), 1, [], idx);
     kidA.groups = [group({ start: '09:00', days: [5] }), group({ start: '09:15', days: [5], poolId: 'b', sessionId: 'b-w' })];
     kidB.groups = [group({ start: '09:15', days: [5], poolId: 'b', sessionId: 'b-w' }), group({ start: '09:00', days: [5] })];
-    const items = buildCalendarItems([kidA, kidB], { [kidA.child.id]: kidA.groups[0].key }, open, false);
+    const items = buildCalendarItems([kidA, kidB], { [kidA.child.id]: kidA.groups[0].key }, one, true);
     expect(items.map((i) => i.compatible)).toEqual([true, true, false, true]);
+  });
+});
+
+describe('supervision out of the water', () => {
+  const kid = (i: number, p: Parameters<typeof child>[0] = {}) => deriveKid(child({ needsSupervision: true, ...p }), i, [], idx);
+  const tot = (start: string, more: Parameters<typeof group>[0] | object = {}) =>
+    group({ start, days: [5], categoryId: 'tot', ...more });
+  const pre = (start: string, more: Parameters<typeof group>[0] | object = {}) => group({ start, days: [5], ...more });
+  const at = (items: ReturnType<typeof buildCalendarItems>, k: KidInfo) => items.find((i) => i.kid.child.id === k.child.id)!;
+
+  it('defaults to on under 8, follows the parent\'s choice, and is off without an age', () => {
+    const today = '2026-12-01';
+    expect(needsSupervision(child({ birthYear: 2019, birthMonth: 1 }), today)).toBe(true);
+    expect(needsSupervision(child({ birthYear: 2018, birthMonth: 12 }), today)).toBe(false);
+    expect(needsSupervision(child({ birthYear: 2016, needsSupervision: true }), today)).toBe(true);
+    expect(needsSupervision(child({ birthYear: 2024, needsSupervision: false }), today)).toBe(false);
+    expect(needsSupervision(child({ birthYear: null, birthMonth: null }), today)).toBe(false);
+  });
+
+  it('counts parents in the water plus one for kids waiting, unless a parent is on deck', () => {
+    const [ava, ben, cleo] = [kid(0), kid(1), kid(2)];
+    const s = (k: KidInfo, g: ClassGroup) => ({ kidId: k.child.id, group: g });
+    const fam = [ava, ben, cleo];
+    expect(adultsNeeded([s(ava, tot('09:00'))], [ava])).toBe(1);
+    expect(adultsNeeded([s(ava, tot('09:00'))], [ava, ben])).toBe(2);
+    expect(adultsNeeded([s(ben, pre('09:00'))], [ava, ben])).toBe(1);
+    expect(adultsNeeded([s(ava, tot('09:00')), s(ben, pre('09:00'))], [ava, ben])).toBe(1);
+    expect(adultsNeeded([s(ava, tot('09:00')), s(ben, tot('09:00'))], [ava, ben])).toBe(2);
+    expect(adultsNeeded([s(ava, tot('09:00')), s(ben, pre('09:00'))], fam)).toBe(2);
+    expect(adultsNeeded([s(ben, pre('09:00')), s(cleo, pre('09:00')), s(ava, pre('09:00'))], fam)).toBe(1);
+    expect(adultsNeeded([s(ava, tot('09:00')), s(ben, tot('09:00'))], fam)).toBe(3);
+    // Different pools: the parent on deck at pool B keeps Cleo company.
+    expect(adultsNeeded([s(ava, tot('09:00')), s(ben, pre('09:00', { poolId: 'b', sessionId: 'b-w' }))], fam)).toBe(2);
+    // A kid who doesn't need supervision can wait on their own.
+    const olderBen = kid(1, { needsSupervision: false });
+    expect(adultsNeeded([s(ava, tot('09:00'))], [ava, olderBen])).toBe(1);
+  });
+
+  it('fades a parent-in-water class on its own when a sibling would be unwatched', () => {
+    const [ava, ben] = [kid(0), kid(1)];
+    ava.groups = [tot('09:00')];
+    ben.groups = [pre('14:00')];
+    let items = buildCalendarItems([ava, ben], {}, one, true);
+    expect(at(items, ava).available).toBe(false);
+    expect(at(items, ava).unwatched).toEqual([ben]);
+    // Ben's regular lesson is fine: the parent on deck watches Ava.
+    expect(at(items, ben).available).toBe(true);
+    // Unpainted time counts as two parents.
+    items = buildCalendarItems([ava, ben], {}, open, true);
+    expect(at(items, ava).available).toBe(true);
+  });
+
+  it('only outlines back-to-back classes when the waiting kid is covered', () => {
+    const [ava, ben] = [kid(0), kid(1)];
+    ava.groups = [tot('09:00')];
+    ben.groups = [pre('09:30')];
+    expect(buildCalendarItems([ava, ben], {}, one, true).map((i) => i.outline)).toEqual([null, null]);
+    expect(buildCalendarItems([ava, ben], {}, open, true).map((i) => i.outline)).toEqual(['combo', 'combo']);
+    // Two regular lessons back-to-back need just one parent.
+    ava.groups = [pre('09:00')];
+    expect(buildCalendarItems([ava, ben], {}, one, true).map((i) => i.outline)).toEqual(['combo', 'combo']);
+  });
+
+  it('lets a same-time match rescue a class that is short on its own', () => {
+    const [ava, ben] = [kid(0), kid(1)];
+    ava.groups = [tot('09:00')];
+    ben.groups = [pre('09:00')];
+    const items = buildCalendarItems([ava, ben], {}, one, true);
+    expect(items.map((i) => i.outline)).toEqual(['combo', 'combo']);
+    expect(items.map((i) => i.available)).toEqual([true, true]);
+    // Once Ben has a different class picked, Ava's is short again.
+    ben.groups = [pre('09:00'), pre('15:00')];
+    const picked = buildCalendarItems([ava, ben], { [ben.child.id]: ben.groups[1].key }, one, true);
+    expect(at(picked, ava).available).toBe(false);
+  });
+
+  it('needs a watcher while one of two overlapping classes runs alone', () => {
+    const [ava, ben] = [kid(0), kid(1)];
+    ava.groups = [tot('09:00', { durationMin: 45 })];
+    ben.groups = [pre('09:00')];
+    expect(buildCalendarItems([ava, ben], {}, one, true).map((i) => i.outline)).toEqual([null, null]);
+    expect(buildCalendarItems([ava, ben], {}, open, true).map((i) => i.outline)).toEqual(['combo', 'combo']);
+  });
+
+  it('never outlines what no painting can cover', () => {
+    const [ava, ben, cleo] = [kid(0), kid(1), kid(2)];
+    ava.groups = [tot('09:00')];
+    ben.groups = [tot('09:00')];
+    cleo.groups = [pre('14:00')];
+    const items = buildCalendarItems([ava, ben, cleo], {}, open, true);
+    expect(at(items, ava).outline).toBeNull();
+  });
+});
+
+describe('matching classes at other pools', () => {
+  const kid = (i: number, p: Parameters<typeof child>[0] = {}) => deriveKid(child({ needsSupervision: false, ...p }), i, [], idx);
+  const atB = { poolId: 'b', sessionId: 'b-w' };
+
+  it('only outlines same-time classes, and only when turned on', () => {
+    const [ava, ben] = [kid(0), kid(1)];
+    ava.groups = [group({ start: '09:00', days: [5] })];
+    ben.groups = [group({ start: '09:15', days: [5], ...atB })];
+    expect(buildCalendarItems([ava, ben], {}, open, true).map((i) => i.outline)).toEqual([null, null]);
+    expect(buildCalendarItems([ava, ben], {}, open, true, true).map((i) => i.outline)).toEqual(['split', 'split']);
+    // Back-to-back across pools isn't a match.
+    ben.groups = [group({ start: '09:30', days: [5], ...atB })];
+    expect(buildCalendarItems([ava, ben], {}, open, true, true).map((i) => i.outline)).toEqual([null, null]);
+  });
+
+  it('needs a parent at each pool', () => {
+    const a = { kidId: 'a', group: group({ start: '09:00', days: [5] }) };
+    const b = { kidId: 'b', group: group({ start: '09:00', days: [5], ...atB }) };
+    expect(pairOutlineOnDay(a, b, 5, one, true, [], true)).toBeNull();
+    expect(pairOutlineOnDay(a, b, 5, open, true, [], true)).toBe('split');
+  });
+
+  it('ranks a great combo above a split', () => {
+    const [ava, ben, cleo] = [kid(0), kid(1), kid(2)];
+    ava.groups = [group({ start: '09:00', days: [5] })];
+    ben.groups = [group({ start: '09:30', days: [5] })];
+    cleo.groups = [group({ start: '09:00', days: [5], ...atB })];
+    const items = buildCalendarItems([ava, ben, cleo], {}, open, true, true);
+    expect(items.map((i) => i.outline)).toEqual(['combo', 'combo', 'split']);
   });
 });

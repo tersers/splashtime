@@ -123,6 +123,11 @@ export interface Child {
   preference: CategoryPreference;
   level: string | null;
   color: string;
+  /**
+   * Needs an adult watching them while out of the water. Null follows the
+   * default (under SUPERVISE_UNDER_YEARS); saved plans from before may lack it.
+   */
+  needsSupervision: boolean | null;
 }
 
 export interface AvailabilityBlock {

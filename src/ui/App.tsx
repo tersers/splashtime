@@ -102,17 +102,21 @@ export function App() {
   const kids = useMemo(() => {
     // With no pools picked yet, use every posted pool so the age questions can still be answered.
     const candidates = idx.programsFor(termId, selectedPools.size > 0 ? selectedPools : postedPools);
-    return state.children.map((c, i) => deriveKid(c, i, candidates, idx));
-  }, [state.children, termId, selectedPools, postedPools]);
+    return state.children.map((c, i) => deriveKid(c, i, candidates, idx, today));
+  }, [state.children, termId, selectedPools, postedPools, today]);
 
   const countParents = parentCountNeeded(kids, selectedPools.size);
+  const multiKid = kids.length > 1;
+  // Matching across pools only means something with 2+ kids and 2+ pools.
+  const canCrossPool = multiKid && selectedPools.size > 1;
+  const crossPool = canCrossPool && state.crossPool;
 
   const items = useMemo(
-    () => (selectedPools.size > 0 ? buildCalendarItems(kids, state.selections, state.availability, countParents) : []),
-    [kids, selectedPools, state.selections, state.availability, countParents],
+    () =>
+      selectedPools.size > 0 ? buildCalendarItems(kids, state.selections, state.availability, countParents, crossPool) : [],
+    [kids, selectedPools, state.selections, state.availability, countParents, crossPool],
   );
 
-  const multiKid = kids.length > 1;
   const visible = items.filter(
     (i) =>
       i.selected || ((!state.hideUnavailable || i.available) && (!(state.combosOnly && multiKid) || i.outline !== null)),
@@ -337,6 +341,16 @@ export function App() {
                 Combos only
               </label>
             )}
+            {canCrossPool && (
+              <label class="check">
+                <input
+                  type="checkbox"
+                  checked={state.crossPool}
+                  onChange={(e) => set(() => ({ crossPool: e.currentTarget.checked }))}
+                />
+                Match classes at other pools
+              </label>
+            )}
           </div>
           {paintMode && (
             <p class="paint-hint" role="status">
@@ -344,7 +358,7 @@ export function App() {
               to paint, start on a painted spot to erase. On touch screens, tap half-hours.
             </p>
           )}
-          <Legend kids={kids} multiKid={multiKid} />
+          <Legend kids={kids} multiKid={multiKid} crossPool={crossPool} unpainted={state.availability.length === 0} />
           <Calendar
             days={days}
             items={visible}
@@ -385,7 +399,17 @@ export function App() {
   );
 }
 
-function Legend({ kids, multiKid }: { kids: ReturnType<typeof deriveKid>[]; multiKid: boolean }) {
+function Legend({
+  kids,
+  multiKid,
+  crossPool,
+  unpainted,
+}: {
+  kids: ReturnType<typeof deriveKid>[];
+  multiKid: boolean;
+  crossPool: boolean;
+  unpainted: boolean;
+}) {
   return (
     <ul class="legend" aria-label="Legend">
       {kids.map((k) => (
@@ -402,6 +426,14 @@ function Legend({ kids, multiKid }: { kids: ReturnType<typeof deriveKid>[]; mult
             </span>
             {OUTLINE_LABEL.combo}
           </li>
+          {crossPool && (
+            <li>
+              <span class="legend-outline split" aria-hidden="true">
+                <OutlineIcon kind="split" />
+              </span>
+              {OUTLINE_LABEL.split}
+            </li>
+          )}
           <li>
             <span class="legend-outline near" aria-hidden="true">
               <OutlineIcon kind="near" />
@@ -412,8 +444,11 @@ function Legend({ kids, multiKid }: { kids: ReturnType<typeof deriveKid>[]; mult
       )}
       <li>
         <span class="legend-dim" aria-hidden="true" />
-        Faded: outside your availability or clashes with a pick
+        Faded: outside your availability, not enough parents, or clashes with a pick
       </li>
+      {multiKid && unpainted && (
+        <li class="legend-note">Assuming 2 parents are free any time. Paint your availability if that's not you.</li>
+      )}
     </ul>
   );
 }

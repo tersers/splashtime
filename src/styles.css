@@ -13,6 +13,7 @@
   --combo-edge: #8a6200;
   --combo-glow: rgba(245, 180, 0, 0.55);
   --near: #80868b;
+  --split: #0d8a9a;
   --radius: 8px;
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   font-size: 15px;
@@ -615,6 +616,13 @@ legend {
 .legend-outline.near {
   border: 2px dashed var(--near);
 }
+.legend-outline.split {
+  border: 2px solid var(--split);
+  color: var(--split);
+}
+.legend-note {
+  font-style: italic;
+}
 .legend-dim {
   display: inline-block;
   width: 20px;
@@ -829,6 +837,20 @@ legend {
 .event.outline-near {
   outline: 2px dashed var(--near);
   outline-offset: -1px;
+}
+.event.outline-split {
+  outline: 2px solid var(--split);
+  outline-offset: -1px;
+}
+.ev-badge.split {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: var(--split);
+  color: #fff;
 }
 .ev-title {
   font-size: 12px;

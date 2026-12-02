@@ -5,7 +5,7 @@ import { child } from './fixtures.test-helpers';
 const pools = new Set(['esquimalt', 'crystal']);
 
 function plan(): PlanState {
-  const ava = child({ id: 'a', name: 'Ava', birthYear: 2020, birthMonth: 5, level: 'Preschool 3', color: '#e8710a' });
+  const ava = child({ id: 'a', name: 'Ava', birthYear: 2020, birthMonth: 5, level: 'Preschool 3', color: '#e8710a', needsSupervision: false });
   const ben = child({ id: 'b', name: '', birthYear: 2022, birthMonth: 11, preference: 'younger', color: '#1a73e8' });
   return {
     termId: 'winter-2027',
@@ -61,5 +61,12 @@ describe('share links', () => {
     expect(back.availability).toEqual([{ day: 1, start: 600, end: 660, parents: 2 }]);
     expect(fromPlan({ k: [] }, pools)).toBeNull();
     expect(fromPlan('nope', pools)).toBeNull();
+  });
+});
+
+describe('share links from before supervision', () => {
+  it('reads a missing supervision choice as the default', () => {
+    const raw = { t: 'w', p: [], k: [['Ava', 2020, 5, null, null, '#e8710a', null]], a: [] };
+    expect(fromPlan(raw, pools)!.children[0].needsSupervision).toBeNull();
   });
 });

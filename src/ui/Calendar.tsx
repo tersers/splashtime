@@ -12,8 +12,21 @@ const PX_PER_MIN = HOUR_PX / 60;
 const DAY_START_MIN = HOUR_START * 60;
 const DAY_END_MIN = HOUR_END * 60;
 
-/** Star (great combo) and clock (near combo), drawn so they centre exactly. */
-export function OutlineIcon({ kind }: { kind: 'combo' | 'near' }) {
+/** Star (great combo), fork (split across pools) and clock (near combo), drawn so they centre exactly. */
+export function OutlineIcon({ kind }: { kind: 'combo' | 'split' | 'near' }) {
+  if (kind === 'split')
+    return (
+      <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+        <path
+          d="M8 14.5V8.5M8 8.5L3.2 3.5M8 8.5l4.8-5M3.2 3.5h3M3.2 3.5v3M12.8 3.5h-3M12.8 3.5v3"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    );
   return kind === 'combo' ? (
     <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
       <path d="M8 1.6l1.95 4.2 4.6.5-3.45 3.1 1 4.6L8 11.7 3.9 14l1-4.6-3.45-3.1 4.6-.5z" fill="currentColor" />
@@ -27,8 +40,13 @@ export function OutlineIcon({ kind }: { kind: 'combo' | 'near' }) {
 }
 export const OUTLINE_LABEL = {
   combo: 'Great combo: same pool, together or ≤30 min apart',
+  split: 'Split: same time at two pools, a parent at each',
   near: 'Near combo: same pool, 31–60 min apart',
 } as const;
+
+function listNames(names: string[]): string {
+  return names.length < 2 ? names.join('') : `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`;
+}
 
 interface Props {
   days: Weekday[];
@@ -108,8 +126,13 @@ function describe(item: CalItem, day: Weekday, inRun: boolean): string {
   if (g.sections.length > 1) parts.push(`${g.sections.length} identical sections`);
   if (g.parentInWater) parts.push('Parent in the water');
   if (inRun) parts.push(OUTLINE_LABEL.combo);
+  else if (item.dayOutline[day] === 'split') parts.push(OUTLINE_LABEL.split);
   else if (item.dayOutline[day] === 'near') parts.push(OUTLINE_LABEL.near);
-  if (!item.available) parts.push('Outside your availability');
+  if (item.unwatched.length > 0)
+    parts.push(
+      `Needs another adult to watch ${listNames(item.unwatched.map((k) => k.displayName))} while a parent is in the water with ${item.kid.displayName}`,
+    );
+  else if (!item.available) parts.push('Outside your availability');
   if (!item.compatible) parts.push("Clashes with another kid's selected class");
   parts.push(item.selected ? 'Selected — click to unselect' : 'Click to select');
   return parts.join('\n');
@@ -134,6 +157,7 @@ export function Calendar(props: Props) {
   useEffect(() => {
     if (scrollRef.current) scrollRef.current.scrollTop = 2.5 * HOUR_PX;
   }, []);
+
 
   const effectiveParents = countParents ? paintParents : 1;
 
@@ -348,8 +372,11 @@ function DayColumn(props: {
 
   const card = (item: CalItem, style: CSSProperties, inRun: boolean) => {
     const g = item.group;
-    const near = !inRun && item.dayOutline[props.day] === 'near';
-    const cls = ['event', item.selected && 'selected', isDim(item) && 'dim', near && 'outline-near'].filter(Boolean).join(' ');
+    const solo = inRun ? null : item.dayOutline[props.day];
+    const badge = inRun ? 'combo' : solo === 'split' || solo === 'near' ? solo : null;
+    const cls = ['event', item.selected && 'selected', isDim(item) && 'dim', badge && badge !== 'combo' && `outline-${badge}`]
+      .filter(Boolean)
+      .join(' ');
     const text = describe(item, props.day, inRun);
     return (
       <button
@@ -364,9 +391,9 @@ function DayColumn(props: {
         onClick={() => !props.paintMode && props.onSelect(item)}
       >
         <span class="ev-title">
-          {(inRun || near) && (
-            <span class={`ev-badge ${inRun ? 'combo' : 'near'}`} aria-hidden="true">
-              <OutlineIcon kind={inRun ? 'combo' : 'near'} />
+          {badge && (
+            <span class={`ev-badge ${badge}`} aria-hidden="true">
+              <OutlineIcon kind={badge} />
             </span>
           )}
           {item.selected && <span aria-hidden="true">✓ </span>}

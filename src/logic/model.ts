@@ -10,6 +10,7 @@ import type {
   TermConfig,
   Weekday,
 } from '../types';
+import { SUPERVISE_UNDER_YEARS } from '../data/supervision';
 import { minParents } from './availability';
 import { formatDate, parseTime } from './time';
 
@@ -35,6 +36,8 @@ export interface KidInfo {
   index: number;
   displayName: string;
   hasAge: boolean;
+  /** Needs an adult watching them while out of the water (see needsSupervision). */
+  supervised: boolean;
   /** Categories the child is eligible for, younger first. More than one means a choice exists. */
   categoryOptions: ProgramCategory[];
   /** Skill levels in the chosen categories. More than one means a level filter is offered. */
@@ -42,7 +45,18 @@ export interface KidInfo {
   groups: ClassGroup[];
 }
 
-export type Outline = 'combo' | 'near' | null;
+/**
+ * `combo`: same pool, together or ≤30 min apart. `split`: at the same time at
+ * different pools, a parent at each (only when asked for). `near`: same pool,
+ * 31–60 min apart.
+ */
+export type Outline = 'combo' | 'split' | 'near' | null;
+
+/** One kid in one class. */
+export interface Swim {
+  kidId: string;
+  group: ClassGroup;
+}
 
 export interface CalItem {
   key: string;
@@ -56,6 +70,11 @@ export interface CalItem {
   dayOutline: Partial<Record<Weekday, Outline>>;
   /** Keys of the items this one forms a great combo with, per day. */
   comboPartners: Partial<Record<Weekday, string[]>>;
+  /**
+   * Kids who'd be left without an adult while a parent is in the water for
+   * this class, when that's why it's unavailable. Empty otherwise.
+   */
+  unwatched: KidInfo[];
   /** False when it clashes with another kid's selected class. */
   compatible: boolean;
   selected: boolean;
@@ -75,6 +94,17 @@ export interface PoolAvailability {
 
 export function childDisplayName(child: Child, index: number): string {
   return child.name.trim() || `Swimmer ${index + 1}`;
+}
+
+/**
+ * Whether a kid needs an adult watching them out of the water: the parent's
+ * choice if they made one, else whether they're under SUPERVISE_UNDER_YEARS
+ * on `today`. Kids without an age (or without `today`) default to no.
+ */
+export function needsSupervision(child: Child, today?: DateString): boolean {
+  if (child.needsSupervision != null) return child.needsSupervision;
+  const age = today ? ageInMonths(child, today) : null;
+  return age !== null && age < SUPERVISE_UNDER_YEARS * 12;
 }
 
 /** Whole months old on `date` (birthdays are treated as the 1st of the month). */
@@ -192,7 +222,14 @@ export function groupSections(programs: Program[], idx: CatalogIndex): ClassGrou
 // ---------------------------------------------------------------------------
 // Eligibility per child
 
-export function deriveKid(child: Child, index: number, candidates: Program[], idx: CatalogIndex): KidInfo {
+export function deriveKid(
+  child: Child,
+  index: number,
+  candidates: Program[],
+  idx: CatalogIndex,
+  /** For the supervision default; without it only an explicit choice counts. */
+  today?: DateString,
+): KidInfo {
   const displayName = childDisplayName(child, index);
   const hasAge = child.birthYear !== null && child.birthMonth !== null;
   const eligible = candidates.filter((p) => {
@@ -214,7 +251,16 @@ export function deriveKid(child: Child, index: number, candidates: Program[], id
   const levelActive = levelOptions.length > 1 && child.level !== null && levelOptions.includes(child.level);
   const shown = levelActive ? inCategory.filter((p) => p.levels?.includes(child.level!)) : inCategory;
 
-  return { child, index, displayName, hasAge, categoryOptions, levelOptions, groups: groupSections(shown, idx) };
+  return {
+    child,
+    index,
+    displayName,
+    hasAge,
+    supervised: needsSupervision(child, today),
+    categoryOptions,
+    levelOptions,
+    groups: groupSections(shown, idx),
+  };
 }
 
 /**
@@ -225,9 +271,6 @@ export function parentCountNeeded(kids: KidInfo[], selectedPoolCount: number): b
   if (kids.length < 2) return false;
   return selectedPoolCount > 1 || kids.some((k) => k.groups.some((g) => g.parentInWater));
 }
-
-// ---------------------------------------------------------------------------
-// Calendar items, outlines and compatibility
 
 function sharedDays(a: ClassGroup, b: ClassGroup): Weekday[] {
   return a.days.filter((d) => b.days.includes(d));
@@ -245,76 +288,121 @@ export function isAvailable(g: ClassGroup, blocks: AvailabilityBlock[], countPar
   return g.days.every((d) => minParents(blocks, d, g.start, g.end, countParents) >= 1);
 }
 
+// ---------------------------------------------------------------------------
+// How many adults a moment needs
+
+/** Kids who need supervision and aren't in any of the `active` classes. */
+export function waitingKids(active: Swim[], family: KidInfo[]): KidInfo[] {
+  const swimming = new Set(active.map((s) => s.kidId));
+  return family.filter((k) => k.supervised && !swimming.has(k.child.id));
+}
+
 /**
- * Outline between two classes for different kids. Only classes at the same
- * pool in the same session count; travel between pools is never assumed.
+ * Adults needed while the `active` classes run at once: at each pool, one per
+ * kid in a parent-in-water class there (at least one). Kids who need
+ * supervision and aren't in a class need one more adult, unless a parent is
+ * already out of the water at one of the pools to keep them company.
  */
-export function pairOutlineOnDay(
-  a: ClassGroup,
-  b: ClassGroup,
+export function adultsNeeded(active: Swim[], family: KidInfo[]): number {
+  const byPool = new Map<string, number>();
+  for (const s of active) byPool.set(s.group.pool.id, (byPool.get(s.group.pool.id) ?? 0) + Number(s.group.parentInWater));
+  let n = 0;
+  let onDeck = false;
+  for (const inWater of byPool.values()) {
+    n += Math.max(1, inWater);
+    if (inWater === 0) onDeck = true;
+  }
+  if (!onDeck && waitingKids(active, family).length > 0) n++;
+  return n;
+}
+
+/** Whether there are enough parents at every moment one of `swims` runs on `day`. */
+export function enoughAdults(
+  swims: Swim[],
   day: Weekday,
   blocks: AvailabilityBlock[],
   countParents: boolean,
-): Outline {
-  if (a.pool.id !== b.pool.id || a.session.id !== b.session.id) return null;
-  if (!a.days.includes(day) || !b.days.includes(day)) return null;
-  if (overlaps(a, b)) {
-    const required = Math.max(1, Number(a.parentInWater) + Number(b.parentInWater));
-    const have = minParents(blocks, day, Math.min(a.start, b.start), Math.max(a.end, b.end), countParents);
-    return have >= required ? 'combo' : null;
+  family: KidInfo[],
+): boolean {
+  const points = [...new Set(swims.flatMap((s) => [s.group.start, s.group.end]))].sort((x, y) => x - y);
+  for (let i = 0; i < points.length - 1; i++) {
+    const from = points[i];
+    const active = swims.filter((s) => s.group.start <= from && from < s.group.end);
+    if (active.length === 0) continue; // between classes everyone's together
+    if (minParents(blocks, day, from, points[i + 1], countParents) < adultsNeeded(active, family)) return false;
   }
-  const gap = a.start >= b.end ? a.start - b.end : b.start - a.end;
-  if (gap <= 30) return 'combo';
-  if (gap <= 60) return 'near';
-  return null;
+  return true;
 }
+
+// ---------------------------------------------------------------------------
+// Calendar items, outlines and compatibility
+
+/**
+ * Outline between two classes for different kids on `day`. Same pool and
+ * session: together or close by. Different pools: only overlapping classes,
+ * and only with `crossPool`; travel between pools is never assumed. Either way
+ * there must be enough parents while each class runs.
+ */
+export function pairOutlineOnDay(
+  a: Swim,
+  b: Swim,
+  day: Weekday,
+  blocks: AvailabilityBlock[],
+  countParents: boolean,
+  family: KidInfo[] = [],
+  crossPool = false,
+): Outline {
+  const ga = a.group;
+  const gb = b.group;
+  if (!ga.days.includes(day) || !gb.days.includes(day)) return null;
+  let outline: Outline = null;
+  if (ga.pool.id !== gb.pool.id) {
+    if (crossPool && overlaps(ga, gb) && datesOverlap(ga, gb)) outline = 'split';
+  } else if (ga.session.id === gb.session.id) {
+    const gap = overlaps(ga, gb) ? 0 : ga.start >= gb.end ? ga.start - gb.end : gb.start - ga.end;
+    if (gap <= 30) outline = 'combo';
+    else if (gap <= 60) outline = 'near';
+  }
+  if (!outline || !enoughAdults([a, b], day, blocks, countParents, family)) return null;
+  return outline;
+}
+
+const RANK = { combo: 3, split: 2, near: 1 } as const;
+const better = (o: Outline, than: Outline | undefined) => o !== null && (!than || RANK[o] > RANK[than]);
 
 /** The best outline across all the days two classes share. */
 export function pairOutline(
-  a: ClassGroup,
-  b: ClassGroup,
+  a: Swim,
+  b: Swim,
   blocks: AvailabilityBlock[],
   countParents: boolean,
+  family: KidInfo[] = [],
+  crossPool = false,
 ): Outline {
   let best: Outline = null;
-  for (const d of sharedDays(a, b)) {
-    const o = pairOutlineOnDay(a, b, d, blocks, countParents);
-    if (o === 'combo') return o;
-    if (o) best = o;
+  for (const d of sharedDays(a.group, b.group)) {
+    const o = pairOutlineOnDay(a, b, d, blocks, countParents, family, crossPool);
+    if (better(o, best)) best = o;
   }
   return best;
 }
 
 /**
- * Whether `g` can be taken alongside other kids' selected classes. Overlapping
- * classes need enough parents: at least one per pool, plus one per extra kid
- * in a parent-in-water class at that pool.
+ * Whether `g` can be taken alongside other kids' selected classes: while they
+ * overlap, there must be enough parents for all of them (see adultsNeeded).
  */
 export function isCompatible(
-  g: ClassGroup,
-  selected: ClassGroup[],
+  g: Swim,
+  selected: Swim[],
   blocks: AvailabilityBlock[],
   countParents: boolean,
+  family: KidInfo[] = [],
 ): boolean {
-  for (const d of g.days) {
-    const concurrent = selected.filter((s) => s.days.includes(d) && overlaps(s, g) && datesOverlap(s, g));
-    if (concurrent.length === 0) continue;
-    const points = new Set<number>([g.start]);
-    for (const s of concurrent) {
-      if (s.start > g.start && s.start < g.end) points.add(s.start);
-      if (s.end > g.start && s.end < g.end) points.add(s.end);
-    }
-    const sorted = [...points].sort((x, y) => x - y);
-    for (let i = 0; i < sorted.length; i++) {
-      const from = sorted[i];
-      const to = sorted[i + 1] ?? g.end;
-      const active = [g, ...concurrent.filter((s) => s.start <= from && from < s.end)];
-      const byPool = new Map<string, number>();
-      for (const c of active) byPool.set(c.pool.id, (byPool.get(c.pool.id) ?? 0) + Number(c.parentInWater));
-      let required = 0;
-      for (const piw of byPool.values()) required += Math.max(1, piw);
-      if (minParents(blocks, d, from, to, countParents) < required) return false;
-    }
+  for (const d of g.group.days) {
+    const concurrent = selected.filter(
+      (s) => s.group.days.includes(d) && overlaps(s.group, g.group) && datesOverlap(s.group, g.group),
+    );
+    if (concurrent.length > 0 && !enoughAdults([g, ...concurrent], d, blocks, countParents, family)) return false;
   }
   return true;
 }
@@ -324,6 +412,7 @@ export function buildCalendarItems(
   selections: Record<string, string>,
   blocks: AvailabilityBlock[],
   countParents: boolean,
+  crossPool = false,
 ): CalItem[] {
   const items: CalItem[] = [];
   for (const kid of kids) {
@@ -336,27 +425,29 @@ export function buildCalendarItems(
         outline: null,
         dayOutline: {},
         comboPartners: {},
+        unwatched: [],
         compatible: true,
         selected: selections[kid.child.id] === group.key,
       });
     }
   }
+  const swim = (i: CalItem): Swim => ({ kidId: i.kid.child.id, group: i.group });
 
   const hasSelection = new Set(items.filter((i) => i.selected).map((i) => i.kid.child.id));
   // Combos need both classes inside the parents' availability. Once a kid has a
   // selection, only that class can pair up for them.
   const isPartner = (i: CalItem) => i.available && (!hasSelection.has(i.kid.child.id) || i.selected);
 
-  const rank = { combo: 2, near: 1 } as const;
-  const better = (o: Outline, than: Outline | undefined) => o !== null && (!than || rank[o] > rank[than]);
   const bump = (i: CalItem, d: Weekday, o: Outline) => {
     if (better(o, i.outline)) i.outline = o;
     if (better(o, i.dayOutline[d])) i.dayOutline[d] = o;
   };
 
+  // Same-pool pairs only, unless cross-pool matches are on.
   const buckets = new Map<string, CalItem[]>();
   for (const i of items) {
-    const k = `${i.group.pool.id}|${i.group.session.id}`;
+    if (!isPartner(i)) continue;
+    const k = crossPool ? 'all' : `${i.group.pool.id}|${i.group.session.id}`;
     (buckets.get(k) ?? buckets.set(k, []).get(k)!).push(i);
   }
   for (const bucket of buckets.values()) {
@@ -364,9 +455,9 @@ export function buildCalendarItems(
       for (let y = x + 1; y < bucket.length; y++) {
         const a = bucket[x];
         const b = bucket[y];
-        if (a.kid.child.id === b.kid.child.id || !isPartner(a) || !isPartner(b)) continue;
+        if (a.kid.child.id === b.kid.child.id) continue;
         for (const d of sharedDays(a.group, b.group)) {
-          const o = pairOutlineOnDay(a.group, b.group, d, blocks, countParents);
+          const o = pairOutlineOnDay(swim(a), swim(b), d, blocks, countParents, kids, crossPool);
           if (!o) continue;
           bump(a, d, o);
           bump(b, d, o);
@@ -379,10 +470,25 @@ export function buildCalendarItems(
     }
   }
 
+  // A class that leaves a sibling unwatched on its own is still fine on a day
+  // it's matched with that sibling's class at the same time.
+  for (const i of items) {
+    if (!i.available) continue;
+    const short = i.group.days.some(
+      (d) =>
+        i.dayOutline[d] !== 'combo' &&
+        i.dayOutline[d] !== 'split' &&
+        !enoughAdults([swim(i)], d, blocks, countParents, kids),
+    );
+    if (!short) continue;
+    i.available = false;
+    i.unwatched = waitingKids([swim(i)], kids);
+  }
+
   const selectedItems = items.filter((i) => i.selected);
   for (const i of items) {
-    const others = selectedItems.filter((s) => s.kid.child.id !== i.kid.child.id).map((s) => s.group);
-    i.compatible = others.length === 0 || isCompatible(i.group, others, blocks, countParents);
+    const others = selectedItems.filter((s) => s.kid.child.id !== i.kid.child.id).map(swim);
+    i.compatible = others.length === 0 || isCompatible(swim(i), others, blocks, countParents, kids);
   }
   return items;
 }

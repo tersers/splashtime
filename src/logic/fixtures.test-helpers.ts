@@ -42,5 +42,15 @@ export function group(p: Partial<Program> & { start: string; days: Weekday[] }):
 }
 
 export function child(p: Partial<Child> = {}): Child {
-  return { id: `c${++n}`, name: '', birthYear: 2024, birthMonth: 1, preference: null, level: null, color: '#000', ...p };
+  return {
+    id: `c${++n}`,
+    name: '',
+    birthYear: 2024,
+    birthMonth: 1,
+    preference: null,
+    level: null,
+    color: '#000',
+    needsSupervision: null,
+    ...p,
+  };
 }

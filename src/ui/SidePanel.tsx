@@ -4,6 +4,7 @@ import type { KidInfo, PoolAvailability } from '../logic/model';
 import { ageInMonths, birthFromAge } from '../logic/model';
 import { distanceKm, lookupPostalCode } from '../logic/geo';
 import { KID_COLORS, newChild, type AppState } from '../state';
+import { SUPERVISE_UNDER_YEARS } from '../data/supervision';
 
 type Setter = (fn: (s: AppState) => Partial<AppState>) => void;
 
@@ -239,13 +240,33 @@ function KidsSection({ state, set, kids, today }: Props) {
         </div>
       </div>
       {kids.map((k) => (
-        <KidCard key={k.child.id} kid={k} set={set} today={today} usedColors={state.children.map((c) => c.color)} />
+        <KidCard
+          key={k.child.id}
+          kid={k}
+          set={set}
+          today={today}
+          usedColors={state.children.map((c) => c.color)}
+          siblings={kids.length > 1}
+        />
       ))}
     </section>
   );
 }
 
-function KidCard({ kid, set, today, usedColors }: { kid: KidInfo; set: Setter; today: string; usedColors: string[] }) {
+function KidCard({
+  kid,
+  set,
+  today,
+  usedColors,
+  siblings,
+}: {
+  kid: KidInfo;
+  set: Setter;
+  today: string;
+  usedColors: string[];
+  /** The supervision question only matters with 2+ kids. */
+  siblings: boolean;
+}) {
   const c = kid.child;
   const update = (patch: Partial<Child>) =>
     set((s) => ({ children: s.children.map((x) => (x.id === c.id ? { ...x, ...patch } : x)) }));
@@ -359,6 +380,23 @@ function KidCard({ kid, set, today, usedColors }: { kid: KidInfo; set: Setter; t
         </div>
       )}
 
+      {siblings && (
+        <div class="choice">
+          <label class="check">
+            <input
+              type="checkbox"
+              checked={kid.supervised}
+              onChange={(e) => update({ needsSupervision: e.currentTarget.checked })}
+            />
+            Needs supervision out of the water
+          </label>
+          <p class="hint">
+            While a parent is in the water with a sibling, another adult watches {kid.displayName}. On by default under{' '}
+            {SUPERVISE_UNDER_YEARS}.
+          </p>
+        </div>
+      )}
+
       <div class="colors" role="radiogroup" aria-label={`Colour for ${kid.displayName}`}>
         {KID_COLORS.map((col) => (
           <button
@@ -388,7 +426,9 @@ function AvailabilitySection({ state, set, countParents, paintMode, onPaintMode 
       <p class="hint">
         {painted
           ? 'Only your painted times count as available.'
-          : 'Right now every time counts as available. Paint your free times to narrow things down.'}
+          : countParents
+            ? 'Right now any time works, with 2 parents. Paint your free times to narrow things down.'
+            : 'Right now every time counts as available. Paint your free times to narrow things down.'}
       </p>
       <button
         type="button"
@@ -421,7 +461,8 @@ function AvailabilitySection({ state, set, countParents, paintMode, onPaintMode 
             ))}
           </div>
           <p class="hint">
-            Two parents let kids swim at the same time when a parent must be in the water, or at two different pools.
+            Two parents let kids swim at the same time when a parent must be in the water, or at two different pools,
+            and let one parent watch the kids out of the water while the other is in it.
           </p>
         </fieldset>
       )}

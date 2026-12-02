@@ -1,13 +1,19 @@
 import type { AvailabilityBlock, Weekday } from '../types';
 
 /**
+ * Parents assumed free at any time before anything is painted: the most the
+ * painter offers. Plenty of families can make any time work; painting narrows it.
+ */
+export const UNPAINTED_PARENTS = 2;
+
+/**
  * Availability semantics:
- * - No blocks at all: every time is open with 1 parent.
+ * - No blocks at all: every time is open with `UNPAINTED_PARENTS` parents.
  * - Otherwise only painted times are open, with the block's parent count
  *   (or 1 when the parent count isn't being asked).
  */
 export function parentsAt(blocks: AvailabilityBlock[], day: Weekday, minute: number, countParents: boolean): number {
-  if (blocks.length === 0) return 1;
+  if (blocks.length === 0) return UNPAINTED_PARENTS;
   for (const b of blocks) {
     if (b.day === day && b.start <= minute && minute < b.end) return countParents ? b.parents : 1;
   }
@@ -22,7 +28,7 @@ export function minParents(
   end: number,
   countParents: boolean,
 ): number {
-  if (blocks.length === 0) return 1;
+  if (blocks.length === 0) return UNPAINTED_PARENTS;
   // Parent count only changes at block boundaries, so checking those suffices.
   const points = new Set<number>([start]);
   for (const b of blocks) {

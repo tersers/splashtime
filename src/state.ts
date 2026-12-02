@@ -17,6 +17,8 @@ export interface AppState {
   selections: Record<string, string>;
   hideUnavailable: boolean;
   combosOnly: boolean;
+  /** Also match classes at the same time at different pools (a parent at each). */
+  crossPool: boolean;
   view: ViewMode;
   /** First visible day in day / 3-day views. */
   viewStart: number;
@@ -36,6 +38,7 @@ export function newChild(index: number, used: string[] = []): Child {
     preference: null,
     level: null,
     color,
+    needsSupervision: null,
   };
 }
 
@@ -52,6 +55,7 @@ export function initialState(): AppState {
     selections: {},
     hideUnavailable: false,
     combosOnly: false,
+    crossPool: false,
     view: typeof window !== 'undefined' && window.innerWidth < 900 ? '3day' : 'week',
     viewStart: 0,
     remember: false,

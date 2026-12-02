@@ -15,8 +15,11 @@ const VERSION = '1';
 /** Longest fragment we'll try to read; real plans are a few hundred characters. */
 const MAX_FRAGMENT = 6000;
 
-/** One swimmer: name, birth year, birth month, preference, level, color, picked class key. */
-type SharedKid = [string, number | null, number | null, CategoryPreference, string | null, string, string | null];
+/**
+ * One swimmer: name, birth year, birth month, preference, level, color, picked
+ * class key, and needs supervision (null: the age-based default; absent in older links).
+ */
+type SharedKid = [string, number | null, number | null, CategoryPreference, string | null, string, string | null, (boolean | null)?];
 /** One availability block: day, start, end, parents. */
 type SharedBlock = [number, number, number, number];
 
@@ -36,7 +39,16 @@ export function toPlan(s: PlanState): SharedPlan {
   return {
     t: s.termId,
     p: s.selectedPoolIds,
-    k: s.children.map((c) => [c.name, c.birthYear, c.birthMonth, c.preference, c.level, c.color, s.selections[c.id] ?? null]),
+    k: s.children.map((c) => [
+      c.name,
+      c.birthYear,
+      c.birthMonth,
+      c.preference,
+      c.level,
+      c.color,
+      s.selections[c.id] ?? null,
+      c.needsSupervision ?? null,
+    ]),
     a: s.availability.map((b) => [b.day, b.start, b.end, b.parents]),
     ...(s.paintParents === 2 ? { pp: 2 as const } : {}),
   };
@@ -59,13 +71,14 @@ export function fromPlan(raw: unknown, knownPools: ReadonlySet<string>): PlanSta
   const selections: Record<string, string> = {};
   for (const k of p.k) {
     if (!Array.isArray(k)) return null;
-    const [name, year, month, pref, level, color, pick] = k as unknown[];
+    const [name, year, month, pref, level, color, pick, supervise] = k as unknown[];
     const child = newChild(children.length, children.map((c) => c.color));
     child.name = str(name, 60) ?? '';
     child.birthYear = isInt(year, 1990, 2100) ? year : null;
     child.birthMonth = isInt(month, 1, 12) ? month : null;
     child.preference = pref === 'younger' || pref === 'older' ? pref : null;
     child.level = str(level, 120);
+    child.needsSupervision = typeof supervise === 'boolean' ? supervise : null;
     if (typeof color === 'string' && /^#[0-9a-f]{6}$/i.test(color)) child.color = color;
     const key = str(pick, 400);
     if (key) selections[child.id] = key;

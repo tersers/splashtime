@@ -231,7 +231,16 @@ export function App() {
           <div class="backdrop" onClick={() => setDrawerOpen(false)}>
             {/* Hints that tapping the grey area closes the panel. */}
             <span class="backdrop-hint" aria-hidden="true">
-              «
+              <svg viewBox="0 0 16 16">
+                <path
+                  d="M8.25 3.5 3.75 8l4.5 4.5M12.25 3.5 7.75 8l4.5 4.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
             </span>
           </div>
         )}

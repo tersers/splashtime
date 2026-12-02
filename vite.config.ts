@@ -32,7 +32,7 @@ function contentSecurityPolicy(): Plugin {
     "base-uri 'none'",
     "form-action 'none'",
   ].join('; ');
-  // Static hosts that read a `_headers` file (Cloudflare Pages, Netlify) also
+  // Static hosts that read a `_headers` file (Cloudflare, Netlify) also
   // send these as real HTTP headers, which can do a few things a <meta> can't.
   const headers = [
     '/*',

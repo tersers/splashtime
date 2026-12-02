@@ -12,8 +12,8 @@
     "test": "vitest run",
     "ingest": "node scripts/ingest/index.ts",
     "typecheck": "tsc && tsc -p scripts",
-    "pages:deploy": "pnpm build && wrangler pages deploy --branch main",
-    "pages:preview": "pnpm build && wrangler pages deploy --branch preview"
+    "cf:deploy": "pnpm build && wrangler deploy",
+    "cf:preview": "pnpm build && wrangler versions upload --preview-alias preview"
   },
   "dependencies": {
     "preact": "^11.2.0"

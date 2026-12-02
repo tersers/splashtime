@@ -1,5 +1,5 @@
 # Fetches every pool's swim lessons once a day and commits
-# src/data/schedule.json to main when anything changed. Cloudflare Pages builds
+# src/data/schedule.json to main when anything changed. Cloudflare builds
 # and deploys from main, so that commit is all it takes.
 #
 # A failed run (a booking site down, or a class name src/data/levels.ts doesn't

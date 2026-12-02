@@ -1,9 +1,14 @@
 {
-  // Cloudflare Pages, built from GitHub on every push to main: a static dist/ (no Workers, no server code).
+  // Cloudflare Workers static assets, built from GitHub on every push to main:
+  // `pnpm build` writes dist/, then `wrangler deploy` uploads it. No Worker
+  // script and no server code; Cloudflare reads dist/_headers for the
+  // security headers.
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "splashtime",
-  "pages_build_output_dir": "./dist",
   "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": "./dist"
+  },
   // Don't send wrangler usage metrics to Cloudflare.
   "send_metrics": false
 }

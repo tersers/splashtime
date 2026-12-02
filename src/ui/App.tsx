@@ -16,7 +16,7 @@ import { formatDate, todayString } from '../logic/time';
 import { forgetEverything, loadState, persistState, type AppState, type ViewMode } from '../state';
 import { Calendar, OUTLINE_LABEL, OutlineIcon, type SetupQuestion } from './Calendar';
 import { SidePanel } from './SidePanel';
-import { Summary } from './Summary';
+import { PickToast, PicksButton, Summary, unpickedKids, type PickNote } from './Summary';
 
 const idx = new CatalogIndex(catalog);
 const terms = listTerms(catalog);
@@ -26,6 +26,12 @@ export function App() {
   const [state, setState] = useState<AppState>(loadState);
   const [paintMode, setPaintMode] = useState(false);
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const [summaryOpen, setSummaryOpen] = useState(false);
+  const [pickNote, setPickNote] = useState<PickNote | null>(null);
+  const openSummary = () => {
+    setPickNote(null);
+    setSummaryOpen(true);
+  };
   /** Wide screens only: the details panel is hidden to give the calendar room. */
   const [panelCollapsed, setPanelCollapsed] = useState(false);
   const narrow = useMediaQuery(NARROW);
@@ -84,13 +90,23 @@ export function App() {
   else if (visible.filter((i) => i.group.days.some((d) => days.includes(d))).length === 0)
     emptyMessage = 'Nothing to show here with the current filters.';
 
-  const onSelect = (item: CalItem) =>
+  const onSelect = (item: CalItem) => {
+    if (item.selected) setPickNote(null);
+    else {
+      const left = unpickedKids(selected, kids).filter((k) => k.child.id !== item.kid.child.id);
+      setPickNote({
+        id: Date.now(),
+        text: multiKid ? `${item.group.program.name} picked for ${item.kid.displayName}.` : `${item.group.program.name} picked.`,
+        next: left.length > 0 ? `Still to pick: ${left.map((k) => k.displayName).join(', ')}.` : null,
+      });
+    }
     set((s) => {
       const selections = { ...s.selections };
       if (item.selected) delete selections[item.kid.child.id];
       else selections[item.kid.child.id] = item.group.key;
       return { selections };
     });
+  };
 
   const onPaint = (paintDays: Weekday[], start: number, end: number, parents: 0 | 1 | 2) =>
     set((s) => ({ availability: paintDays.reduce((acc, d) => paintRange(acc, d, start, end, parents), s.availability) }));
@@ -108,6 +124,7 @@ export function App() {
           <span aria-hidden="true">🏊 </span>Splashtime
         </h1>
         <p class="tagline">Swim lessons that fit your family, across Greater Victoria.</p>
+        <PicksButton selected={selected} kids={kids} onOpen={openSummary} />
       </header>
       <div class="layout">
         <aside id="panel" class="panel" aria-label="Your details">
@@ -287,9 +304,13 @@ export function App() {
               requestAnimationFrame(() => goToQuestion(which));
             }}
           />
+          <PickToast note={summaryOpen ? null : pickNote} onOpen={openSummary} onDismiss={() => setPickNote(null)} />
           <Summary
+            open={summaryOpen}
+            onClose={() => setSummaryOpen(false)}
             selected={selected}
             kids={kids}
+            onRemoveAll={() => set(() => ({ selections: {} }))}
             onRemove={(id) =>
               set((s) => {
                 const selections = { ...s.selections };

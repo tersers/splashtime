@@ -866,15 +866,74 @@ legend {
 
 /* ---------- Summary ---------- */
 
+/* Opens the summary, at the right end of the top bar. */
+.picks-btn {
+  flex-shrink: 0;
+  margin-left: auto;
+}
+.picks-count {
+  min-width: 22px;
+  padding: 1px 7px;
+  border-radius: 11px;
+  background: var(--primary-soft);
+  color: #041e49;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  animation: pop 0.35s ease-out;
+}
+.picks-btn.btn-primary .picks-count {
+  background: #fff;
+  color: var(--primary);
+}
+@keyframes pop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.35);
+  }
+}
+
 .summary {
+  width: min(1000px, calc(100vw - 32px));
+  max-height: calc(100vh - 48px);
+  padding: 0 20px 20px;
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.25);
+  color: var(--text);
+}
+.summary[open] {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  margin-top: 8px;
+}
+.summary::backdrop {
+  background: rgba(0, 0, 0, 0.4);
+}
+.summary-head {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0 8px;
+  background: var(--bg);
+}
+.summary-head-actions {
+  display: flex;
+  gap: 8px;
 }
 .summary h2 {
   font-size: 20px;
   font-weight: 500;
+}
+.summary-empty {
+  color: var(--muted);
+  max-width: 52ch;
+  padding-bottom: 8px;
 }
 .summary-grid {
   display: grid;
@@ -991,9 +1050,106 @@ legend {
   }
 }
 
+/* Note after a pick, pointing at the summary. */
+.toast-region {
+  position: fixed;
+  left: 50%;
+  bottom: 20px;
+  z-index: 30;
+  width: max-content;
+  max-width: calc(100vw - 24px);
+  transform: translateX(-50%);
+}
+.toast {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 8px 10px 16px;
+  border-radius: 12px;
+  background: #1f1f1f;
+  color: #fff;
+  font-size: 14px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
+  animation: toast-in 0.25s ease-out;
+}
+.toast p {
+  display: flex;
+  flex-direction: column;
+}
+.toast-next {
+  color: #c4c7c5;
+  font-size: 13px;
+}
+.toast-action {
+  flex-shrink: 0;
+  background: var(--primary-soft);
+  border-color: var(--primary-soft);
+  color: #041e49;
+}
+.toast-action:hover:not(:disabled) {
+  background: #c2d7fb;
+}
+.toast-close {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #c4c7c5;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+.toast-close:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+@media (max-width: 900px) {
+  .summary {
+    width: 100vw;
+    max-width: 100vw;
+    max-height: 100dvh;
+    height: 100dvh;
+    margin: 0;
+    border-radius: 0;
+    padding: 0 12px 16px;
+  }
+  .summary-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .topbar {
+    gap: 8px;
+  }
+  .logo {
+    font-size: 18px;
+  }
+  .menu-btn,
+  .picks-btn {
+    padding: 6px 10px;
+    white-space: nowrap;
+  }
+  .picks-label {
+    display: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .panel {
     transition: none;
+  }
+  .picks-count,
+  .toast {
+    animation: none;
   }
 }
 

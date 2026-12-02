@@ -6,8 +6,12 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
  * and the first line is shown as a heading. It replaces the native `title`
  * tooltip, which is slow to appear and easy to miss.
  *
- * The tooltip is aria-hidden: elements that use it should carry their own
- * aria-label with the same text.
+ * Add `data-tip-tap` to also open it with a click or tap (and close it with a
+ * second one), for help icons that need to work on touch screens.
+ *
+ * It's a popover, so it shows in the top layer, above modal dialogs. It is
+ * aria-hidden: elements that use it should carry their own aria-label with the
+ * same text.
  */
 
 /** Hover delay before the first tooltip appears. */
@@ -33,6 +37,8 @@ export function Tooltip() {
     let current: HTMLElement | null = null;
     let timer: number | undefined;
     let closedAt = 0;
+    /** The open tip was opened (or pinned) by a click, so a second click closes it. */
+    let tapped = false;
 
     const show = (el: HTMLElement, immediate: boolean) => {
       if (el === current) return;
@@ -48,6 +54,7 @@ export function Tooltip() {
       clearTimeout(timer);
       if (current) closedAt = performance.now();
       current = null;
+      tapped = false;
       setTarget(null);
     };
 
@@ -74,13 +81,24 @@ export function Tooltip() {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape' && current) hide();
     };
-    const onTouch = (e: PointerEvent) => {
-      if (e.pointerType === 'touch') hide();
+    const onDown = (e: PointerEvent) => {
+      // A tap elsewhere closes the tip; a tap on it is left for onClick to toggle.
+      if (e.pointerType === 'touch' && tipTarget(e.target) !== current) hide();
+    };
+    const onClick = (e: MouseEvent) => {
+      const el = tipTarget(e.target);
+      if (!el?.hasAttribute('data-tip-tap')) return;
+      if (el === current && tapped) hide();
+      else {
+        show(el, true);
+        tapped = true;
+      }
     };
 
     document.addEventListener('pointerover', onOver);
     document.addEventListener('pointerout', onOut);
-    document.addEventListener('pointerdown', onTouch);
+    document.addEventListener('pointerdown', onDown);
+    document.addEventListener('click', onClick);
     document.addEventListener('focusin', onFocusIn);
     document.addEventListener('focusout', onFocusOut);
     document.addEventListener('keydown', onKey);
@@ -90,7 +108,8 @@ export function Tooltip() {
       clearTimeout(timer);
       document.removeEventListener('pointerover', onOver);
       document.removeEventListener('pointerout', onOut);
-      document.removeEventListener('pointerdown', onTouch);
+      document.removeEventListener('pointerdown', onDown);
+      document.removeEventListener('click', onClick);
       document.removeEventListener('focusin', onFocusIn);
       document.removeEventListener('focusout', onFocusOut);
       document.removeEventListener('keydown', onKey);
@@ -125,6 +144,9 @@ export function Tooltip() {
       setPos(null);
       return;
     }
+    // Re-raise each time so it sits above any dialog opened since.
+    if (tip.matches(':popover-open')) tip.hidePopover();
+    tip.showPopover();
     const r = target.getBoundingClientRect();
     const w = tip.offsetWidth;
     const h = tip.offsetHeight;
@@ -143,6 +165,7 @@ export function Tooltip() {
       ref={tipRef}
       class={`tooltip ${pos ? 'shown' : ''} ${pos?.below ? 'below' : ''}`}
       style={pos ? { left: `${pos.left}px`, top: `${pos.top}px` } : undefined}
+      popover="manual"
       aria-hidden="true"
     >
       <div class="tooltip-head">{head}</div>

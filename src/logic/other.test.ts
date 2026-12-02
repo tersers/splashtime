@@ -3,7 +3,7 @@ import { catalog } from '../data/catalog';
 import { validateCatalog } from '../data/validate';
 import { isRangePainted, minParents, paintRange } from './availability';
 import { lookupPostalCode } from './geo';
-import { classScheduleIcs, firstClassDate, foldLine, registrationReminderIcs } from './ics';
+import { allPicksIcs, classScheduleIcs, firstClassDate, foldLine, registrationReminderIcs } from './ics';
 import { formatRange } from './time';
 import { group, testCatalog } from './fixtures.test-helpers';
 
@@ -80,6 +80,18 @@ describe('.ics export', () => {
     expect(ics).toContain('DTSTART;TZID=America/Vancouver:20261208T070000');
     expect(ics).toContain('TRIGGER:-PT15M');
     expect(ics).toContain('SUMMARY:Register: Preschool 2 (Ava)');
+  });
+
+  it('puts every pick and its registration reminder in one calendar', () => {
+    const h = group({ name: 'Swimmer 3', start: '17:00', days: [1] });
+    const ics = allPicksIcs([
+      { group: g, kidName: 'Ava' },
+      { group: h, kidName: 'Ben' },
+    ]);
+    expect(ics.match(/BEGIN:VCALENDAR/g)).toHaveLength(1);
+    expect(ics.match(/BEGIN:VEVENT/g)).toHaveLength(4);
+    expect(ics).toContain('SUMMARY:Preschool 2 (Ava)');
+    expect(ics).toContain('SUMMARY:Register: Swimmer 3 (Ben)');
   });
 
   it('folds long lines without splitting characters', () => {

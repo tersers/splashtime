@@ -981,6 +981,54 @@ legend {
 .pick dd {
   margin: 0;
 }
+.share-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0 16px;
+}
+.share-bar .help-tip {
+  margin-right: 8px;
+}
+/* Round "?" that explains something on hover, focus or tap (see Tooltip.tsx). */
+.help-tip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--muted);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: help;
+}
+.help-tip:hover {
+  border-color: var(--muted);
+  color: var(--text);
+}
+.help-tip:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+@media (pointer: coarse) {
+  /* A bigger tap target without a bigger circle. */
+  .help-tip {
+    position: relative;
+  }
+  .help-tip::after {
+    content: '';
+    position: absolute;
+    inset: -10px;
+  }
+}
+
 .pick-actions {
   display: flex;
   flex-wrap: wrap;
@@ -1281,6 +1329,11 @@ legend {
 /* Shared hover/focus tooltip (src/ui/Tooltip.tsx). */
 .tooltip {
   position: fixed;
+  /* Undo the browser's popover defaults (centered, bordered, scrolling). */
+  inset: auto;
+  margin: 0;
+  border: 0;
+  overflow: visible;
   left: 0;
   top: 0;
   z-index: 100;

@@ -1,6 +1,7 @@
-import { useEffect, useRef } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import type { CalItem, KidInfo } from '../logic/model';
-import { classScheduleIcs, downloadIcs, registrationReminderIcs } from '../logic/ics';
+import { allPicksIcs, classScheduleIcs, downloadIcs, registrationReminderIcs } from '../logic/ics';
+import { planUrl, type PlanState } from '../logic/share';
 import { countOccurrences, formatDate, formatDays, formatLocalDateTime, formatRange } from '../logic/time';
 
 function slug(s: string) {
@@ -34,6 +35,78 @@ export function PicksButton({ selected, kids, onOpen }: { selected: CalItem[]; k
   );
 }
 
+const LINK_HELP = [
+  'Nothing is saved on a server',
+  "The link itself holds your plan: your swimmers' names and ages, pools, picks and free times. Splashtime keeps no copy, so the link is the only way back to this plan.",
+  'Anyone with the link can open it. Your postal code and location are left out.',
+].join('\n');
+
+/** Phones and tablets get the system share sheet; everything else copies the link. */
+function canShare() {
+  return typeof navigator.share === 'function' && matchMedia('(pointer: coarse)').matches;
+}
+
+/** Share or copy a link that reopens these picks, and download them all as one calendar file. */
+function ShareBar({ plan, selected }: { plan: PlanState; selected: CalItem[] }) {
+  const [status, setStatus] = useState<'idle' | 'copied' | 'failed'>('idle');
+  useEffect(() => {
+    if (status === 'idle') return;
+    const t = setTimeout(() => setStatus('idle'), 2500);
+    return () => clearTimeout(t);
+  }, [status]);
+  const share = canShare();
+
+  const onLink = async () => {
+    const url = await planUrl(plan);
+    if (share) {
+      try {
+        await navigator.share({ title: 'Swim lesson picks', text: 'Our swim lesson picks on Splashtime', url });
+      } catch {
+        // Closing the share sheet rejects too; nothing to report.
+      }
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(url);
+      setStatus('copied');
+    } catch {
+      setStatus('failed');
+      prompt('Copy this link:', url);
+    }
+  };
+
+  return (
+    <div class="share-bar">
+      <button type="button" class="btn btn-primary" onClick={onLink}>
+        <span aria-hidden="true">🔗</span> {share ? 'Share link' : status === 'copied' ? 'Link copied' : 'Copy link'}
+      </button>
+      <button
+        type="button"
+        class="help-tip"
+        aria-label={`About the link. ${LINK_HELP.replace(/\n/g, '. ')}`}
+        data-tip={LINK_HELP}
+        data-tip-tap
+      >
+        ?
+      </button>
+      {selected.length > 1 && (
+        <button
+          type="button"
+          class="btn"
+          onClick={() =>
+            downloadIcs('swim-lessons.ics', allPicksIcs(selected.map((i) => ({ group: i.group, kidName: i.kid.displayName }))))
+          }
+        >
+          <span aria-hidden="true">📅</span> Add all to calendar (.ics)
+        </button>
+      )}
+      <span class="sr-only" role="status">
+        {status === 'copied' ? 'Link copied.' : status === 'failed' ? "Couldn't copy the link automatically." : ''}
+      </span>
+    </div>
+  );
+}
+
 /** Modal summary of every pick, with registration links and calendar downloads. */
 export function Summary({
   open,
@@ -42,7 +115,9 @@ export function Summary({
   kids,
   onRemove,
   onRemoveAll,
+  plan,
 }: {
+  plan: PlanState;
   open: boolean;
   onClose: () => void;
   selected: CalItem[];
@@ -92,6 +167,7 @@ export function Summary({
           dates, links and calendar reminders.
         </p>
       )}
+      {selected.length > 0 && <ShareBar plan={plan} selected={selected} />}
       {selected.length > 0 && <div class="summary-grid">
         {selected.map((item) => {
           const g = item.group;

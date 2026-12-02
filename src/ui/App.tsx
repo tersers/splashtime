@@ -1,11 +1,13 @@
-import { useCallback, useEffect, useMemo, useState } from 'preact/hooks';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { Weekday } from '../types';
 import { catalog } from '../data/catalog';
 import {
   CatalogIndex,
   buildCalendarItems,
   defaultTermId,
+  childDisplayName,
   deriveKid,
+  groupKey,
   listTerms,
   parentCountNeeded,
   poolAvailability,
@@ -13,6 +15,7 @@ import {
 } from '../logic/model';
 import { paintRange } from '../logic/availability';
 import { formatDate, todayString } from '../logic/time';
+import { decodePlan, isPlanFragment } from '../logic/share';
 import { forgetEverything, loadState, persistState, type AppState, type ViewMode } from '../state';
 import { Calendar, OUTLINE_LABEL, OutlineIcon, type SetupQuestion } from './Calendar';
 import { SidePanel } from './SidePanel';
@@ -21,6 +24,8 @@ import { PickToast, PicksButton, Summary, unpickedKids, type PickNote } from './
 const idx = new CatalogIndex(catalog);
 const terms = listTerms(catalog);
 const ALL_DAYS: Weekday[] = [0, 1, 2, 3, 4, 5, 6];
+const POOL_IDS = new Set(catalog.pools.map((p) => p.id));
+const GROUP_KEYS = new Set(catalog.programs.map(groupKey));
 
 export function App() {
   const [state, setState] = useState<AppState>(loadState);
@@ -45,6 +50,44 @@ export function App() {
   const set = useCallback((fn: (s: AppState) => Partial<AppState>) => setState((s) => ({ ...s, ...fn(s) })), []);
 
   useEffect(() => persistState(state), [state]);
+
+  // Open a shared plan from the link's fragment, on load and when another share link is pasted in.
+  const stateRef = useRef(state);
+  stateRef.current = state;
+  useEffect(() => {
+    const open = async () => {
+      if (!isPlanFragment(location.hash)) return;
+      const plan = await decodePlan(location.hash, POOL_IDS);
+      // Drop the fragment so a reload or later edits don't keep reapplying it.
+      history.replaceState(null, '', location.pathname + location.search);
+      if (!plan) {
+        setPickNote({ id: Date.now(), text: "That share link couldn't be read.", next: 'It may have been cut off when it was copied.' });
+        return;
+      }
+      const s = stateRef.current;
+      const hasPlan = s.selectedPoolIds.length > 0 || Object.keys(s.selections).length > 0;
+      if (hasPlan && !confirm('Open the shared plan? It replaces the swimmers, pools and picks you have here.')) return;
+      const missing: string[] = [];
+      const selections: Record<string, string> = {};
+      for (const [childId, key] of Object.entries(plan.selections)) {
+        if (GROUP_KEYS.has(key)) selections[childId] = key;
+        else {
+          const i = plan.children.findIndex((c) => c.id === childId);
+          missing.push(`${key.split('|')[2] ?? 'a class'} for ${childDisplayName(plan.children[i], i)}`);
+        }
+      }
+      setPaintMode(false);
+      setState((prev) => ({ ...prev, ...plan, selections }));
+      setPickNote({
+        id: Date.now(),
+        text: 'Opened a shared plan.',
+        next: missing.length > 0 ? `No longer listed by the pool: ${missing.join(', ')}.` : null,
+      });
+    };
+    void open();
+    window.addEventListener('hashchange', open);
+    return () => window.removeEventListener('hashchange', open);
+  }, []);
 
   const termId = terms.some((t) => t.id === state.termId) ? state.termId : defaultTermId(terms, today);
   const term = terms.find((t) => t.id === termId);
@@ -310,6 +353,7 @@ export function App() {
             onClose={() => setSummaryOpen(false)}
             selected={selected}
             kids={kids}
+            plan={state}
             onRemoveAll={() => set(() => ({ selections: {} }))}
             onRemove={(id) =>
               set((s) => {

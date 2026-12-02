@@ -81,7 +81,7 @@ export function firstClassDate(g: ClassGroup): string {
   return d;
 }
 
-export function classScheduleIcs(g: ClassGroup, kidName: string, now = new Date()): string {
+function classEvent(g: ClassGroup, kidName: string, now: Date): string[] {
   const first = firstClassDate(g);
   // UNTIL must be UTC when DTSTART has a TZID; the morning after the last day (UTC) covers PST and PDT.
   const until = `${addDays(g.endDate, 1).replace(/-/g, '')}T075959Z`;
@@ -95,25 +95,27 @@ export function classScheduleIcs(g: ClassGroup, kidName: string, now = new Date(
   ]
     .filter(Boolean)
     .join('\n');
-  return calendar([
-    [
-      'BEGIN:VEVENT',
-      `UID:class-${g.key.replace(/[^a-zA-Z0-9-]/g, '-')}-${kidName.replace(/[^a-zA-Z0-9]/g, '')}@splashtime`,
-      `DTSTAMP:${utcStamp(now)}`,
-      `DTSTART;TZID=${TZID}:${localStamp(first, g.start)}`,
-      `DTEND;TZID=${TZID}:${localStamp(first, g.end)}`,
-      `RRULE:FREQ=WEEKLY;BYDAY=${g.days.map((d) => ICS_DAYS[d]).join(',')};UNTIL=${until}`,
-      `SUMMARY:${escapeText(`${g.program.name} (${kidName})`)}`,
-      `LOCATION:${escapeText(`${g.pool.name}, ${g.pool.address}`)}`,
-      `DESCRIPTION:${escapeText(description)}`,
-      `URL:${registrationUrl(g)}`,
-      'END:VEVENT',
-    ],
-  ]);
+  return [
+    'BEGIN:VEVENT',
+    `UID:class-${g.key.replace(/[^a-zA-Z0-9-]/g, '-')}-${kidName.replace(/[^a-zA-Z0-9]/g, '')}@splashtime`,
+    `DTSTAMP:${utcStamp(now)}`,
+    `DTSTART;TZID=${TZID}:${localStamp(first, g.start)}`,
+    `DTEND;TZID=${TZID}:${localStamp(first, g.end)}`,
+    `RRULE:FREQ=WEEKLY;BYDAY=${g.days.map((d) => ICS_DAYS[d]).join(',')};UNTIL=${until}`,
+    `SUMMARY:${escapeText(`${g.program.name} (${kidName})`)}`,
+    `LOCATION:${escapeText(`${g.pool.name}, ${g.pool.address}`)}`,
+    `DESCRIPTION:${escapeText(description)}`,
+    `URL:${registrationUrl(g)}`,
+    'END:VEVENT',
+  ];
+}
+
+export function classScheduleIcs(g: ClassGroup, kidName: string, now = new Date()): string {
+  return calendar([classEvent(g, kidName, now)]);
 }
 
 /** Needs `g.session.registrationOpens`; callers only offer the reminder when it's known. */
-export function registrationReminderIcs(g: ClassGroup, kidName: string, now = new Date()): string {
+function reminderEvent(g: ClassGroup, kidName: string, now: Date): string[] {
   const opens = g.session.registrationOpens;
   if (!opens) throw new Error(`No registration date for ${g.session.id}`);
   const [date, time] = opens.split('T');
@@ -127,29 +129,41 @@ export function registrationReminderIcs(g: ClassGroup, kidName: string, now = ne
   ]
     .filter(Boolean)
     .join('\n');
-  return calendar([
-    [
-      'BEGIN:VEVENT',
-      `UID:register-${g.key.replace(/[^a-zA-Z0-9-]/g, '-')}-${kidName.replace(/[^a-zA-Z0-9]/g, '')}@splashtime`,
-      `DTSTAMP:${utcStamp(now)}`,
-      `DTSTART;TZID=${TZID}:${localStamp(date, start)}`,
-      `DTEND;TZID=${TZID}:${localStamp(date, start + 15)}`,
-      `SUMMARY:${escapeText(`Register: ${g.program.name} (${kidName})`)}`,
-      `DESCRIPTION:${escapeText(description)}`,
-      `URL:${registrationUrl(g)}`,
-      'BEGIN:VALARM',
-      'ACTION:DISPLAY',
-      `DESCRIPTION:${escapeText(`Swim registration opens soon: ${g.pool.name}`)}`,
-      'TRIGGER:-PT15M',
-      'END:VALARM',
-      'BEGIN:VALARM',
-      'ACTION:DISPLAY',
-      `DESCRIPTION:${escapeText(`Swim registration opens tomorrow: ${g.pool.name}`)}`,
-      'TRIGGER:-P1D',
-      'END:VALARM',
-      'END:VEVENT',
-    ],
-  ]);
+  return [
+    'BEGIN:VEVENT',
+    `UID:register-${g.key.replace(/[^a-zA-Z0-9-]/g, '-')}-${kidName.replace(/[^a-zA-Z0-9]/g, '')}@splashtime`,
+    `DTSTAMP:${utcStamp(now)}`,
+    `DTSTART;TZID=${TZID}:${localStamp(date, start)}`,
+    `DTEND;TZID=${TZID}:${localStamp(date, start + 15)}`,
+    `SUMMARY:${escapeText(`Register: ${g.program.name} (${kidName})`)}`,
+    `DESCRIPTION:${escapeText(description)}`,
+    `URL:${registrationUrl(g)}`,
+    'BEGIN:VALARM',
+    'ACTION:DISPLAY',
+    `DESCRIPTION:${escapeText(`Swim registration opens soon: ${g.pool.name}`)}`,
+    'TRIGGER:-PT15M',
+    'END:VALARM',
+    'BEGIN:VALARM',
+    'ACTION:DISPLAY',
+    `DESCRIPTION:${escapeText(`Swim registration opens tomorrow: ${g.pool.name}`)}`,
+    'TRIGGER:-P1D',
+    'END:VALARM',
+    'END:VEVENT',
+  ];
+}
+
+export function registrationReminderIcs(g: ClassGroup, kidName: string, now = new Date()): string {
+  return calendar([reminderEvent(g, kidName, now)]);
+}
+
+/** Every pick's weekly classes, plus a registration reminder for each pick whose opening date is known. */
+export function allPicksIcs(picks: { group: ClassGroup; kidName: string }[], now = new Date()): string {
+  return calendar(
+    picks.flatMap(({ group, kidName }) => [
+      classEvent(group, kidName, now),
+      ...(group.session.registrationOpens ? [reminderEvent(group, kidName, now)] : []),
+    ]),
+  );
 }
 
 export function downloadIcs(filename: string, content: string): void {

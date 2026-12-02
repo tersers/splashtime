@@ -63,7 +63,14 @@ interface Props {
   setup: { pools: boolean; ages: boolean } | null;
   /** Bring a setup question into view (opening the drawer on narrow screens). */
   onGoToQuestion: (which: SetupQuestion) => void;
+  /** Called with whether class cards are squeezed too narrow to read. */
+  onCrowded?: (crowded: boolean) => void;
 }
+
+/** Cards narrower than this (px) can't show more than a letter or two. */
+const CROWDED_CARD_PX = 40;
+/** How many such cards make the view feel crowded rather than having one busy slot. */
+const CROWDED_MIN_CARDS = 3;
 
 export type SetupQuestion = 'pools' | 'ages';
 
@@ -158,6 +165,23 @@ export function Calendar(props: Props) {
     if (scrollRef.current) scrollRef.current.scrollTop = 2.5 * HOUR_PX;
   }, []);
 
+  // Measure the laid-out cards, again whenever the calendar is resized.
+  const onCrowded = useRef(props.onCrowded);
+  onCrowded.current = props.onCrowded;
+  useEffect(() => {
+    const cols = colsRef.current;
+    if (!cols) return;
+    const check = () => {
+      const squeezed = [...cols.querySelectorAll<HTMLElement>('.event')].filter(
+        (e) => e.getBoundingClientRect().width < CROWDED_CARD_PX,
+      ).length;
+      onCrowded.current?.(squeezed >= CROWDED_MIN_CARDS);
+    };
+    check();
+    const ro = new ResizeObserver(check);
+    ro.observe(cols);
+    return () => ro.disconnect();
+  }, [items, days.length]);
 
   const effectiveParents = countParents ? paintParents : 1;
 

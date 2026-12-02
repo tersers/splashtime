@@ -3,6 +3,7 @@ import type { CalItem, KidInfo } from '../logic/model';
 import { allPicksIcs, classScheduleIcs, downloadIcs, registrationReminderIcs } from '../logic/ics';
 import { planUrl, type PlanState } from '../logic/share';
 import { countOccurrences, formatDate, formatDays, formatLocalDateTime, formatRange } from '../logic/time';
+import { Toast } from './Toast';
 
 function slug(s: string) {
   return s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -281,30 +282,7 @@ export interface PickNote {
   next: string | null;
 }
 
-/** Short note at the bottom of the screen after a pick, pointing at the summary. */
-export function PickToast({ note, onOpen, onDismiss }: { note: PickNote | null; onOpen: () => void; onDismiss: () => void }) {
-  useEffect(() => {
-    if (!note) return;
-    const t = setTimeout(onDismiss, 8000);
-    return () => clearTimeout(t);
-  }, [note?.id]);
-
-  return (
-    <div class="toast-region" role="status" aria-live="polite">
-      {note && (
-        <div class="toast" key={note.id}>
-          <p>
-            <strong>{note.text}</strong>
-            {note.next && <span class="toast-next">{note.next}</span>}
-          </p>
-          <button type="button" class="btn toast-action" onClick={onOpen}>
-            See your picks
-          </button>
-          <button type="button" class="toast-close" aria-label="Dismiss" onClick={onDismiss}>
-            ×
-          </button>
-        </div>
-      )}
-    </div>
-  );
+/** Short note after a pick, pointing at the summary. */
+export function PickToast({ note, onOpen, onDismiss }: { note: PickNote; onOpen: () => void; onDismiss: () => void }) {
+  return <Toast id={note.id} text={note.text} next={note.next} action="See your picks" onAction={onOpen} onDismiss={onDismiss} />;
 }

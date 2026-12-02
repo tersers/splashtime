@@ -20,6 +20,7 @@ import { forgetEverything, loadState, persistState, type AppState, type ViewMode
 import { Calendar, OUTLINE_LABEL, OutlineIcon, type SetupQuestion } from './Calendar';
 import { SidePanel } from './SidePanel';
 import { PickToast, PicksButton, Summary, unpickedKids, type PickNote } from './Summary';
+import { Toast, ToastRegion } from './Toast';
 
 const idx = new CatalogIndex(catalog);
 const terms = listTerms(catalog);
@@ -33,6 +34,10 @@ export function App() {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [summaryOpen, setSummaryOpen] = useState(false);
   const [pickNote, setPickNote] = useState<PickNote | null>(null);
+  /** Whether the week view's cards are squeezed too narrow to read. */
+  const [crowded, setCrowded] = useState(false);
+  /** The 3-day suggestion shows at most once per visit. */
+  const [crowdHint, setCrowdHint] = useState<'unseen' | 'showing' | 'done'>('unseen');
   const openSummary = () => {
     setPickNote(null);
     setSummaryOpen(true);
@@ -158,7 +163,14 @@ export function App() {
   const onPaint = (paintDays: Weekday[], start: number, end: number, parents: 0 | 1 | 2) =>
     set((s) => ({ availability: paintDays.reduce((acc, d) => paintRange(acc, d, start, end, parents), s.availability) }));
 
-  const setView = (view: ViewMode) => set((s) => ({ view, viewStart: view === 'week' ? 0 : s.viewStart }));
+  const setView = (view: ViewMode) => {
+    if (view !== 'week' && crowdHint === 'showing') setCrowdHint('done');
+    set((s) => ({ view, viewStart: view === 'week' ? 0 : s.viewStart }));
+  };
+
+  useEffect(() => {
+    if (crowdHint === 'unseen' && crowded && state.view === 'week' && !paintMode) setCrowdHint('showing');
+  }, [crowded, state.view, paintMode, crowdHint]);
   const shift = (by: number) => set((s) => ({ viewStart: (s.viewStart + by + 7) % 7 }));
 
   return (
@@ -371,13 +383,28 @@ export function App() {
             onSelect={onSelect}
             emptyMessage={emptyMessage}
             setup={setupDone ? null : setup}
+            onCrowded={setCrowded}
             onGoToQuestion={(which) => {
               if (narrow) setDrawerOpen(true);
               else setPanelCollapsed(false);
               requestAnimationFrame(() => goToQuestion(which));
             }}
           />
-          <PickToast note={summaryOpen ? null : pickNote} onOpen={openSummary} onDismiss={() => setPickNote(null)} />
+          <ToastRegion>
+            {summaryOpen ? null : pickNote ? (
+              <PickToast note={pickNote} onOpen={openSummary} onDismiss={() => setPickNote(null)} />
+            ) : crowdHint === 'showing' && state.view === 'week' && !paintMode ? (
+              <Toast
+                id="crowded"
+                text="The week is getting crowded."
+                next="3-day view gives each class room for its name and time."
+                action="Switch to 3 days"
+                onAction={() => setView('3day')}
+                onDismiss={() => setCrowdHint('done')}
+                timeoutMs={15000}
+              />
+            ) : null}
+          </ToastRegion>
           <Summary
             open={summaryOpen}
             onClose={() => setSummaryOpen(false)}

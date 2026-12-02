@@ -4,14 +4,14 @@
  * Most pools teach the Lifesaving Society's Swim for Life levels, under names
  * like "4 - Octopus", "Preschool 1 (Octopus) 🐙" or "SCP - Swim for Life:
  * Octopus"; all of those become "Preschool 1", so the level filter works across
- * pools. Oak Bay and West Shore run their own progressions, kept under their
- * own names.
+ * pools. Oak Bay, West Shore and the Y run their own progressions, kept under
+ * their own names.
  *
  * `pnpm ingest` fails on a class name that no rule matches or ignores, so a new
  * or renamed class gets looked at instead of silently disappearing.
  */
 
-export type LevelScheme = 'swim-for-life' | 'oak-bay' | 'west-shore';
+export type LevelScheme = 'swim-for-life' | 'oak-bay' | 'west-shore' | 'ymca';
 
 export interface Classified {
   categoryId: string;
@@ -83,7 +83,30 @@ const westShore: Rule[] = [
   { match: /^swim strong ([\d ,&]+)$/i, categoryId: 'swimmer', levels: (m) => numbers(m[1]).map((n) => `Swim Strong ${n}`) },
 ];
 
-const rules: Record<LevelScheme, Rule[]> = { 'swim-for-life': swimForLife, 'oak-bay': oakBay, 'west-shore': westShore };
+/**
+ * YMCA Learn to Swim, from names like "WHY Swim Lesson - Saturday 10:00am -
+ * Dolphin (6-12yrs)". Prefixed with "Y" because Oak Bay also has a Dolphin.
+ */
+const ymca: Rule[] = [
+  // "0-5yrs, parent participation required."
+  { match: /parent and tot/i, categoryId: 'parent-tot', levels: ['Y Parent & Tot'] },
+  // Preschool, ages 3–5, in the order the Y's descriptions give.
+  { match: /\bbobbers?\b/i, categoryId: 'preschool', levels: ['Y Bobber'] },
+  { match: /\bfloaters?\b/i, categoryId: 'preschool', levels: ['Y Floater'] },
+  { match: /\bgliders?\b/i, categoryId: 'preschool', levels: ['Y Glider'] },
+  { match: /\bdivers?\b/i, categoryId: 'preschool', levels: ['Y Diver'] },
+  { match: /\bsurfers?\b/i, categoryId: 'preschool', levels: ['Y Surfer'] },
+  { match: /\bjumpers?\b/i, categoryId: 'preschool', levels: ['Y Jumper'] },
+  // School age, 6–12.
+  { match: /\botter\b/i, categoryId: 'swimmer', levels: ['Y Otter'] },
+  { match: /\bseal\b/i, categoryId: 'swimmer', levels: ['Y Seal'] },
+  { match: /\bdolphin\b/i, categoryId: 'swimmer', levels: ['Y Dolphin'] },
+  { match: /\bswimmer\b/i, categoryId: 'swimmer', levels: ['Y Swimmer'] },
+  // "Star 1/Star 2", "Star 3/Star 4".
+  { match: /\bstar\s*\d+(?:\s*(?:\/|&|,)\s*(?:star\s*)?\d+)*/i, categoryId: 'swimmer', levels: (m) => numbers(m[0]).map((n) => `Y Star ${n}`) },
+];
+
+const rules: Record<LevelScheme, Rule[]> = { 'swim-for-life': swimForLife, 'oak-bay': oakBay, 'west-shore': westShore, ymca };
 
 /** Classes on the swim-lesson pages that aren't group lessons for kids. */
 const ignored =
@@ -123,6 +146,18 @@ export const levelOrder: string[] = [
   ...Array.from({ length: 6 }, (_, i) => `Swim Strokes ${i + 5}`),
   'Swim Strong 11',
   'Swim Strong 12',
+  'Y Parent & Tot',
+  'Y Bobber',
+  'Y Floater',
+  'Y Glider',
+  'Y Diver',
+  'Y Surfer',
+  'Y Jumper',
+  'Y Otter',
+  'Y Seal',
+  'Y Dolphin',
+  'Y Swimmer',
+  ...Array.from({ length: 6 }, (_, i) => `Y Star ${i + 1}`),
 ];
 
 /** Tidies a booking-site name: emoji, doubled spaces, "4- Octopus". */

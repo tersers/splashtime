@@ -19,6 +19,8 @@ export interface Pool {
   website: string;
   /** Set when the pool no longer runs lessons, e.g. "Closed for good in September 2026". */
   closed?: string;
+  /** Who can register, when it's not everyone; shown on each pick, e.g. "Lessons are for YMCA-YWCA members only." */
+  registrationNote?: string;
 }
 
 /** A season of programs at one pool (e.g. Winter 2027 at Oak Bay). */

@@ -14,10 +14,17 @@ export interface BuildResult extends Schedule {
   unmapped: { poolId: string; name: string }[];
 }
 
-/** "SCP - Swim for Life: Octopus" → "Octopus", "4 - Octopus" → "Octopus", "OAK BAY SWIM 1" → "Oak Bay Swim 1". */
+/**
+ * "SCP - Swim for Life: Octopus" → "Octopus", "4 - Octopus" → "Octopus", "OAK BAY SWIM 1" → "Oak Bay Swim 1",
+ * "WHY Swim Lesson - Saturday 10:00am - Dolphin (6-12yrs)" → "Dolphin".
+ */
 export function displayName(raw: string): string {
   let n = cleanName(raw)
     .replace(/^(SCP|GH) - /i, '')
+    .replace(/^WHY /, '')
+    .replace(/ - (mon|tues|wednes|thurs|fri|satur|sun)day \d{1,2}:\d{2} ?[ap]m\b/i, '')
+    .replace(/^Swim Lesson - /i, '')
+    .replace(/ \(\d+ ?- ?\d+ ?yrs\)$/i, '')
     .replace(/^Swim for Life: /i, '')
     .replace(/^LSS /i, '')
     .replace(/^\d+ - /, '');

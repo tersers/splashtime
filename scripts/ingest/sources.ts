@@ -10,11 +10,11 @@ import type { PoolSource } from './types.ts';
  */
 export const sources: Record<string, PoolSource> = {
   commonwealth: {
-    source: { platform: 'activenet', org: 'saanich', location: /Saanich Commonwealth Place/i, scheme: 'swim-for-life' },
+    source: { platform: 'activenet', org: 'saanich', location: /Saanich Commonwealth Place/i, names: /^\s*(SCP|GH)\s*-/i, scheme: 'swim-for-life' },
     registrationUrl: 'https://anc.ca.apm.activecommunities.com/saanich/activity/search?onlineSiteId=0&activity_select_param=2&activity_keyword=swim%20for%20life&viewMode=list',
   },
   'gordon-head': {
-    source: { platform: 'activenet', org: 'saanich', location: /Gordon Head Rec/i, scheme: 'swim-for-life' },
+    source: { platform: 'activenet', org: 'saanich', location: /Gordon Head Rec/i, names: /^\s*(SCP|GH)\s*-/i, scheme: 'swim-for-life' },
     registrationUrl: 'https://anc.ca.apm.activecommunities.com/saanich/activity/search?onlineSiteId=0&activity_select_param=2&activity_keyword=swim%20for%20life&viewMode=list',
   },
   'oak-bay': {
@@ -70,5 +70,17 @@ export const sources: Record<string, PoolSource> = {
       scheme: 'west-shore',
     },
     registrationUrl: 'https://explore.wspr.ca/Westshore/public/category/browse/pro_aqu_swi-les',
+  },
+  'westhills-y': {
+    source: {
+      platform: 'activenet',
+      // YMCA-YWCA of Vancouver Island. Kids' classes are named "WHY Swim Lesson - Saturday 10:00am - Dolphin (6-12yrs)".
+      org: 'vancouverislandy',
+      location: /Westhills/i,
+      names: /^WHY\b.*\bswim lesson\b/i,
+      scheme: 'ymca',
+    },
+    registrationUrl:
+      'https://anc.ca.apm.activecommunities.com/vancouverislandy/activity/search?onlineSiteId=0&activity_select_param=2&activity_keyword=WHY%20swim%20lesson&viewMode=list',
   },
 };

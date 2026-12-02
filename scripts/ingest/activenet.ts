@@ -1,9 +1,13 @@
 /**
- * Active Communities / ActiveNet (Saanich: Commonwealth Place, Gordon Head).
+ * Active Communities / ActiveNet (Saanich: Commonwealth Place, Gordon Head;
+ * YMCA-YWCA of Vancouver Island: Westhills Y).
  *
  * The public search page loads `rest/activities/list`, a JSON POST with paging
  * in a `page_info` header. It must be sorted (by name) or pages overlap and some
  * classes never show up. Times are Victoria local time.
+ *
+ * Some sites (the Y) leave the list's days and times blank; the activity page
+ * reads them from `rest/activity/detail/meetingandregistrationdates/<id>`.
  */
 import type { Weekday } from '../../src/types.ts';
 import { Session, minutesBetween, to24h } from './http.ts';
@@ -24,6 +28,30 @@ interface AnActivity {
   location?: { label?: string };
   detail_url: string;
   activity_online_start_time: string;
+}
+
+interface AnMeetings {
+  headers: { response_code: string; response_message: string };
+  body: {
+    meeting_and_registration_dates: {
+      activity_patterns: {
+        beginning_date: string;
+        ending_date: string;
+        pattern_dates: { weekdays: string; starting_time: string; ending_time: string }[];
+      }[];
+      enrollment_datetimes: { first_daytime_internet: string | null }[];
+    };
+  };
+}
+
+/** Days, times and dates for one class, from the list or the activity's own page. */
+interface AnSchedule {
+  days: string;
+  /** 24-hour "15:30". */
+  start: string;
+  end: string;
+  endDate: string;
+  opens?: string;
 }
 
 interface AnReply {
@@ -115,31 +143,68 @@ async function fetchUncached(org: string, keyword: string): Promise<AnActivity[]
   throw new Error(`${org}: search kept paging past 200 pages`);
 }
 
-/** Saanich prefixes its pool programs: "SCP - …" (Commonwealth Place) and "GH - …" (Gordon Head). */
-const LESSON_PREFIX = /^\s*(SCP|GH)\s*-/i;
+/** Reads days and times from the activity's meeting pattern, for sites whose list leaves them blank. */
+async function fetchSchedule(org: string, a: AnActivity): Promise<AnSchedule> {
+  const url = `https://anc.ca.apm.activecommunities.com/${org}/rest/activity/detail/meetingandregistrationdates/${a.id}?locale=en-US`;
+  const reply = await new Session().json<AnMeetings>(url, { headers: { Accept: 'application/json' } });
+  if (reply.headers.response_code !== '0000') throw new Error(`${org} ${a.number}: ${reply.headers.response_message}`);
+  const { activity_patterns: patterns, enrollment_datetimes: enrollment } = reply.body.meeting_and_registration_dates;
+  const slots = patterns.flatMap((p) => p.pattern_dates);
+  const times = new Set(slots.map((d) => `${d.starting_time}-${d.ending_time}`));
+  if (slots.length === 0 || times.size !== 1) throw new Error(`${org} ${a.number} "${a.name}": expected one meeting time, got ${times.size}`);
+  return {
+    days: slots.map((d) => d.weekdays).join(','),
+    start: slots[0].starting_time.slice(0, 5),
+    end: slots[0].ending_time.slice(0, 5),
+    endDate: patterns.map((p) => p.ending_date).sort().at(-1)!,
+    opens: enrollment[0]?.first_daytime_internet ?? undefined,
+  };
+}
 
-export async function fetchActiveNet(poolId: string, source: Extract<Source, { platform: 'activenet' }>): Promise<RawClass[]> {
-  const out: RawClass[] = [];
-  for (const a of await fetchAll(source.org, 'swim')) {
-    if (!LESSON_PREFIX.test(a.name) || !source.location.test(a.location?.label ?? '')) continue;
+async function scheduleOf(org: string, a: AnActivity): Promise<AnSchedule> {
+  if (a.days_of_week && a.time_range && a.date_range_end) {
     const [from, to] = a.time_range.split(/\s+-\s+/);
-    const start = to24h(from);
-    const noMax = a.age_max_year === 0 && a.age_max_month === 0;
-    out.push({
-      poolId,
-      name: a.name,
-      courseCode: a.number,
-      startDate: a.date_range_start,
-      endDate: a.date_range_end,
-      days: anDays(a.days_of_week),
-      start,
-      durationMin: minutesBetween(start, to24h(to)),
-      ageMinMonths: a.age_min_year * 12 + a.age_min_month,
-      // "At least 3 but less than 6": the upper bound is already exclusive.
-      ageMaxMonths: noMax ? 18 * 12 : a.age_max_year * 12 + a.age_max_month,
-      registrationUrl: a.detail_url.replace(/\?.*$/, ''),
-      registrationOpens: a.activity_online_start_time ? a.activity_online_start_time.slice(0, 16).replace(' ', 'T') : undefined,
-    });
+    return { days: a.days_of_week, start: to24h(from), end: to24h(to), endDate: a.date_range_end, opens: a.activity_online_start_time || undefined };
   }
-  return out;
+  return fetchSchedule(org, a);
+}
+
+/**
+ * This pool's lesson classes whose first class falls between `from` and `to`
+ * (the terms being fetched), so the per-class lookups stay few.
+ */
+export async function fetchActiveNet(
+  poolId: string,
+  source: Extract<Source, { platform: 'activenet' }>,
+  from: string,
+  to: string,
+): Promise<RawClass[]> {
+  const wanted = (await fetchAll(source.org, 'swim')).filter(
+    (a) =>
+      source.names.test(a.name) &&
+      source.location.test(a.location?.label ?? '') &&
+      a.date_range_start >= from &&
+      a.date_range_start <= to,
+  );
+  return Promise.all(
+    wanted.map(async (a): Promise<RawClass> => {
+      const s = await scheduleOf(source.org, a);
+      const noMax = a.age_max_year === 0 && a.age_max_month === 0;
+      return {
+        poolId,
+        name: a.name,
+        courseCode: a.number,
+        startDate: a.date_range_start,
+        endDate: s.endDate,
+        days: anDays(s.days),
+        start: s.start,
+        durationMin: minutesBetween(s.start, s.end),
+        ageMinMonths: a.age_min_year * 12 + a.age_min_month,
+        // "At least 3 but less than 6": the upper bound is already exclusive.
+        ageMaxMonths: noMax ? 18 * 12 : a.age_max_year * 12 + a.age_max_month,
+        registrationUrl: a.detail_url.replace(/\?.*$/, ''),
+        registrationOpens: s.opens ? s.opens.slice(0, 16).replace(' ', 'T') : undefined,
+      };
+    }),
+  );
 }

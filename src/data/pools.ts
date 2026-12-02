@@ -52,6 +52,17 @@ export const pools: Pool[] = [
     website: 'https://www.westshorerecreation.ca/',
   },
   {
+    // YMCA-YWCA of Vancouver Island.
+    id: 'westhills-y',
+    name: 'Westhills YMCA-YWCA',
+    shortName: 'Westhills Y',
+    address: '1319 Westhills Dr, Langford, BC',
+    lat: 48.4462,
+    lng: -123.5334,
+    website: 'https://vancouverislandy.com/',
+    registrationNote: 'Lessons are for YMCA-YWCA members only.',
+  },
+  {
     id: 'panorama',
     name: 'Panorama Recreation Centre',
     shortName: 'Panorama',

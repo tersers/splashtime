@@ -21,7 +21,7 @@ Lesson times come from the pools' own booking sites, fetched at build time, neve
 | Pools | Booking site | How |
 |---|---|---|
 | Oak Bay, Esquimalt, Panorama, SEAPARC | PerfectMind | JSON the booking pages load |
-| Commonwealth, Gordon Head | Active Communities | JSON the search page loads |
+| Commonwealth, Gordon Head, Westhills Y | Active Communities | JSON the search page loads (the Y: plus each class's meeting dates) |
 | Juan de Fuca | Intelligenz | HTML course lists |
 
 ```bash

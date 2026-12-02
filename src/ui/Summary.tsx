@@ -130,7 +130,7 @@ export function Summary({
                   {formatDays(g.days)} {formatRange(g.start, g.end)}
                   <br />
                   <span class="muted">
-                    {formatDate(g.startDate, false)} – {formatDate(g.endDate)} · {classes} classes
+                    {formatDate(g.startDate, false)} – {formatDate(g.endDate)} · {classes} {classes === 1 ? 'class' : 'classes'}
                   </span>
                 </dd>
                 {g.parentInWater && (
@@ -157,6 +157,12 @@ export function Summary({
                     <strong>Opens {formatLocalDateTime(opens)}</strong>
                   ) : (
                     <span class="muted">The pool hasn't said when it opens. Check its site.</span>
+                  )}
+                  {g.pool.registrationNote && (
+                    <>
+                      <br />
+                      {g.pool.registrationNote}
+                    </>
                   )}
                 </dd>
               </dl>

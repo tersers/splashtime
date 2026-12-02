@@ -48,6 +48,7 @@ export function validateCatalog(c: Catalog): string[] {
       err(`Pool ${p.id}: coordinates ${p.lat},${p.lng} are outside Greater Victoria`);
     }
     if (!isHttpsUrl(p.website)) err(`Pool ${p.id}: website must be an https URL`);
+    if (p.registrationNote !== undefined && !p.registrationNote.trim()) err(`Pool ${p.id}: registrationNote is empty`);
   }
 
   const validDateTime = (s: string) => DATETIME.test(s) && validDate(s.slice(0, 10));

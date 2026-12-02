@@ -1,7 +1,7 @@
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { Pool, TermConfig } from '../../src/types.ts';
 import { poolAvailability } from '../../src/logic/model.ts';
-import { anDays } from './activenet.ts';
+import { anDays, fetchActiveNet } from './activenet.ts';
 import { buildSchedule, displayName, termFor } from './build.ts';
 import { to24h } from './http.ts';
 import { izAges, izDate } from './intelligenz.ts';
@@ -46,6 +46,9 @@ describe('building the schedule', () => {
     expect(displayName('4- Octopus')).toBe('Octopus');
     expect(displayName('Preschool 1 (Octopus) 🐙')).toBe('Preschool 1 (Octopus)');
     expect(displayName('OAK BAY SWIM 1')).toBe('Oak Bay Swim 1');
+    expect(displayName('WHY Swim Lesson - Saturday 10:30am - Bobber  (3-5yrs)')).toBe('Bobber');
+    expect(displayName('WHY Swim Lesson - Wednesday 6:30pm - Star 1/Star 2 (6-12yrs)')).toBe('Star 1/Star 2');
+    expect(displayName('WHY Parent and Tot Swim Lesson - Wednesday 9:15am')).toBe('Parent and Tot Swim Lesson');
   });
 
   it('puts a class in the term its first class falls in', () => {
@@ -126,5 +129,69 @@ describe('building the schedule', () => {
     expect(poolAvailability(catalog, term, 'jdf')).toEqual({ posted: false, note: 'Winter 2027 schedule expected Sat, Dec 5' });
     const closed = { ...catalog, pools: [{ ...pools[0], closed: 'Closed for good' }, pools[1]] };
     expect(poolAvailability(closed, term, 'esq')).toEqual({ posted: false, note: 'Closed for good' });
+  });
+});
+
+describe('Active Communities', () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  const activity = {
+    age_min_year: 6,
+    age_min_month: 0,
+    age_max_year: 13,
+    age_max_month: 0,
+    location: { label: 'Langford Westhills Y' },
+    detail_url: 'https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson/24828?locale=en-US',
+    activity_online_start_time: '',
+  };
+  const list = [
+    // The Y leaves days, times and the end date blank in the list.
+    { ...activity, id: 24828, number: '29561', name: 'WHY Swim Lesson - Saturday 10:00am - Dolphin (6-12yrs)', days_of_week: '', time_range: '', date_range_start: '2027-01-09', date_range_end: '' },
+    { ...activity, id: 1, number: '1', name: 'Westhills Y Polar Bear Swim', days_of_week: '', time_range: '', date_range_start: '2027-01-01', date_range_end: '' },
+    { ...activity, id: 2, number: '2', name: 'WHY Swim Lesson - Saturday 10:00am - Otter (6-12yrs)', days_of_week: '', time_range: '', date_range_start: '2026-10-03', date_range_end: '2026-12-05' },
+  ];
+  const meetings = {
+    headers: { response_code: '0000', response_message: 'Successful' },
+    body: {
+      meeting_and_registration_dates: {
+        activity_patterns: [
+          { beginning_date: '2027-01-09', ending_date: '2027-03-13', pattern_dates: [{ weekdays: 'Sat', starting_time: '10:00:00', ending_time: '10:30:00' }] },
+        ],
+        enrollment_datetimes: [{ first_daytime_internet: '2026-12-14 12:00:00' }],
+      },
+    },
+  };
+
+  it('reads days and times from the activity page when the list leaves them blank', async () => {
+    const urls: string[] = [];
+    vi.stubGlobal('fetch', async (url: string) => {
+      urls.push(url);
+      const body = url.includes('/activities/list')
+        ? { headers: { response_code: '0000', response_message: '', page_info: { total_page: 1 } }, body: { activity_items: list } }
+        : meetings;
+      return new Response(JSON.stringify(body), { headers: { 'content-type': 'application/json' } });
+    });
+    const source = { platform: 'activenet', org: 'vancouverislandy', location: /Westhills/i, names: /^WHY\b.*\bswim lesson\b/i, scheme: 'ymca' } as const;
+    const out = await fetchActiveNet('westhills-y', source, '2026-12-28', '2027-03-14');
+    // Only the in-term lesson gets a meeting-dates lookup; the event and last term's class don't.
+    expect(urls.filter((u) => u.includes('meetingandregistrationdates'))).toEqual([
+      'https://anc.ca.apm.activecommunities.com/vancouverislandy/rest/activity/detail/meetingandregistrationdates/24828?locale=en-US',
+    ]);
+    expect(out).toEqual([
+      {
+        poolId: 'westhills-y',
+        name: 'WHY Swim Lesson - Saturday 10:00am - Dolphin (6-12yrs)',
+        courseCode: '29561',
+        startDate: '2027-01-09',
+        endDate: '2027-03-13',
+        days: [5],
+        start: '10:00',
+        durationMin: 30,
+        ageMinMonths: 72,
+        ageMaxMonths: 156,
+        registrationUrl: 'https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson/24828',
+        registrationOpens: '2026-12-14T12:00',
+      },
+    ]);
   });
 });

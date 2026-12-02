@@ -29,7 +29,7 @@ async function fetchPool(poolId: string, from: string, to: string): Promise<RawC
     case 'perfectmind':
       return fetchPerfectMind(poolId, source, from, to);
     case 'activenet':
-      return fetchActiveNet(poolId, source);
+      return fetchActiveNet(poolId, source, from, to);
     case 'intelligenz':
       return fetchIntelligenz(poolId, source);
   }

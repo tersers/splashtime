@@ -43,8 +43,22 @@ describe('classify', () => {
     });
   });
 
+  it('reads YMCA Learn to Swim names, and ignores the Y\'s adult classes', () => {
+    expect(classify('ymca', 'WHY Swim Lesson - Saturday 10:30am - Bobber  (3-5yrs)')).toEqual({ categoryId: 'preschool', levels: ['Y Bobber'] });
+    expect(classify('ymca', 'WHY Swim Lesson - Sunday 9:00am - Divers (3-5yrs)')).toEqual({ categoryId: 'preschool', levels: ['Y Diver'] });
+    expect(classify('ymca', 'WHY Swim Lesson - Saturday 10:00am - Dolphin (6-12yrs)')).toEqual({ categoryId: 'swimmer', levels: ['Y Dolphin'] });
+    expect(classify('ymca', 'WHY Swim Lesson - Wednesday 6:00pm - Swimmer (6-12yrs)')).toEqual({ categoryId: 'swimmer', levels: ['Y Swimmer'] });
+    expect(classify('ymca', 'WHY Swim Lesson - Wednesday 6:30pm - Star 3/Star 4 (6-12yrs)')).toEqual({
+      categoryId: 'swimmer',
+      levels: ['Y Star 3', 'Y Star 4'],
+    });
+    expect(classify('ymca', 'WHY Parent and Tot Swim Lesson - Wednesday 9:15am')).toEqual({ categoryId: 'parent-tot', levels: ['Y Parent & Tot'] });
+    expect(classify('ymca', 'WHY Adult/Teen Beginner Swim Lesson - Monday 6:30pm')).toBe('ignore');
+  });
+
   it('returns null for names it does not know, so ingest stops', () => {
     expect(classify('swim-for-life', 'Mermaid Academy')).toBeNull();
     expect(classify('oak-bay', 'Octopus')).toBeNull();
+    expect(classify('ymca', 'Octopus')).toBeNull();
   });
 });

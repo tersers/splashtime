@@ -40,6 +40,8 @@ export type Source =
       org: string;
       /** Matches the site's location label for this pool. */
       location: RegExp;
+      /** Matches the names of this pool's lesson classes among the site's "swim" search results. */
+      names: RegExp;
       scheme: LevelScheme;
     }
   | {

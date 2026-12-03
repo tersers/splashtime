@@ -7497,29 +7497,6 @@
    "classCount": 10
   },
   {
-   "id": "esquimalt-68741",
-   "name": "Octopus",
-   "poolId": "esquimalt",
-   "sessionId": "esquimalt-winter-2027",
-   "categoryId": "preschool",
-   "levels": [
-    "Preschool 1"
-   ],
-   "ageMinMonths": 36,
-   "ageMaxMonths": 72,
-   "days": [
-    2
-   ],
-   "start": "10:00",
-   "durationMin": 30,
-   "registrationUrl": "https://esquimalt.perfectmind.com/22948/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=392c0799-8e64-437d-aefe-b4e75a84eb40&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
-   "courseCode": "68741",
-   "price": 78.5,
-   "startDate": "2027-01-06",
-   "endDate": "2027-03-10",
-   "classCount": 10
-  },
-  {
    "id": "esquimalt-68742",
    "name": "Seahorse",
    "poolId": "esquimalt",
@@ -13262,6 +13239,281 @@
    "durationMin": 30,
    "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-2/174365",
    "courseCode": "179370",
+   "startDate": "2027-01-08",
+   "endDate": "2027-03-12"
+  },
+  {
+   "id": "gordon-head-179660",
+   "name": "Swimmer 1",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-1/174655",
+   "courseCode": "179660",
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "gordon-head-179663",
+   "name": "Jellyfish & Goldfish",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 1",
+    "Parent & Tot 2"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 24,
+   "days": [
+    5
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-jellyfish-goldfish/174658",
+   "courseCode": "179663",
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "gordon-head-179664",
+   "name": "Swimmer 6",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 6"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 60,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-6/174659",
+   "courseCode": "179664",
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "gordon-head-179665",
+   "name": "Swimmer 3",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 3"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "10:30",
+   "durationMin": 45,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-3/174660",
+   "courseCode": "179665",
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "gordon-head-179666",
+   "name": "Swimmer 4",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 4"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "11:15",
+   "durationMin": 45,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-4/174661",
+   "courseCode": "179666",
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "gordon-head-179720",
+   "name": "Swimmer 1",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    4
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-1/174715",
+   "courseCode": "179720",
+   "startDate": "2027-01-08",
+   "endDate": "2027-03-12"
+  },
+  {
+   "id": "gordon-head-179722",
+   "name": "Orca",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    4
+   ],
+   "start": "15:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-orca/174717",
+   "courseCode": "179722",
+   "startDate": "2027-01-08",
+   "endDate": "2027-03-12"
+  },
+  {
+   "id": "gordon-head-179724",
+   "name": "Swimmer 2",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    4
+   ],
+   "start": "15:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-2/174719",
+   "courseCode": "179724",
+   "startDate": "2027-01-08",
+   "endDate": "2027-03-12"
+  },
+  {
+   "id": "gordon-head-179726",
+   "name": "Sea Lion & Narwhal",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 4",
+    "Preschool 5"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    4
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-sea-lion-narwhal/174721",
+   "courseCode": "179726",
+   "startDate": "2027-01-08",
+   "endDate": "2027-03-12"
+  },
+  {
+   "id": "gordon-head-179772",
+   "name": "Swimmer 3",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 3"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    4
+   ],
+   "start": "16:45",
+   "durationMin": 45,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-3/174767",
+   "courseCode": "179772",
+   "startDate": "2027-01-08",
+   "endDate": "2027-03-12"
+  },
+  {
+   "id": "gordon-head-179773",
+   "name": "Crab",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    4
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-crab/174768",
+   "courseCode": "179773",
+   "startDate": "2027-01-08",
+   "endDate": "2027-03-12"
+  },
+  {
+   "id": "gordon-head-179774",
+   "name": "Crab",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    4
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-crab/174769",
+   "courseCode": "179774",
+   "startDate": "2027-01-08",
+   "endDate": "2027-03-12"
+  },
+  {
+   "id": "gordon-head-179775",
+   "name": "Orca",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    4
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-orca/174770",
+   "courseCode": "179775",
    "startDate": "2027-01-08",
    "endDate": "2027-03-12"
   },

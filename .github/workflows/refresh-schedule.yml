@@ -9,8 +9,9 @@ name: Refresh schedule
 
 on:
   schedule:
-    # 11 PM Victoria time, all year: PDT in summer, PST in winter.
-    - cron: '0 23 * * *'
+    # 6:30 AM Victoria time, all year (PDT in summer, PST in winter): the booking
+    # sites publish at 6 AM, so this leaves half an hour for them to finish loading.
+    - cron: '30 6 * * *'
       timezone: America/Vancouver
   workflow_dispatch:
 
@@ -28,7 +29,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - uses: pnpm/action-setup@v4 # reads the version from package.json's packageManager
+      - uses: pnpm/action-setup@v6 # reads the version from package.json's packageManager
 
       - uses: actions/setup-node@v5
         with:

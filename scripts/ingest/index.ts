@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 import { pools } from '../../src/data/pools.ts';
 import { terms } from '../../src/data/terms.ts';
 import { categories } from '../../src/data/categories.ts';
-import { levelOrder } from '../../src/data/levels.ts';
+import { levelAliases, levelSchemes } from '../../src/data/levels.ts';
 import { validateCatalog } from '../../src/data/validate.ts';
 import { addDays } from '../../src/logic/time.ts';
 import { fetchActiveNet } from './activenet.ts';
@@ -57,7 +57,7 @@ async function main() {
     );
     process.exit(1);
   }
-  const errors = validateCatalog({ pools, sessions, programs, categories, terms, levelOrder });
+  const errors = validateCatalog({ pools, sessions, programs, categories, terms, levelSchemes, levelAliases });
   if (errors.length > 0) {
     console.error(`The fetched schedule doesn't validate, so nothing was written:\n  - ${errors.join('\n  - ')}`);
     process.exit(1);

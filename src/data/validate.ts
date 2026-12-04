@@ -39,7 +39,9 @@ export function validateCatalog(c: Catalog): string[] {
   const poolIds = unique('pool', c.pools.map((p) => p.id));
   const sessionIds = unique('session', c.sessions.map((s) => s.id));
   const categoryIds = unique('category', c.categories.map((x) => x.id));
-  const levelOrder = unique('level', c.levelOrder);
+  const levelOrder = unique('level', c.levelSchemes.flatMap((s) => s.levels));
+  unique('level scheme', c.levelSchemes.map((s) => s.id));
+  for (const l of Object.keys(c.levelAliases)) if (!levelOrder.has(l)) err(`Alias for unknown level "${l}"`);
   unique('program', c.programs.map((p) => p.id));
 
   for (const p of c.pools) {
@@ -125,7 +127,7 @@ export function validateCatalog(c: Catalog): string[] {
     if (p.price !== undefined && !(p.price >= 0)) err(`${where}: price must be non-negative`);
     if (p.levels !== undefined) {
       if (p.levels.length === 0) err(`${where}: levels is empty`);
-      for (const l of p.levels) if (!levelOrder.has(l)) err(`${where}: level "${l}" isn't in levelOrder`);
+      for (const l of p.levels) if (!levelOrder.has(l)) err(`${where}: level "${l}" isn't in any level scheme`);
     }
     if (p.startDate !== undefined || p.endDate !== undefined) {
       if (!p.startDate || !p.endDate || !validDate(p.startDate) || !validDate(p.endDate)) err(`${where}: needs a valid start and end date`);

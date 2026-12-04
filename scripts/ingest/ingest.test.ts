@@ -124,7 +124,7 @@ describe('building the schedule', () => {
   it('marks pools without classes as not posted, with the expected date when known', () => {
     const term = { ...winter, pools: { jdf: { expectedPosting: '2026-12-05' } } };
     const built = buildSchedule([raw({})], [term], pools, sources);
-    const catalog = { pools, ...built, categories: [], terms: [term], levelOrder: [] };
+    const catalog = { pools, ...built, categories: [], terms: [term], levelSchemes: [], levelAliases: {} };
     expect(poolAvailability(catalog, term, 'esq')).toEqual({ posted: true });
     expect(poolAvailability(catalog, term, 'jdf')).toEqual({ posted: false, note: 'Winter 2027 schedule expected Sat, Dec 5' });
     const closed = { ...catalog, pools: [{ ...pools[0], closed: 'Closed for good' }, pools[1]] };

@@ -8,6 +8,7 @@ import {
   childDisplayName,
   deriveKid,
   groupKey,
+  levelSections,
   listTerms,
   parentCountNeeded,
   poolAvailability,
@@ -104,11 +105,16 @@ export function App() {
     [state.selectedPoolIds, postedPools],
   );
 
-  const kids = useMemo(() => {
-    // With no pools picked yet, use every posted pool so the age questions can still be answered.
-    const candidates = idx.programsFor(termId, selectedPools.size > 0 ? selectedPools : postedPools);
-    return state.children.map((c, i) => deriveKid(c, i, candidates, idx, today));
-  }, [state.children, termId, selectedPools, postedPools, today]);
+  // With no pools picked yet, use every posted pool so the age and level questions can still be answered.
+  const candidates = useMemo(
+    () => idx.programsFor(termId, selectedPools.size > 0 ? selectedPools : postedPools),
+    [termId, selectedPools, postedPools],
+  );
+  const levels = useMemo(() => levelSections(candidates, idx), [candidates]);
+  const kids = useMemo(
+    () => state.children.map((c, i) => deriveKid(c, i, candidates, idx, today)),
+    [state.children, candidates, today],
+  );
 
   const countParents = parentCountNeeded(kids, selectedPools.size);
   const multiKid = kids.length > 1;
@@ -132,13 +138,13 @@ export function App() {
   const firstDay = state.view === 'week' ? 0 : state.viewStart;
   const days = Array.from({ length: dayCount }, (_, i) => ALL_DAYS[(firstDay + i) % 7]);
 
-  const setup = { pools: selectedPools.size > 0, ages: kids.some((k) => k.hasAge) };
+  const setup = { pools: selectedPools.size > 0, ages: kids.some((k) => k.hasAge || k.hasLevel) };
   const setupDone = setup.pools && setup.ages;
 
   let emptyMessage: string | null = null;
   if (!setupDone) {
     // The setup prompt covers this case.
-  } else if (items.length === 0) emptyMessage = `No classes match in ${term?.name ?? 'this term'}. Try more pools, another level, or another term.`;
+  } else if (items.length === 0) emptyMessage = `No classes match in ${term?.name ?? 'this term'}. Try more pools, another level or age, or another term.`;
   else if (visible.filter((i) => i.group.days.some((d) => days.includes(d))).length === 0)
     emptyMessage = 'Nothing to show here with the current filters.';
 
@@ -216,6 +222,7 @@ export function App() {
             pools={catalog.pools}
             poolStatus={poolStatus}
             kids={kids}
+            levels={levels}
             today={today}
             onForget={() => {
               setPaintMode(false);

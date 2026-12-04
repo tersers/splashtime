@@ -9,10 +9,10 @@ The main workflow behind this tool is as follows:
 3. User enters how many kids they have.
 4. For each kid:
     a. Ask for name (optional, otherwise it'll use Swimmer 1, Swimmer 2).
-    b. Ask for age in years & months. Age is calculated on each pool's session start date, not today.
-    c. If the child has a choice between program categories, ask the user if they want the program for older children or younger children. This typically happens for tot swim (up to 2.5 years) and preschool swim (starting at 2 years). It depends on the development of the swimmer and the parent knows best. A choice exists when the child's eligible programs fall into more than one program category.
-    d. If the child's eligible programs in their chosen category span multiple skill levels (e.g., Preschool 1–5 or Swimmer 1–6), offer an optional level filter so the parent can narrow the calendar to their child's level.
-    e. With 2 or more kids, ask whether the kid **needs supervision out of the water**. It's ticked by default for kids under 8 today (`SUPERVISE_UNDER_YEARS` in `src/data/supervision.ts`) and unticked otherwise, including kids without an age yet.
+    b. Ask for age in years & months, and/or their swim level. Either one is enough to show classes; with both, a class must fit each. Age is calculated on each pool's session start date, not today.
+       - The level is a searchable dropdown with one section per naming scheme (Swim for Life, Oak Bay, West Shore, YMCA), listing only levels taught at the selected pools, in teaching order. Swim for Life levels also show and match the names pools print for them (e.g., "Preschool 1 · Octopus"). Levels aren't matched across schemes: picking "Tadpole" shows Oak Bay's Tadpole classes only. When an age is given, levels with no classes for that age are marked.
+    c. If the child has no level picked and has a choice between program categories, ask the user if they want the program for older children or younger children. This typically happens for tot swim (up to 2.5 years) and preschool swim (starting at 2 years). It depends on the development of the swimmer and the parent knows best. A choice exists when the child's eligible programs fall into more than one program category.
+    d. With 2 or more kids, ask whether the kid **needs supervision out of the water**. It's ticked by default for kids under 8 today (`SUPERVISE_UNDER_YEARS` in `src/data/supervision.ts`) and unticked otherwise, including kids without an age yet.
 5. Once classes show, offer (don't ask) to narrow them to when parents are free: a dismissible suggestion above the calendar opens painting mode, and the calendar toolbar keeps a button for it. It isn't one of the setup questions in the side panel, since an up-front availability step made people give up. Painting uses a weekly calendar where the parents paint time blocks, similar to dragging on Google Calendar. Use drag on desktop (15-minute increments) and tap to toggle on touch screens (30-minute increments).
     - Each block has a **parent count** (1 or 2 parents).
     - The parent count is only asked if there are **2 or more kids** AND (**at least one kid is eligible for a parent-in-water class** OR **more than one pool is selected**). Otherwise blocks are plain "available" and each counts as 1 parent.
@@ -81,7 +81,7 @@ Groups programs so the younger/older choice can be detected (e.g., Parent & Tot,
 - Name
 - Age (stored as birth year and month)
 - Younger/older program preference, if a choice exists
-- Optional skill level filter
+- Swim level (optional; instead of, or as well as, an age)
 - Colour
 
 ### Availability Block

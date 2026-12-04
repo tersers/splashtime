@@ -36,13 +36,36 @@ export interface KidInfo {
   index: number;
   displayName: string;
   hasAge: boolean;
+  /** A level is picked and some candidate class teaches it. */
+  hasLevel: boolean;
+  /**
+   * Levels with classes for the kid's age at the candidate pools, so the picker
+   * can mark the rest. Null without an age.
+   */
+  levelsForAge: Set<string> | null;
   /** Needs an adult watching them while out of the water (see needsSupervision). */
   supervised: boolean;
   /** Categories the child is eligible for, younger first. More than one means a choice exists. */
   categoryOptions: ProgramCategory[];
-  /** Skill levels in the chosen categories. More than one means a level filter is offered. */
-  levelOptions: string[];
   groups: ClassGroup[];
+}
+
+/** One level in the picker, with the pools that teach it. */
+export interface LevelOption {
+  level: string;
+  /** What pools print instead, e.g. "Octopus" for "Preschool 1". */
+  alias?: string;
+  /** Short names, in catalog order. */
+  poolNames: string[];
+}
+
+/** One naming scheme's levels in the picker, e.g. Swim for Life. */
+export interface LevelSection {
+  id: string;
+  name: string;
+  /** Short names of the candidate pools using this scheme. */
+  poolNames: string[];
+  options: LevelOption[];
 }
 
 /**
@@ -145,16 +168,6 @@ export function defaultTermId(terms: Term[], today: DateString): string | null {
   return (terms.find((t) => t.endDate >= today) ?? terms[terms.length - 1])?.id ?? null;
 }
 
-function compareLevels(order: readonly string[]) {
-  return (a: string, b: string) => {
-    const ia = order.indexOf(a);
-    const ib = order.indexOf(b);
-    if (ia >= 0 && ib >= 0) return ia - ib;
-    if (ia >= 0 || ib >= 0) return ia >= 0 ? -1 : 1;
-    return a.localeCompare(b, undefined, { numeric: true });
-  };
-}
-
 // ---------------------------------------------------------------------------
 // Catalog lookups and grouping
 
@@ -232,11 +245,17 @@ export function deriveKid(
 ): KidInfo {
   const displayName = childDisplayName(child, index);
   const hasAge = child.birthYear !== null && child.birthMonth !== null;
-  const eligible = candidates.filter((p) => {
+  const level = child.level;
+  // A level none of these pools teach (say its pool was unticked) is ignored.
+  const hasLevel = level !== null && candidates.some((p) => p.levels?.includes(level));
+  const fitsAge = (p: Program) => {
     // Age is measured on each pool's session start date, not today.
     const age = ageInMonths(child, idx.session(p).startDate);
     return age !== null && age >= p.ageMinMonths && age < p.ageMaxMonths;
-  });
+  };
+  const forAge = hasAge ? candidates.filter(fitsAge) : [];
+  // An age, a level, or both: with both, a class must fit each.
+  const eligible = hasLevel ? (hasAge ? forAge : candidates).filter((p) => p.levels!.includes(level!)) : forAge;
 
   const categoryOptions = [...new Map(eligible.map((p) => [p.categoryId, idx.category(p)])).values()].sort(
     (a, b) => a.order - b.order,
@@ -245,22 +264,51 @@ export function deriveKid(
   if (categoryOptions.length > 1 && child.preference === 'younger') chosen = [categoryOptions[0]];
   if (categoryOptions.length > 1 && child.preference === 'older') chosen = [categoryOptions[categoryOptions.length - 1]];
   const chosenIds = new Set(chosen.map((c) => c.id));
-  const inCategory = eligible.filter((p) => chosenIds.has(p.categoryId));
-
-  const levelOptions = [...new Set(inCategory.flatMap((p) => p.levels ?? []))].sort(compareLevels(idx.catalog.levelOrder));
-  const levelActive = levelOptions.length > 1 && child.level !== null && levelOptions.includes(child.level);
-  const shown = levelActive ? inCategory.filter((p) => p.levels?.includes(child.level!)) : inCategory;
+  const shown = eligible.filter((p) => chosenIds.has(p.categoryId));
 
   return {
     child,
     index,
     displayName,
     hasAge,
+    hasLevel,
+    levelsForAge: hasAge ? new Set(forAge.flatMap((p) => p.levels ?? [])) : null,
     supervised: needsSupervision(child, today),
     categoryOptions,
-    levelOptions,
     groups: groupSections(shown, idx),
   };
+}
+
+/**
+ * The level picker's sections: each scheme's levels that the candidate
+ * classes teach, in teaching order. Ages are left out so a parent can pick a
+ * level before (or instead of) giving one.
+ */
+export function levelSections(candidates: Program[], idx: CatalogIndex): LevelSection[] {
+  const poolsByLevel = new Map<string, Set<string>>();
+  for (const p of candidates) {
+    for (const l of p.levels ?? []) {
+      const set = poolsByLevel.get(l) ?? new Set<string>();
+      set.add(p.poolId);
+      poolsByLevel.set(l, set);
+    }
+  }
+  const names = (ids: Set<string>) => idx.catalog.pools.filter((p) => ids.has(p.id)).map((p) => p.shortName);
+  return idx.catalog.levelSchemes
+    .map((s) => {
+      const levels = s.levels.filter((l) => poolsByLevel.has(l));
+      const all = new Set(levels.flatMap((l) => [...poolsByLevel.get(l)!]));
+      return {
+        id: s.id,
+        name: s.name,
+        poolNames: names(all),
+        options: levels.map((l) => {
+          const alias = idx.catalog.levelAliases[l];
+          return { level: l, ...(alias && { alias }), poolNames: names(poolsByLevel.get(l)!) };
+        }),
+      };
+    })
+    .filter((s) => s.options.length > 0);
 }
 
 /**

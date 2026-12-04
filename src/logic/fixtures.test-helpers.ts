@@ -16,7 +16,11 @@ export const testCatalog: Catalog = {
   ],
   programs: [],
   terms: [{ id: 'w', name: 'Winter', startDate: '2027-01-04', endDate: '2027-03-14' }],
-  levelOrder: ['Parent & Tot 3', 'Preschool 1', 'Preschool 2', 'Preschool 3', 'Swimmer 1', 'Swimmer 2'],
+  levelSchemes: [
+    { id: 'sfl', name: 'Swim for Life', levels: ['Parent & Tot 3', 'Preschool 1', 'Preschool 2', 'Preschool 3', 'Swimmer 1', 'Swimmer 2'] },
+    { id: 'ob', name: 'Oak Bay', levels: ['Tadpole', 'Guppy'] },
+  ],
+  levelAliases: { 'Preschool 1': 'Octopus' },
 };
 
 export const idx = new CatalogIndex(testCatalog);

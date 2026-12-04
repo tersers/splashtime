@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { classify } from './levels.ts';
+import { classify, levelAliases, levelOrder } from './levels.ts';
 
 describe('classify', () => {
   it('reads Swim for Life names however each site writes them', () => {
@@ -60,5 +60,12 @@ describe('classify', () => {
     expect(classify('swim-for-life', 'Mermaid Academy')).toBeNull();
     expect(classify('oak-bay', 'Octopus')).toBeNull();
     expect(classify('ymca', 'Octopus')).toBeNull();
+  });
+});
+
+describe('level schemes', () => {
+  it('give every level one scheme, and aliases only to known levels', () => {
+    expect(new Set(levelOrder).size).toBe(levelOrder.length);
+    for (const l of Object.keys(levelAliases)) expect(levelOrder).toContain(l);
   });
 });

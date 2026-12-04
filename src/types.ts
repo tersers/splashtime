@@ -85,8 +85,18 @@ export interface Catalog {
   programs: Program[];
   /** Terms offered in the term picker, oldest first. */
   terms: TermConfig[];
-  /** Level names in teaching order, for sorting the level filter. */
-  levelOrder: string[];
+  /** Level naming schemes (one per section in the level picker), each in teaching order. */
+  levelSchemes: LevelSchemeInfo[];
+  /** Other names a level goes by, e.g. "Preschool 1" → "Octopus". */
+  levelAliases: Record<string, string>;
+}
+
+/** A family of level names some pools share, e.g. Swim for Life. */
+export interface LevelSchemeInfo {
+  id: string;
+  name: string;
+  /** In teaching order. */
+  levels: string[];
 }
 
 /** One season in the term picker (src/data/terms.ts). */
@@ -121,6 +131,7 @@ export interface Child {
   /** 1–12 */
   birthMonth: number | null;
   preference: CategoryPreference;
+  /** Their swim level, as the catalog names it. Picks classes with, or instead of, an age. */
   level: string | null;
   color: string;
   /**

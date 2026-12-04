@@ -112,53 +112,102 @@ const rules: Record<LevelScheme, Rule[]> = { 'swim-for-life': swimForLife, 'oak-
 const ignored =
   /private|home ?school|home learn|boost set|super set|practicum|lifeguard|camp|adult|teen|assessment|bronze|leadership|aquafit/i;
 
-/** Every level, in teaching order, for sorting the level filter. */
-export const levelOrder: string[] = [
-  'Parent & Tot 1',
-  'Parent & Tot 2',
-  'Parent & Tot 3',
-  'Preschool 1',
-  'Preschool 2',
-  'Preschool 3',
-  'Preschool 4',
-  'Preschool 5',
-  ...Array.from({ length: 9 }, (_, i) => `Swimmer ${i + 1}`),
-  'Splish Splashers',
-  'Bubble Blowers',
-  'Tiny Turtles',
-  'Tadpole',
-  'Guppy',
-  'Salamander',
-  'Otter',
-  'Stingray',
-  'Dolphin',
-  'Oak Bay Intro Swimmer',
-  ...Array.from({ length: 9 }, (_, i) => `Oak Bay Swim ${i + 1}`),
-  'Aqua Babies',
-  'Aqua Tots',
-  'Twos Beginner',
-  'Twos Advanced',
-  'Level 1 Starfish',
-  'Level 2 Jellyfish',
-  'Level 3 Snapper',
-  'Level 4 Dolphin',
-  ...Array.from({ length: 4 }, (_, i) => `Swim Safe ${i + 1}`),
-  ...Array.from({ length: 6 }, (_, i) => `Swim Strokes ${i + 5}`),
-  'Swim Strong 11',
-  'Swim Strong 12',
-  'Y Parent & Tot',
-  'Y Bobber',
-  'Y Floater',
-  'Y Glider',
-  'Y Diver',
-  'Y Surfer',
-  'Y Jumper',
-  'Y Otter',
-  'Y Seal',
-  'Y Dolphin',
-  'Y Swimmer',
-  ...Array.from({ length: 6 }, (_, i) => `Y Star ${i + 1}`),
+/**
+ * Each scheme's levels in teaching order. The level picker shows one section
+ * per scheme, so names that differ between pools never need matching up.
+ */
+export const levelSchemes: { id: LevelScheme; name: string; levels: string[] }[] = [
+  {
+    id: 'swim-for-life',
+    name: 'Swim for Life',
+    levels: [
+      'Parent & Tot 1',
+      'Parent & Tot 2',
+      'Parent & Tot 3',
+      'Preschool 1',
+      'Preschool 2',
+      'Preschool 3',
+      'Preschool 4',
+      'Preschool 5',
+      ...Array.from({ length: 9 }, (_, i) => `Swimmer ${i + 1}`),
+    ],
+  },
+  {
+    id: 'oak-bay',
+    name: 'Oak Bay',
+    levels: [
+      'Splish Splashers',
+      'Bubble Blowers',
+      'Tiny Turtles',
+      'Tadpole',
+      'Guppy',
+      'Salamander',
+      'Otter',
+      'Stingray',
+      'Dolphin',
+      'Oak Bay Intro Swimmer',
+      ...Array.from({ length: 9 }, (_, i) => `Oak Bay Swim ${i + 1}`),
+    ],
+  },
+  {
+    id: 'west-shore',
+    name: 'West Shore',
+    levels: [
+      'Aqua Babies',
+      'Aqua Tots',
+      'Twos Beginner',
+      'Twos Advanced',
+      'Level 1 Starfish',
+      'Level 2 Jellyfish',
+      'Level 3 Snapper',
+      'Level 4 Dolphin',
+      ...Array.from({ length: 4 }, (_, i) => `Swim Safe ${i + 1}`),
+      ...Array.from({ length: 6 }, (_, i) => `Swim Strokes ${i + 5}`),
+      'Swim Strong 11',
+      'Swim Strong 12',
+    ],
+  },
+  {
+    id: 'ymca',
+    name: 'YMCA',
+    levels: [
+      'Y Parent & Tot',
+      'Y Bobber',
+      'Y Floater',
+      'Y Glider',
+      'Y Diver',
+      'Y Surfer',
+      'Y Jumper',
+      'Y Otter',
+      'Y Seal',
+      'Y Dolphin',
+      'Y Swimmer',
+      ...Array.from({ length: 6 }, (_, i) => `Y Star ${i + 1}`),
+    ],
+  },
 ];
+
+/** Every level, in teaching order within each scheme, for sorting. */
+export const levelOrder: string[] = levelSchemes.flatMap((s) => s.levels);
+
+/**
+ * The names pools print for Swim for Life levels, which are stored by number.
+ * Parents know them from report cards ("Octopus"), so the picker shows and
+ * searches both.
+ */
+export const levelAliases: Record<string, string> = {
+  'Parent & Tot 1': 'Jellyfish',
+  'Parent & Tot 2': 'Goldfish',
+  'Parent & Tot 3': 'Seahorse',
+  'Preschool 1': 'Octopus',
+  'Preschool 2': 'Crab',
+  'Preschool 3': 'Orca',
+  'Preschool 4': 'Sea Lion',
+  'Preschool 5': 'Narwhal',
+  'Swimmer 7': 'Rookie Patrol',
+  'Swimmer 8': 'Ranger Patrol',
+  'Swimmer 9': 'Star Patrol',
+};
 
 /** Tidies a booking-site name: emoji, doubled spaces, "4- Octopus". */
 export function cleanName(name: string): string {
@@ -188,7 +237,8 @@ export function classify(scheme: LevelScheme, rawName: string): Classified | 'ig
   }
   // A name spanning two categories (none seen yet) needs a human to decide.
   if (levels.length === 0 || categories.size !== 1) return null;
-  if (levels.some((l) => !levelOrder.includes(l))) return null;
+  const known = levelSchemes.find((s) => s.id === scheme)!.levels;
+  if (levels.some((l) => !known.includes(l))) return null;
   levels.sort((a, b) => levelOrder.indexOf(a) - levelOrder.indexOf(b));
   return { categoryId: [...categories][0], levels, ...(parentInWater !== undefined && { parentInWater }) };
 }

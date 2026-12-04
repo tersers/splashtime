@@ -8,6 +8,7 @@ import {
   comboRuns,
   deriveKid,
   groupSections,
+  levelSections,
   adultsNeeded,
   isAvailable,
   needsSupervision,
@@ -73,13 +74,58 @@ describe('eligibility', () => {
     expect(deriveKid(child({ birthYear: 2022, birthMonth: 6 }), 0, all, idx).categoryOptions).toHaveLength(1);
   });
 
-  it('offers a level filter when the chosen category spans levels', () => {
+  it('shows a picked level at every pool without an age', () => {
+    const atB = prog({ name: 'Preschool 3', levels: ['Preschool 3'], poolId: 'b', sessionId: 'b-w', ageMinMonths: 36, ageMaxMonths: 72, start: '11:00', days: [5] });
+    const kid = deriveKid(child({ birthYear: null, birthMonth: null, level: 'Preschool 3' }), 0, [...all, atB], idx);
+    expect(kid.hasAge).toBe(false);
+    expect(kid.hasLevel).toBe(true);
+    expect(kid.levelsForAge).toBeNull();
+    expect(kid.groups.map((g) => g.pool.id)).toEqual(['a', 'b']);
+  });
+
+  it('with an age and a level, shows classes that fit both', () => {
     const four = child({ birthYear: 2022, birthMonth: 6 });
-    const kid = deriveKid(four, 0, all, idx);
-    expect(kid.levelOptions).toEqual(['Preschool 1', 'Preschool 3']);
+    expect(deriveKid(four, 0, all, idx).groups).toHaveLength(2);
     expect(deriveKid({ ...four, level: 'Preschool 3' }, 0, all, idx).groups.map((g) => g.program.name)).toEqual(['Preschool 3']);
-    // A stale level that no longer applies is ignored.
-    expect(deriveKid({ ...four, level: 'Swimmer 2' }, 0, all, idx).groups).toHaveLength(2);
+    // 29 months: Preschool 3 starts at 36, so nothing fits both.
+    const young = deriveKid(child({ birthYear: 2024, birthMonth: 8, level: 'Preschool 3' }), 0, all, idx);
+    expect(young.hasLevel).toBe(true);
+    expect(young.groups).toHaveLength(0);
+    expect([...young.levelsForAge!]).toEqual(['Parent & Tot 3', 'Preschool 1']);
+  });
+
+  it('a level settles the category, so there is no younger/older choice', () => {
+    const kid = deriveKid(child({ birthYear: 2024, birthMonth: 8, level: 'Preschool 1' }), 0, all, idx);
+    expect(kid.categoryOptions.map((c) => c.id)).toEqual(['pre']);
+    expect(kid.groups.map((g) => g.program.name)).toEqual(['Preschool 1']);
+  });
+
+  it('ignores a level none of the candidate classes teach', () => {
+    const four = child({ birthYear: 2022, birthMonth: 6, level: 'Swimmer 2' });
+    const kid = deriveKid(four, 0, all, idx);
+    expect(kid.hasLevel).toBe(false);
+    expect(kid.groups).toHaveLength(2);
+    // With no age either, nothing shows.
+    expect(deriveKid({ ...four, birthYear: null }, 0, all, idx).groups).toHaveLength(0);
+  });
+
+  it('lists levels by scheme, in teaching order, with the pools that teach each', () => {
+    const tadpole = prog({ name: 'Tadpole', levels: ['Tadpole'], poolId: 'b', sessionId: 'b-w', start: '09:00', days: [5] });
+    const pre1AtB = prog({ ...pre1, id: 'pre1b', poolId: 'b', sessionId: 'b-w' });
+    const sections = levelSections([pre3, tadpole, pre1, tot, pre1AtB], idx);
+    expect(sections).toEqual([
+      {
+        id: 'sfl',
+        name: 'Swim for Life',
+        poolNames: ['A', 'B'],
+        options: [
+          { level: 'Parent & Tot 3', poolNames: ['A'] },
+          { level: 'Preschool 1', alias: 'Octopus', poolNames: ['A', 'B'] },
+          { level: 'Preschool 3', poolNames: ['A'] },
+        ],
+      },
+      { id: 'ob', name: 'Oak Bay', poolNames: ['B'], options: [{ level: 'Tadpole', poolNames: ['B'] }] },
+    ]);
   });
 
   it('groups identical parallel sections', () => {

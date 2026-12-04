@@ -1,6 +1,6 @@
 import type { Catalog, Program, Session } from '../types.ts';
 import { categories } from './categories.ts';
-import { levelOrder } from './levels.ts';
+import { levelAliases, levelSchemes } from './levels.ts';
 import { pools } from './pools.ts';
 import schedule from './schedule.json' with { type: 'json' };
 import { terms } from './terms.ts';
@@ -12,5 +12,6 @@ export const catalog: Catalog = {
   categories,
   programs: schedule.programs as Program[],
   terms,
-  levelOrder,
+  levelSchemes,
+  levelAliases,
 };

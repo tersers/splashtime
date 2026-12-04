@@ -1,10 +1,11 @@
 import { useState } from 'preact/hooks';
 import type { Child, Pool } from '../types';
-import type { KidInfo, PoolAvailability } from '../logic/model';
+import type { KidInfo, LevelSection, PoolAvailability } from '../logic/model';
 import { ageInMonths, birthFromAge } from '../logic/model';
 import { distanceKm, lookupPostalCode } from '../logic/geo';
 import { KID_COLORS, newChild, type AppState } from '../state';
 import { SUPERVISE_UNDER_YEARS } from '../data/supervision';
+import { LevelPicker, levelLabel } from './LevelPicker';
 
 type Setter = (fn: (s: AppState) => Partial<AppState>) => void;
 
@@ -15,6 +16,8 @@ interface Props {
   /** Pools that haven't posted the chosen term's schedule can't be picked. */
   poolStatus: Map<string, PoolAvailability>;
   kids: KidInfo[];
+  /** The level picker's choices at the pools in play. */
+  levels: LevelSection[];
   today: string;
   onForget: () => void;
 }
@@ -199,7 +202,7 @@ function PoolsSection({ state, set, pools, poolStatus }: Props) {
   );
 }
 
-function KidsSection({ state, set, kids, today }: Props) {
+function KidsSection({ state, set, kids, levels, today }: Props) {
   const setCount = (n: number) =>
     set((s) => {
       const count = Math.max(1, Math.min(KID_COLORS.length, n));
@@ -239,6 +242,7 @@ function KidsSection({ state, set, kids, today }: Props) {
         <KidCard
           key={k.child.id}
           kid={k}
+          levels={levels}
           set={set}
           today={today}
           usedColors={state.children.map((c) => c.color)}
@@ -251,12 +255,14 @@ function KidsSection({ state, set, kids, today }: Props) {
 
 function KidCard({
   kid,
+  levels,
   set,
   today,
   usedColors,
   siblings,
 }: {
   kid: KidInfo;
+  levels: LevelSection[];
   set: Setter;
   today: string;
   usedColors: string[];
@@ -277,6 +283,11 @@ function KidCard({
   const younger = kid.categoryOptions[0];
   const older = kid.categoryOptions[kid.categoryOptions.length - 1];
   const idp = `kid-${c.id}`;
+  const level = kid.hasLevel ? levels.flatMap((s) => s.options).find((o) => o.level === c.level) : undefined;
+  let hint: string | null = null;
+  if (level && kid.hasAge && kid.groups.length === 0) hint = `No ${levelLabel(level)} classes for their age at these pools.`;
+  else if (level && !kid.hasAge) hint = `Showing every ${levelLabel(level)} class. Add an age to hide ones they're too young or old for.`;
+  else if (kid.hasAge) hint = "Eligibility uses their age on each pool's session start date.";
 
   return (
     <div class="kid" style={{ '--kid': c.color }}>
@@ -328,7 +339,24 @@ function KidCard({
           ))}
         </select>
       </fieldset>
-      {kid.hasAge && <p class="hint">Eligibility uses their age on each pool's session start date.</p>}
+      {levels.length > 0 && (
+        <div class="or">
+          or
+        </div>
+      )}
+      {levels.length > 0 && (
+        <div class="field">
+          <label for={`${idp}-level`}>Swim level</label>
+          <LevelPicker
+            id={`${idp}-level`}
+            value={c.level}
+            sections={levels}
+            levelsForAge={kid.levelsForAge}
+            onChange={(l) => update({ level: l })}
+          />
+        </div>
+      )}
+      {hint && <p class="hint">{hint}</p>}
 
       {choice && (
         <fieldset class="choice">
@@ -348,32 +376,13 @@ function KidCard({
                   type="radio"
                   name={`${idp}-pref`}
                   checked={c.preference === value}
-                  onChange={() => update({ preference: value, level: null })}
+                  onChange={() => update({ preference: value })}
                 />
                 {label}
               </label>
             ))}
           </div>
         </fieldset>
-      )}
-
-      {kid.levelOptions.length > 1 && (
-        <div class="row">
-          <label for={`${idp}-level`}>Level (optional)</label>
-          <select
-            id={`${idp}-level`}
-            class="input"
-            value={c.level && kid.levelOptions.includes(c.level) ? c.level : ''}
-            onChange={(e) => update({ level: e.currentTarget.value || null })}
-          >
-            <option value="">All levels</option>
-            {kid.levelOptions.map((l) => (
-              <option value={l} key={l}>
-                {l}
-              </option>
-            ))}
-          </select>
-        </div>
       )}
 
       {siblings && (

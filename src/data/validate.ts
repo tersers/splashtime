@@ -1,4 +1,4 @@
-import type { Catalog } from '../types.ts';
+import type { Catalog, StagedPosting } from '../types.ts';
 
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const DATETIME = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/;
@@ -64,7 +64,14 @@ export function validateCatalog(c: Catalog): string[] {
     if (i > 0 && t.startDate < c.terms[i - 1].startDate) err(`Term ${t.id}: terms must be listed oldest first`);
     for (const [poolId, info] of Object.entries(t.pools ?? {})) {
       if (!poolIds.has(poolId)) err(`Term ${t.id}: unknown pool ${poolId}`);
-      if (info.expectedPosting !== undefined && !validDate(info.expectedPosting)) err(`Term ${t.id}, ${poolId}: expectedPosting must be YYYY-MM-DD`);
+      const postings: StagedPosting[] = typeof info.expectedPosting === 'string' ? [{ at: info.expectedPosting }] : (info.expectedPosting ?? []);
+      for (const step of postings) {
+        if (!validDate(step.at) && !validDateTime(step.at)) err(`Term ${t.id}, ${poolId}: expectedPosting must be YYYY-MM-DD or YYYY-MM-DDTHH:MM`);
+        for (const cat of step.categories ?? []) if (!categoryIds.has(cat)) err(`Term ${t.id}, ${poolId}: expectedPosting names unknown category ${cat}`);
+      }
+      if (postings.filter((step) => !step.categories).length > 1) {
+        err(`Term ${t.id}, ${poolId}: only one expectedPosting step can leave out categories`);
+      }
       if (info.registrationOpens !== undefined && !validDateTime(info.registrationOpens)) {
         err(`Term ${t.id}, ${poolId}: registrationOpens must be YYYY-MM-DDTHH:MM`);
       }

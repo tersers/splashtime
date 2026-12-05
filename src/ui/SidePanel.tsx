@@ -178,7 +178,7 @@ function PoolsSection({ state, set, pools, poolStatus }: Props) {
                   type="checkbox"
                   checked={open && selected.has(pool.id)}
                   disabled={!open}
-                  aria-describedby={open ? undefined : noteId}
+                  aria-describedby={status?.note ? noteId : undefined}
                   onChange={(e) => toggle(pool.id, e.currentTarget.checked)}
                 />
                 <span>
@@ -187,7 +187,7 @@ function PoolsSection({ state, set, pools, poolStatus }: Props) {
                     {km !== null && <strong>{km < 10 ? km.toFixed(1) : Math.round(km)} km · </strong>}
                     {pool.address}
                   </span>
-                  {!open && status?.note && (
+                  {status?.note && (
                     <span class="pool-note" id={noteId}>
                       {status.note}
                     </span>

@@ -116,10 +116,24 @@ export interface TermConfig {
 }
 
 export interface PoolTermInfo {
-  /** When the pool says this term's schedule goes online, if it hasn't yet. */
-  expectedPosting?: DateString;
+  /**
+   * When the pool says this term's schedule goes online, if it hasn't yet: a
+   * date, a Victoria wall-clock `YYYY-MM-DDTHH:MM`, or a list of those for
+   * pools that post some programs before others.
+   */
+  expectedPosting?: DateString | LocalDateTimeString | StagedPosting[];
   /** When registration opens, for booking sites that don't publish it. */
   registrationOpens?: LocalDateTimeString;
+}
+
+/** One step of a schedule that goes online in stages. */
+export interface StagedPosting {
+  /** A date or a Victoria wall-clock `YYYY-MM-DDTHH:MM`. */
+  at: DateString | LocalDateTimeString;
+  /** Category ids posted then; omitted means every category no other step names. */
+  categories?: string[];
+  /** What the pool calls this group, e.g. "preschool". Defaults to "other programs". */
+  label?: string;
 }
 
 export type CategoryPreference = 'younger' | 'older' | null;

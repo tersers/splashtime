@@ -16,7 +16,12 @@ export const terms: TermConfig[] = [
     startDate: '2027-01-04',
     endDate: '2027-03-14',
     pools: {
-      'juan-de-fuca': { expectedPosting: '2026-12-05' },
+      'juan-de-fuca': {
+        expectedPosting: [
+          { at: '2026-12-07T12:00', categories: ['parent-tot', 'preschool'], label: 'preschool' },
+          { at: '2026-12-08T12:00', label: 'other programs' },
+        ],
+      },
     },
   },
 ];

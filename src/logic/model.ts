@@ -7,12 +7,13 @@ import type {
   Program,
   ProgramCategory,
   Session,
+  StagedPosting,
   TermConfig,
   Weekday,
 } from '../types';
 import { SUPERVISE_UNDER_YEARS } from '../data/supervision';
 import { minParents } from './availability';
-import { formatDate, parseTime } from './time';
+import { formatClock, formatDate, parseTime } from './time';
 
 export interface ClassGroup {
   /** Identifies identical parallel sections: same pool, session, class, days and time. */
@@ -108,7 +109,10 @@ export type Term = TermConfig;
 /** Whether a pool can be picked in a term, and why not. */
 export interface PoolAvailability {
   posted: boolean;
-  /** Shown on a pool that can't be picked: "Closed for good…", "Schedule expected Sat, Dec 5". */
+  /**
+   * Shown on a pool that can't be picked ("Closed for good…", "Schedule expected
+   * Sat, Dec 5"), or on a posted pool whose remaining programs are still due.
+   */
   note?: string;
 }
 
@@ -158,9 +162,25 @@ export function poolAvailability(catalog: Catalog, term: Term | undefined, poolI
   if (pool?.closed) return { posted: false, note: pool.closed };
   if (!term) return { posted: false, note: 'No schedule' };
   const session = catalog.sessions.find((s) => s.poolId === poolId && s.termId === term.id);
-  if (session && catalog.programs.some((p) => p.sessionId === session.id)) return { posted: true };
+  const posted = new Set(session ? catalog.programs.filter((p) => p.sessionId === session.id).map((p) => p.categoryId) : []);
   const expected = term.pools?.[poolId]?.expectedPosting;
-  return { posted: false, note: expected ? `${term.name} schedule expected ${formatDate(expected, false)}` : `${term.name} schedule not posted yet` };
+  if (!expected || typeof expected === 'string') {
+    if (posted.size) return { posted: true };
+    return { posted: false, note: expected ? `${term.name} schedule expected ${formatPostingTime(expected)}` : `${term.name} schedule not posted yet` };
+  }
+  // Staged: a step is still due while none of its categories has classes.
+  const named = new Set(expected.flatMap((step) => step.categories ?? []));
+  const covers = (step: StagedPosting, cat: string) => (step.categories ? step.categories.includes(cat) : !named.has(cat));
+  const due = expected.filter((step) => ![...posted].some((cat) => covers(step, cat)));
+  const when = due.map((step) => `${formatPostingTime(step.at)} (${step.label ?? 'other programs'})`).join(', ');
+  if (!posted.size) return { posted: false, note: `${term.name} schedule expected ${when}` };
+  return due.length ? { posted: true, note: `More classes expected ${when}` } : { posted: true };
+}
+
+/** "Mon, Dec 7" or "Mon, Dec 7 at 12pm". */
+function formatPostingTime(at: string): string {
+  const [date, time] = at.split('T');
+  return time ? `${formatDate(date, false)} at ${formatClock(parseTime(time))}` : formatDate(date, false);
 }
 
 /** The first term that hasn't ended yet, else the latest. */

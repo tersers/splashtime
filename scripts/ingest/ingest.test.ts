@@ -130,6 +130,31 @@ describe('building the schedule', () => {
     const closed = { ...catalog, pools: [{ ...pools[0], closed: 'Closed for good' }, pools[1]] };
     expect(poolAvailability(closed, term, 'esq')).toEqual({ posted: false, note: 'Closed for good' });
   });
+
+  it('notes schedules that go online in stages until every stage has classes', () => {
+    const staged = {
+      jdf: {
+        expectedPosting: [
+          { at: '2026-12-07T12:00', categories: ['preschool'], label: 'preschool' },
+          { at: '2026-12-08T12:00', label: 'other programs' },
+        ],
+      },
+    };
+    const term = { ...winter, pools: staged };
+    const catalogWith = (categoryIds: string[]) => {
+      const built = buildSchedule([raw({})], [term], pools, sources);
+      const session = { ...built.sessions[0], id: 'jdf-s', poolId: 'jdf' };
+      const programs = categoryIds.map((categoryId, i) => ({ ...built.programs[0], id: `jdf-${i}`, sessionId: session.id, poolId: 'jdf', categoryId }));
+      return { pools, sessions: [session], programs, categories: [], terms: [term], levelSchemes: [], levelAliases: {} };
+    };
+    expect(poolAvailability(catalogWith([]), term, 'jdf')).toEqual({
+      posted: false,
+      note: 'Winter 2027 schedule expected Mon, Dec 7 at 12pm (preschool), Tue, Dec 8 at 12pm (other programs)',
+    });
+    expect(poolAvailability(catalogWith(['preschool']), term, 'jdf')).toEqual({ posted: true, note: 'More classes expected Tue, Dec 8 at 12pm (other programs)' });
+    expect(poolAvailability(catalogWith(['swimmer']), term, 'jdf')).toEqual({ posted: true, note: 'More classes expected Mon, Dec 7 at 12pm (preschool)' });
+    expect(poolAvailability(catalogWith(['preschool', 'swimmer']), term, 'jdf')).toEqual({ posted: true });
+  });
 });
 
 describe('Active Communities', () => {

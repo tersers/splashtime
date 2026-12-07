@@ -41,6 +41,17 @@
    "startDate": "2027-01-04",
    "endDate": "2027-03-12",
    "registrationUrl": "https://esquimalt.perfectmind.com/22948/Clients/BookMe4?widgetId=15f6af07-39c5-473e-b053-96653f77a406"
+  },
+  {
+   "id": "juan-de-fuca-winter-2027",
+   "poolId": "juan-de-fuca",
+   "termId": "winter-2027",
+   "termName": "Winter 2027",
+   "name": "Winter 2027 Swim Lessons",
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-11",
+   "registrationOpens": "2026-12-14T06:00",
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/category/browse/pro_aqu_swi-les"
   }
  ],
  "programs": [
@@ -13923,6 +13934,27 @@
    "endDate": "2027-03-10"
   },
   {
+   "id": "gordon-head-179907",
+   "name": "Swimmer 2",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    0
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-2/174902",
+   "courseCode": "179907",
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
    "id": "gordon-head-179909",
    "name": "Swimmer 1",
    "poolId": "gordon-head",
@@ -14068,6 +14100,4705 @@
    "courseCode": "179919",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11"
+  },
+  {
+   "id": "gordon-head-179969",
+   "name": "Swimmer 2",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    3
+   ],
+   "start": "19:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-2/174964",
+   "courseCode": "179969",
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "gordon-head-179974",
+   "name": "Swimmer 2",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "15:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-2/174969",
+   "courseCode": "179974",
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "gordon-head-179976",
+   "name": "Orca",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "15:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-orca/174971",
+   "courseCode": "179976",
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "gordon-head-179977",
+   "name": "Crab",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "15:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-crab/174972",
+   "courseCode": "179977",
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "gordon-head-179978",
+   "name": "Swimmer 1",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "15:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-1/174973",
+   "courseCode": "179978",
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "gordon-head-179981",
+   "name": "Swimmer 2",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-2/174976",
+   "courseCode": "179981",
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "gordon-head-179983",
+   "name": "Swimmer 2",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-2/174978",
+   "courseCode": "179983",
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "gordon-head-179985",
+   "name": "Octopus",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-octopus/174980",
+   "courseCode": "179985",
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "gordon-head-179986",
+   "name": "Swimmer 1",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-1/174981",
+   "courseCode": "179986",
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "gordon-head-179987",
+   "name": "Swimmer 1",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    0
+   ],
+   "start": "15:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-1/174982",
+   "courseCode": "179987",
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "gordon-head-179988",
+   "name": "Seahorse",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    0
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-seahorse/174983",
+   "courseCode": "179988",
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "gordon-head-179989",
+   "name": "Swimmer 2",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    0
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-2/174984",
+   "courseCode": "179989",
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "gordon-head-179990",
+   "name": "Swimmer 6",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 6"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "16:30",
+   "durationMin": 60,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-6/174985",
+   "courseCode": "179990",
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "gordon-head-179991",
+   "name": "Octopus",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "15:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-octopus/174986",
+   "courseCode": "179991",
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "gordon-head-179992",
+   "name": "Swimmer 2",
+   "poolId": "gordon-head",
+   "sessionId": "gordon-head-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "15:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-2/174987",
+   "courseCode": "179992",
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26142",
+   "name": "Aqua Babies",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Babies"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 18,
+   "days": [
+    2
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26142",
+   "courseCode": "26142",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26143",
+   "name": "Aqua Tots",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Tots"
+   ],
+   "ageMinMonths": 12,
+   "ageMaxMonths": 30,
+   "days": [
+    2
+   ],
+   "start": "15:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26143",
+   "courseCode": "26143",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26144",
+   "name": "Dolphin",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 4 Dolphin"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    1
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26144",
+   "courseCode": "26144",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26146",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26146",
+   "courseCode": "26146",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26150",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    2
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26150",
+   "courseCode": "26150",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26151",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    2
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26151",
+   "courseCode": "26151",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26152",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26152",
+   "courseCode": "26152",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26153",
+   "name": "Swim Safe 2",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    2
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26153",
+   "courseCode": "26153",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26154",
+   "name": "Swim Safe 3",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 3"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26154",
+   "courseCode": "26154",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26155",
+   "name": "Swim Safe 4",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 4"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26155",
+   "courseCode": "26155",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26156",
+   "name": "Swim Strokes 5",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 5"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    2
+   ],
+   "start": "16:00",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26156",
+   "courseCode": "26156",
+   "price": 135.7,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26157",
+   "name": "Swim Strokes 6 & 7",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 6",
+    "Swim Strokes 7"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    2
+   ],
+   "start": "18:30",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26157",
+   "courseCode": "26157",
+   "price": 135.7,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26158",
+   "name": "Swim Strokes 8, 9 & 10",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 8",
+    "Swim Strokes 9",
+    "Swim Strokes 10"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 179,
+   "days": [
+    2
+   ],
+   "start": "18:30",
+   "durationMin": 60,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26158",
+   "courseCode": "26158",
+   "price": 177,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26160",
+   "name": "Twos - Advanced",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Twos Advanced"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26160",
+   "courseCode": "26160",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26161",
+   "name": "Twos - Beginner",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Twos Beginner"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    2
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26161",
+   "courseCode": "26161",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26222",
+   "name": "Swim Safe 2",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26222",
+   "courseCode": "26222",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26223",
+   "name": "Swim Safe 2",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    2
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26223",
+   "courseCode": "26223",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26224",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    2
+   ],
+   "start": "16:45",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26224",
+   "courseCode": "26224",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26225",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26225",
+   "courseCode": "26225",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26226",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    2
+   ],
+   "start": "17:45",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26226",
+   "courseCode": "26226",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26227",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    2
+   ],
+   "start": "18:15",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26227",
+   "courseCode": "26227",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26228",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    2
+   ],
+   "start": "19:00",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26228",
+   "courseCode": "26228",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26229",
+   "name": "Swim Strokes 5",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 5"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    2
+   ],
+   "start": "18:00",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26229",
+   "courseCode": "26229",
+   "price": 135.7,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26230",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26230",
+   "courseCode": "26230",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26231",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    2
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26231",
+   "courseCode": "26231",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26232",
+   "name": "Aqua Babies",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Babies"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 18,
+   "days": [
+    2
+   ],
+   "start": "15:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26232",
+   "courseCode": "26232",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26233",
+   "name": "Aqua Tots",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Tots"
+   ],
+   "ageMinMonths": 12,
+   "ageMaxMonths": 30,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26233",
+   "courseCode": "26233",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26239",
+   "name": "Swim Safe 4",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 4"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    2
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26239",
+   "courseCode": "26239",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26240",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    2
+   ],
+   "start": "17:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26240",
+   "courseCode": "26240",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26241",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    2
+   ],
+   "start": "18:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26241",
+   "courseCode": "26241",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26242",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    2
+   ],
+   "start": "18:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26242",
+   "courseCode": "26242",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26243",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    2
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26243",
+   "courseCode": "26243",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26244",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    2
+   ],
+   "start": "17:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26244",
+   "courseCode": "26244",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26245",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    2
+   ],
+   "start": "18:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26245",
+   "courseCode": "26245",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26246",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    2
+   ],
+   "start": "18:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26246",
+   "courseCode": "26246",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26247",
+   "name": "Twos - Beginner",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Twos Beginner"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26247",
+   "courseCode": "26247",
+   "price": 112.1,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "juan-de-fuca-26248",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    1
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26248",
+   "courseCode": "26248",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26249",
+   "name": "Swim Safe 2",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    1
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26249",
+   "courseCode": "26249",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26250",
+   "name": "Swim Safe 3",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 3"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    1
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26250",
+   "courseCode": "26250",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26251",
+   "name": "Swim Safe 4",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 4"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    1
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26251",
+   "courseCode": "26251",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26252",
+   "name": "Swim Strokes 5",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 5"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    1
+   ],
+   "start": "16:00",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26252",
+   "courseCode": "26252",
+   "price": 135.7,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26253",
+   "name": "Swim Strokes 6 & 7",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 6",
+    "Swim Strokes 7"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    1
+   ],
+   "start": "18:45",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26253",
+   "courseCode": "26253",
+   "price": 135.7,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26254",
+   "name": "Swim Strokes 8, 9 & 10",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 8",
+    "Swim Strokes 9",
+    "Swim Strokes 10"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 179,
+   "days": [
+    1
+   ],
+   "start": "18:30",
+   "durationMin": 60,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26254",
+   "courseCode": "26254",
+   "price": 177,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26255",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    1
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26255",
+   "courseCode": "26255",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26256",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    1
+   ],
+   "start": "18:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26256",
+   "courseCode": "26256",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26257",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    1
+   ],
+   "start": "18:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26257",
+   "courseCode": "26257",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26258",
+   "name": "Swim Safe 2",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    1
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26258",
+   "courseCode": "26258",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26259",
+   "name": "Swim Safe 3",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 3"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    1
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26259",
+   "courseCode": "26259",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26260",
+   "name": "Swim Safe 4",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 4"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    1
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26260",
+   "courseCode": "26260",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26261",
+   "name": "Swim Strokes 5",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 5"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    1
+   ],
+   "start": "18:00",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26261",
+   "courseCode": "26261",
+   "price": 135.7,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26262",
+   "name": "Aqua Babies",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Babies"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 18,
+   "days": [
+    1
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26262",
+   "courseCode": "26262",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26263",
+   "name": "Aqua Tots",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Tots"
+   ],
+   "ageMinMonths": 12,
+   "ageMaxMonths": 30,
+   "days": [
+    1
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26263",
+   "courseCode": "26263",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26264",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    1
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26264",
+   "courseCode": "26264",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26265",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    1
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26265",
+   "courseCode": "26265",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26266",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    1
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26266",
+   "courseCode": "26266",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26267",
+   "name": "Twos - Advanced",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Twos Advanced"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    1
+   ],
+   "start": "15:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26267",
+   "courseCode": "26267",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26268",
+   "name": "Twos - Beginner",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Twos Beginner"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    1
+   ],
+   "start": "15:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26268",
+   "courseCode": "26268",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26269",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    1
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26269",
+   "courseCode": "26269",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26270",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    1
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26270",
+   "courseCode": "26270",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26271",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    1
+   ],
+   "start": "17:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26271",
+   "courseCode": "26271",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26272",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    1
+   ],
+   "start": "18:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26272",
+   "courseCode": "26272",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26274",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    1
+   ],
+   "start": "16:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26274",
+   "courseCode": "26274",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26275",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    1
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26275",
+   "courseCode": "26275",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26276",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    1
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26276",
+   "courseCode": "26276",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26277",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    1
+   ],
+   "start": "17:15",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26277",
+   "courseCode": "26277",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26278",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    1
+   ],
+   "start": "17:45",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26278",
+   "courseCode": "26278",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26279",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    1
+   ],
+   "start": "18:15",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26279",
+   "courseCode": "26279",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26280",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    1
+   ],
+   "start": "18:45",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26280",
+   "courseCode": "26280",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26281",
+   "name": "Twos - Advanced",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Twos Advanced"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    1
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26281",
+   "courseCode": "26281",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26282",
+   "name": "Twos - Beginner",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Twos Beginner"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    1
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26282",
+   "courseCode": "26282",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
+   "id": "juan-de-fuca-26288",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    3
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26288",
+   "courseCode": "26288",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26289",
+   "name": "Swim Safe 2",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    3
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26289",
+   "courseCode": "26289",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26290",
+   "name": "Swim Safe 3",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 3"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    3
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26290",
+   "courseCode": "26290",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26291",
+   "name": "Swim Safe 4",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 4"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    3
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26291",
+   "courseCode": "26291",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26292",
+   "name": "Swim Strokes 5",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 5"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    3
+   ],
+   "start": "16:00",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26292",
+   "courseCode": "26292",
+   "price": 135.7,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26293",
+   "name": "Swim Strokes 6 & 7",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 6",
+    "Swim Strokes 7"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    3
+   ],
+   "start": "18:45",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26293",
+   "courseCode": "26293",
+   "price": 135.7,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26294",
+   "name": "Swim Strokes 8, 9 & 10",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 8",
+    "Swim Strokes 9",
+    "Swim Strokes 10"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 179,
+   "days": [
+    3
+   ],
+   "start": "18:30",
+   "durationMin": 60,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26294",
+   "courseCode": "26294",
+   "price": 177,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26295",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    3
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26295",
+   "courseCode": "26295",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26296",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    3
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26296",
+   "courseCode": "26296",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26297",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    3
+   ],
+   "start": "17:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26297",
+   "courseCode": "26297",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26298",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    3
+   ],
+   "start": "18:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26298",
+   "courseCode": "26298",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26299",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    3
+   ],
+   "start": "18:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26299",
+   "courseCode": "26299",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26300",
+   "name": "Swim Safe 2",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    3
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26300",
+   "courseCode": "26300",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26301",
+   "name": "Aqua Babies",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Babies"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 18,
+   "days": [
+    3
+   ],
+   "start": "15:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26301",
+   "courseCode": "26301",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26302",
+   "name": "Aqua Tots",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Tots"
+   ],
+   "ageMinMonths": 12,
+   "ageMaxMonths": 30,
+   "days": [
+    3
+   ],
+   "start": "15:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26302",
+   "courseCode": "26302",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26303",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    3
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26303",
+   "courseCode": "26303",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26304",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    3
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26304",
+   "courseCode": "26304",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26305",
+   "name": "Twos - Beginner",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Twos Beginner"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    3
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26305",
+   "courseCode": "26305",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26306",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    3
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26306",
+   "courseCode": "26306",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26307",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    3
+   ],
+   "start": "18:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26307",
+   "courseCode": "26307",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26308",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    3
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26308",
+   "courseCode": "26308",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26309",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    3
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26309",
+   "courseCode": "26309",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26310",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    3
+   ],
+   "start": "16:45",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26310",
+   "courseCode": "26310",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26311",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    3
+   ],
+   "start": "18:45",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26311",
+   "courseCode": "26311",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26312",
+   "name": "Aqua Babies",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Babies"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 18,
+   "days": [
+    0
+   ],
+   "start": "15:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26312",
+   "courseCode": "26312",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26313",
+   "name": "Aqua Tots",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Tots"
+   ],
+   "ageMinMonths": 12,
+   "ageMaxMonths": 30,
+   "days": [
+    0
+   ],
+   "start": "15:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26313",
+   "courseCode": "26313",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26314",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    0
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26314",
+   "courseCode": "26314",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26315",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    0
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26315",
+   "courseCode": "26315",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26316",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    0
+   ],
+   "start": "16:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26316",
+   "courseCode": "26316",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26317",
+   "name": "Twos - Advanced",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Twos Advanced"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    0
+   ],
+   "start": "12:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26317",
+   "courseCode": "26317",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26318",
+   "name": "Twos - Beginner",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Twos Beginner"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    0
+   ],
+   "start": "12:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26318",
+   "courseCode": "26318",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26319",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    0
+   ],
+   "start": "16:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26319",
+   "courseCode": "26319",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26320",
+   "name": "Swim Safe 2",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    0
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26320",
+   "courseCode": "26320",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26321",
+   "name": "Swim Safe 3",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 3"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    0
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26321",
+   "courseCode": "26321",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26322",
+   "name": "Swim Safe 4",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 4"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    0
+   ],
+   "start": "17:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26322",
+   "courseCode": "26322",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26323",
+   "name": "Swim Strokes 5",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 5"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    0
+   ],
+   "start": "16:00",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26323",
+   "courseCode": "26323",
+   "price": 122.13,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26324",
+   "name": "Swim Strokes 6 & 7",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 6",
+    "Swim Strokes 7"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    0
+   ],
+   "start": "18:00",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26324",
+   "courseCode": "26324",
+   "price": 122.13,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26325",
+   "name": "Swim Strokes 8, 9 & 10",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 8",
+    "Swim Strokes 9",
+    "Swim Strokes 10"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 179,
+   "days": [
+    0
+   ],
+   "start": "18:00",
+   "durationMin": 60,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26325",
+   "courseCode": "26325",
+   "price": 159.3,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26326",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    3
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26326",
+   "courseCode": "26326",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26329",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    3
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26329",
+   "courseCode": "26329",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26330",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    3
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26330",
+   "courseCode": "26330",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26331",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    3
+   ],
+   "start": "17:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26331",
+   "courseCode": "26331",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26332",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    3
+   ],
+   "start": "18:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26332",
+   "courseCode": "26332",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26339",
+   "name": "Aqua Babies",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Babies"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 18,
+   "days": [
+    0
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26339",
+   "courseCode": "26339",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26340",
+   "name": "Aqua Tots",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Tots"
+   ],
+   "ageMinMonths": 12,
+   "ageMaxMonths": 30,
+   "days": [
+    0
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26340",
+   "courseCode": "26340",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26341",
+   "name": "Twos - Advanced",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Twos Advanced"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    0
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26341",
+   "courseCode": "26341",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26342",
+   "name": "Twos - Beginner",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Twos Beginner"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    0
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26342",
+   "courseCode": "26342",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26343",
+   "name": "Twos - Advanced",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Twos Advanced"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    3
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26343",
+   "courseCode": "26343",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26344",
+   "name": "Twos - Beginner",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Twos Beginner"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    3
+   ],
+   "start": "11:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26344",
+   "courseCode": "26344",
+   "price": 112.1,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11"
+  },
+  {
+   "id": "juan-de-fuca-26358",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    5
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26358",
+   "courseCode": "26358",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26359",
+   "name": "Swim Safe 2",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    5
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26359",
+   "courseCode": "26359",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26360",
+   "name": "Swim Safe 3",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 3"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    5
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26360",
+   "courseCode": "26360",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26361",
+   "name": "Swim Safe 4",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 4"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    5
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26361",
+   "courseCode": "26361",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26362",
+   "name": "Swim Strokes 5",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 5"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    5
+   ],
+   "start": "08:30",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26362",
+   "courseCode": "26362",
+   "price": 122.13,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26363",
+   "name": "Swim Strokes 6 & 7",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 6",
+    "Swim Strokes 7"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    5
+   ],
+   "start": "09:15",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26363",
+   "courseCode": "26363",
+   "price": 122.13,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26364",
+   "name": "Swim Strokes 8, 9 & 10",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 8",
+    "Swim Strokes 9",
+    "Swim Strokes 10"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 179,
+   "days": [
+    5
+   ],
+   "start": "18:30",
+   "durationMin": 60,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26364",
+   "courseCode": "26364",
+   "price": 159.3,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26365",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26365",
+   "courseCode": "26365",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26366",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    5
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26366",
+   "courseCode": "26366",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26367",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    5
+   ],
+   "start": "10:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26367",
+   "courseCode": "26367",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26368",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    5
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26368",
+   "courseCode": "26368",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26369",
+   "name": "Swim Safe 2",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    5
+   ],
+   "start": "12:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26369",
+   "courseCode": "26369",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26370",
+   "name": "Swim Strokes 5",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 5"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    5
+   ],
+   "start": "17:00",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26370",
+   "courseCode": "26370",
+   "price": 122.13,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26371",
+   "name": "Swim Strokes 6 & 7",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 6",
+    "Swim Strokes 7"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    5
+   ],
+   "start": "17:45",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26371",
+   "courseCode": "26371",
+   "price": 122.13,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26372",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    0
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26372",
+   "courseCode": "26372",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26377",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    0
+   ],
+   "start": "16:45",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26377",
+   "courseCode": "26377",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26378",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    0
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26378",
+   "courseCode": "26378",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26379",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    0
+   ],
+   "start": "17:15",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26379",
+   "courseCode": "26379",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26380",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    0
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26380",
+   "courseCode": "26380",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26381",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    0
+   ],
+   "start": "18:15",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26381",
+   "courseCode": "26381",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26382",
+   "name": "Swim Strokes 5",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 5"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    5
+   ],
+   "start": "11:15",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26382",
+   "courseCode": "26382",
+   "price": 122.13,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26383",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26383",
+   "courseCode": "26383",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26384",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    5
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26384",
+   "courseCode": "26384",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26385",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    5
+   ],
+   "start": "08:30",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26385",
+   "courseCode": "26385",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26386",
+   "name": "Dolphin",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 4 Dolphin"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    5
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26386",
+   "courseCode": "26386",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26387",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    0
+   ],
+   "start": "16:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26387",
+   "courseCode": "26387",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26388",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    0
+   ],
+   "start": "16:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26388",
+   "courseCode": "26388",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26389",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    0
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26389",
+   "courseCode": "26389",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26390",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    0
+   ],
+   "start": "18:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26390",
+   "courseCode": "26390",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26391",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    5
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26391",
+   "courseCode": "26391",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26392",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    5
+   ],
+   "start": "11:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26392",
+   "courseCode": "26392",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26393",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    0
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26393",
+   "courseCode": "26393",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26394",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    0
+   ],
+   "start": "17:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26394",
+   "courseCode": "26394",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26395",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    0
+   ],
+   "start": "17:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26395",
+   "courseCode": "26395",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26396",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    0
+   ],
+   "start": "18:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26396",
+   "courseCode": "26396",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26397",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26397",
+   "courseCode": "26397",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26398",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26398",
+   "courseCode": "26398",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26399",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    5
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26399",
+   "courseCode": "26399",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26400",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    5
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26400",
+   "courseCode": "26400",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26401",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    5
+   ],
+   "start": "11:15",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26401",
+   "courseCode": "26401",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26402",
+   "name": "Aqua Tots",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Tots"
+   ],
+   "ageMinMonths": 12,
+   "ageMaxMonths": 30,
+   "days": [
+    5
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26402",
+   "courseCode": "26402",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26404",
+   "name": "Twos - Advanced",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Twos Advanced"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    5
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26404",
+   "courseCode": "26404",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26405",
+   "name": "Twos - Beginner",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Twos Beginner"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    5
+   ],
+   "start": "08:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26405",
+   "courseCode": "26405",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26406",
+   "name": "Aqua Babies",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Babies"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 18,
+   "days": [
+    5
+   ],
+   "start": "08:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26406",
+   "courseCode": "26406",
+   "price": 100.89,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06"
+  },
+  {
+   "id": "juan-de-fuca-26411",
+   "name": "Aqua Babies",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Babies"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 18,
+   "days": [
+    6
+   ],
+   "start": "08:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26411",
+   "courseCode": "26411",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26412",
+   "name": "Aqua Tots",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Tots"
+   ],
+   "ageMinMonths": 12,
+   "ageMaxMonths": 30,
+   "days": [
+    6
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26412",
+   "courseCode": "26412",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26413",
+   "name": "Twos - Advanced",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Twos Advanced"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    6
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26413",
+   "courseCode": "26413",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26414",
+   "name": "Twos - Beginner",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Twos Beginner"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    6
+   ],
+   "start": "08:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26414",
+   "courseCode": "26414",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26415",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    0
+   ],
+   "start": "16:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26415",
+   "courseCode": "26415",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26416",
+   "name": "Swim Safe 2",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    0
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26416",
+   "courseCode": "26416",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26417",
+   "name": "Swim Safe 3",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 3"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    0
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26417",
+   "courseCode": "26417",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26418",
+   "name": "Swim Safe 4",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 4"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    0
+   ],
+   "start": "17:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26418",
+   "courseCode": "26418",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26419",
+   "name": "Swim Strokes 5",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 5"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    0
+   ],
+   "start": "17:45",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26419",
+   "courseCode": "26419",
+   "price": 122.13,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26420",
+   "name": "Swim Safe 2",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    0
+   ],
+   "start": "18:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26420",
+   "courseCode": "26420",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26421",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    0
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26421",
+   "courseCode": "26421",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26422",
+   "name": "Twos - Advanced",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Twos Advanced"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    6
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26422",
+   "courseCode": "26422",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26423",
+   "name": "Twos - Beginner",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Twos Beginner"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 42,
+   "days": [
+    6
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26423",
+   "courseCode": "26423",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26435",
+   "name": "Dolphin",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 4 Dolphin"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    6
+   ],
+   "start": "10:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26435",
+   "courseCode": "26435",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26436",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    6
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26436",
+   "courseCode": "26436",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26437",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    6
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26437",
+   "courseCode": "26437",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26438",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    6
+   ],
+   "start": "08:30",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26438",
+   "courseCode": "26438",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26439",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    6
+   ],
+   "start": "11:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26439",
+   "courseCode": "26439",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26440",
+   "name": "Jellyfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 2 Jellyfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    6
+   ],
+   "start": "12:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26440",
+   "courseCode": "26440",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26442",
+   "name": "Dolphin",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 4 Dolphin"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    0
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26442",
+   "courseCode": "26442",
+   "price": 100.89,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08"
+  },
+  {
+   "id": "juan-de-fuca-26443",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    6
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26443",
+   "courseCode": "26443",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26444",
+   "name": "Snapper",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 3 Snapper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    6
+   ],
+   "start": "11:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26444",
+   "courseCode": "26444",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26445",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    6
+   ],
+   "start": "08:30",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26445",
+   "courseCode": "26445",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26446",
+   "name": "Starfish",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Level 1 Starfish"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 78,
+   "days": [
+    6
+   ],
+   "start": "11:45",
+   "durationMin": 30,
+   "parentInWater": true,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26446",
+   "courseCode": "26446",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26448",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    6
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26448",
+   "courseCode": "26448",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26449",
+   "name": "Swim Safe 2",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    6
+   ],
+   "start": "08:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26449",
+   "courseCode": "26449",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26450",
+   "name": "Swim Safe 3",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 3"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    6
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26450",
+   "courseCode": "26450",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26451",
+   "name": "Swim Safe 4",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 4"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    6
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26451",
+   "courseCode": "26451",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26452",
+   "name": "Swim Strokes 5",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 5"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    6
+   ],
+   "start": "10:00",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26452",
+   "courseCode": "26452",
+   "price": 122.13,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26453",
+   "name": "Swim Strokes 6 & 7",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 6",
+    "Swim Strokes 7"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    6
+   ],
+   "start": "12:00",
+   "durationMin": 45,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26453",
+   "courseCode": "26453",
+   "price": 122.13,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26454",
+   "name": "Swim Strokes 8, 9 & 10",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Strokes 8",
+    "Swim Strokes 9",
+    "Swim Strokes 10"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 179,
+   "days": [
+    6
+   ],
+   "start": "11:00",
+   "durationMin": 60,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26454",
+   "courseCode": "26454",
+   "price": 159.3,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26455",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    6
+   ],
+   "start": "11:15",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26455",
+   "courseCode": "26455",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26456",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    6
+   ],
+   "start": "10:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26456",
+   "courseCode": "26456",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
+  },
+  {
+   "id": "juan-de-fuca-26457",
+   "name": "Swim Safe 1",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swim Safe 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 167,
+   "days": [
+    6
+   ],
+   "start": "12:45",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26457",
+   "courseCode": "26457",
+   "price": 100.89,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07"
   },
   {
    "id": "oak-bay-265938",

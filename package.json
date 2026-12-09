@@ -11,9 +11,10 @@
     "preview": "vite preview",
     "test": "vitest run",
     "ingest": "node scripts/ingest/index.ts",
-    "typecheck": "tsc && tsc -p scripts",
+    "typecheck": "tsc && tsc -p scripts && tsc -p cron",
     "cf:deploy": "pnpm build && wrangler deploy",
-    "cf:preview": "pnpm build && wrangler versions upload --preview-alias preview"
+    "cf:preview": "pnpm build && wrangler versions upload --preview-alias preview",
+    "cf:cron:deploy": "tsc -p cron && wrangler deploy -c cron/wrangler.jsonc"
   },
   "dependencies": {
     "preact": "^11.2.0"

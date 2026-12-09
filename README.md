@@ -30,7 +30,15 @@ pnpm ingest     # fetch every pool's classes into src/data/schedule.json
 
 It writes nothing if a site fails, if a class name matches no rule in `src/data/levels.ts` (add a rule or extend the ignore list), or if the result doesn't validate. Commit `schedule.json` when it changes.
 
-**Daily refresh:** `.github/workflows/refresh-schedule.yml` runs `pnpm ingest` every night at 11 PM Victoria time and commits `schedule.json` to `main` when it changed; Cloudflare deploys from there. Run it by hand from the Actions tab with "Run workflow".
+**Daily refresh:** `.github/workflows/refresh-schedule.yml` runs `pnpm ingest` and commits `schedule.json` to `main` when it changed; Cloudflare deploys from there. A separate Worker, `splashtime-cron` (`cron/`), starts it every day at 12:30 PM Victoria time (19:30 UTC; B.C. no longer changes its clocks) through GitHub's `workflow_dispatch` API, because GitHub's own schedule trigger ran hours late. Run it by hand from the Actions tab with "Run workflow".
+
+The cron Worker isn't part of the Git-connected site build; deploy it by hand when `cron/` changes. One-time setup:
+
+1. On GitHub, create a fine-grained personal access token with access to this repository only and **Actions: Read and write** (Settings → Developer settings → Fine-grained tokens).
+2. `pnpm exec wrangler secret put GITHUB_TOKEN -c cron/wrangler.jsonc` and paste the token.
+3. `pnpm cf:cron:deploy`.
+
+To test it without waiting: `pnpm exec wrangler dev -c cron/wrangler.jsonc --test-scheduled`, then `curl "http://localhost:8787/__scheduled"` (put the token in `cron/.dev.vars` as `GITHUB_TOKEN=...` first). Failed runs show in the Worker's logs in the Cloudflare dashboard. When the token expires, make a new one and repeat step 2.
 
 **New term:** add it to `src/data/terms.ts` (name, dates, and any pool's expected posting date or registration opening that its site doesn't publish), then run `pnpm ingest`. Pools that haven't posted that term's classes are greyed out in the pool list until a later run finds them.
 

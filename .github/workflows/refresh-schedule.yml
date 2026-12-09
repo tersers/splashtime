@@ -2,17 +2,16 @@
 # src/data/schedule.json to main when anything changed. Cloudflare builds
 # and deploys from main, so that commit is all it takes.
 #
+# Started at 12:30 PM Victoria time by the splashtime-cron Worker (cron/), which
+# calls workflow_dispatch: GitHub's own `schedule:` trigger ran hours late.
+# "Run workflow" in the Actions tab starts it by hand.
+#
 # A failed run (a booking site down, or a class name src/data/levels.ts doesn't
 # know) changes nothing, and GitHub emails you about it.
 
 name: Refresh schedule
 
 on:
-  schedule:
-    # 6:30 AM Victoria time, all year (PDT in summer, PST in winter): the booking
-    # sites publish at 6 AM, so this leaves half an hour for them to finish loading.
-    - cron: '30 12 * * *'
-      timezone: America/Vancouver
   workflow_dispatch:
 
 permissions:

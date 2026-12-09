@@ -8,7 +8,6 @@
    "name": "Winter 2027 Swim Lessons",
    "startDate": "2027-01-02",
    "endDate": "2027-03-11",
-   "registrationOpens": "2026-12-09T06:00",
    "registrationUrl": "https://anc.ca.apm.activecommunities.com/saanich/activity/search?onlineSiteId=0&activity_select_param=2&activity_keyword=swim%20for%20life&viewMode=list"
   },
   {
@@ -19,7 +18,6 @@
    "name": "Winter 2027 Swim Lessons",
    "startDate": "2027-01-04",
    "endDate": "2027-03-12",
-   "registrationOpens": "2026-12-09T06:00",
    "registrationUrl": "https://anc.ca.apm.activecommunities.com/saanich/activity/search?onlineSiteId=0&activity_select_param=2&activity_keyword=swim%20for%20life&viewMode=list"
   },
   {
@@ -52,6 +50,16 @@
    "endDate": "2027-03-11",
    "registrationOpens": "2026-12-14T06:00",
    "registrationUrl": "https://explore.wspr.ca/Westshore/public/category/browse/pro_aqu_swi-les"
+  },
+  {
+   "id": "seaparc-winter-2027",
+   "poolId": "seaparc",
+   "termId": "winter-2027",
+   "termName": "Winter 2027",
+   "name": "Winter 2027 Swim Lessons",
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-11",
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4?widgetId=15f6af07-39c5-473e-b053-96653f77a406"
   }
  ],
  "programs": [
@@ -23361,6 +23369,2569 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-14",
    "classCount": 10
+  },
+  {
+   "id": "seaparc-34902",
+   "name": "Swimmer 7/8/9",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 7",
+    "Swimmer 8",
+    "Swimmer 9"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 204,
+   "days": [
+    6
+   ],
+   "start": "18:30",
+   "durationMin": 60,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34902",
+   "price": 124,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-34903",
+   "name": "Swimmer 5/6",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 5",
+    "Swimmer 6"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 204,
+   "days": [
+    0
+   ],
+   "start": "18:15",
+   "durationMin": 45,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34903",
+   "price": 117,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-34904",
+   "name": "Swimmer 5/6",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 5",
+    "Swimmer 6"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 204,
+   "days": [
+    2
+   ],
+   "start": "18:00",
+   "durationMin": 45,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34904",
+   "price": 130,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34905",
+   "name": "Swimmer 4",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 4"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    0
+   ],
+   "start": "17:30",
+   "durationMin": 45,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34905",
+   "price": 117,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-34906",
+   "name": "Swimmer 4",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 4"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    1
+   ],
+   "start": "16:45",
+   "durationMin": 45,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34906",
+   "price": 130,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34907",
+   "name": "Swimmer 4",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 4"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    3
+   ],
+   "start": "17:30",
+   "durationMin": 45,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34907",
+   "price": 130,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34908",
+   "name": "Swimmer 4",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 4"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    5
+   ],
+   "start": "17:00",
+   "durationMin": 45,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34908",
+   "price": 104,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-34909",
+   "name": "Swimmer 3",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 3"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    6
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34909",
+   "price": 76,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-34910",
+   "name": "Swimmer 3",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 3"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    6
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34910",
+   "price": 76,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-34911",
+   "name": "Swimmer 3",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 3"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    0
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34911",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-34912",
+   "name": "Swimmer 3",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 3"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    0
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34912",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-34913",
+   "name": "Swimmer 3",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 3"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    1
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34913",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34914",
+   "name": "Swimmer 3",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 3"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34914",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34915",
+   "name": "Swimmer 3",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 3"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    5
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34915",
+   "price": 76,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-34916",
+   "name": "Swimmer 3",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 3"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    3
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34916",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34917",
+   "name": "Swimmer 2",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    6
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34917",
+   "price": 76,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-34918",
+   "name": "Swimmer 2",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    6
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34918",
+   "price": 76,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-34919",
+   "name": "Swimmer 2",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    0
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34919",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-34920",
+   "name": "Swimmer 2",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    0
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34920",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-34921",
+   "name": "Swimmer 2",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    1
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34921",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34922",
+   "name": "Swimmer 2",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    1
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34922",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34923",
+   "name": "Swimmer 2",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    2
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34923",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34924",
+   "name": "Swimmer 2",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    2
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34924",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34925",
+   "name": "Swimmer 2",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    3
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34925",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34926",
+   "name": "Swimmer 2",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    3
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34926",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34927",
+   "name": "Swimmer 2",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    5
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34927",
+   "price": 76,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-34928",
+   "name": "Swimmer 2",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    5
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34928",
+   "price": 76,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-34929",
+   "name": "Swimmer 1",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    6
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34929",
+   "price": 76,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-34930",
+   "name": "Swimmer 1",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    6
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34930",
+   "price": 76,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-34931",
+   "name": "Swimmer 1",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    0
+   ],
+   "start": "18:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34931",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-34932",
+   "name": "Swimmer 1",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    0
+   ],
+   "start": "18:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34932",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-34933",
+   "name": "Swimmer 1",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    1
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34933",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34934",
+   "name": "Swimmer 1",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    1
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34934",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34935",
+   "name": "Swimmer 1",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    2
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34935",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34936",
+   "name": "Swimmer 1",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    2
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34936",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34937",
+   "name": "Swimmer 1",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    3
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34937",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34938",
+   "name": "Swimmer 1",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    3
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34938",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34939",
+   "name": "Swimmer 1",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    5
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34939",
+   "price": 76,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-34940",
+   "name": "Swimmer 1",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 180,
+   "days": [
+    5
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34940",
+   "price": 76,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-34980",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    6
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34980",
+   "price": 76,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-34981",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    0
+   ],
+   "start": "11:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34981",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-34982",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    0
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34982",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-34983",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    0
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34983",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-34984",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    0
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34984",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-34985",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    1
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34985",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34986",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    1
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34986",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34987",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    1
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34987",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34988",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    1
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34988",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34989",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    2
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34989",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34990",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    2
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34990",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34991",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    2
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34991",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34992",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    2
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34992",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34993",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    3
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34993",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34994",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    3
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34994",
+   "price": 90,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34995",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    3
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34995",
+   "price": 90,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-34996",
+   "name": "Preschool 1 - Octopus",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    5
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34996",
+   "price": 72,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-34998",
+   "name": "Preschool 5 - Narwhal",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 5"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    0
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34998",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-34999",
+   "name": "Preschool 5 - Narwhal",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 5"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "34999",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35000",
+   "name": "Preschool 5 - Narwhal",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 5"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    5
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35000",
+   "price": 76,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-35001",
+   "name": "Preschool 4 - Sea Lion",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 4"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    0
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35001",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-35002",
+   "name": "Preschool 4 - Sea Lion",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 4"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35002",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35003",
+   "name": "Preschool 4 - Sea Lion",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 4"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    5
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35003",
+   "price": 76,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-35004",
+   "name": "Preschool 4 - Sea Lion",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 4"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    1
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35004",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35005",
+   "name": "Preschool 4 - Sea Lion",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 4"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    3
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35005",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35006",
+   "name": "Preschool 3 - Orca",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    6
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35006",
+   "price": 76,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-35007",
+   "name": "Preschool 3 - Orca",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    0
+   ],
+   "start": "12:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35007",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-35008",
+   "name": "Preschool 3 - Orca",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    0
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35008",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-35009",
+   "name": "Preschool 3 - Orca",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    1
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35009",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35010",
+   "name": "Preschool 3 - Orca",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    1
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35010",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35011",
+   "name": "Preschool 3 - Orca",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    3
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35011",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35012",
+   "name": "Preschool 3 - Orca",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    3
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35012",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35013",
+   "name": "Preschool 3 - Orca",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    3
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35013",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35014",
+   "name": "Preschool 3 - Orca",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35014",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35015",
+   "name": "Preschool 3 - Orca",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    5
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35015",
+   "price": 76,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-35016",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    6
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35016",
+   "price": 76,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-35017",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    0
+   ],
+   "start": "12:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35017",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-35018",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    0
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35018",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-35019",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    0
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35019",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-35020",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    0
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35020",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-35021",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    0
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35021",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-35022",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35022",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35023",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35023",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35024",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    2
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35024",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35025",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    2
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35025",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35026",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    3
+   ],
+   "start": "11:15",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35026",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35027",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    3
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35027",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35028",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    3
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35028",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35029",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    5
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35029",
+   "price": 76,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-35030",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    1
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35030",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35031",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    1
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35031",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35032",
+   "name": "Parent & Tot 3 - Seahorse",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    6
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35032",
+   "price": 72,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-35033",
+   "name": "Parent & Tot 3 - Seahorse",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    0
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35033",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-35034",
+   "name": "Parent & Tot 3 - Seahorse",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    6
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35034",
+   "price": 76,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-35035",
+   "name": "Parent & Tot 3 - Seahorse",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    0
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35035",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9
+  },
+  {
+   "id": "seaparc-35036",
+   "name": "Parent & Tot 3 - Seahorse",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    1
+   ],
+   "start": "10:45",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35036",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35037",
+   "name": "Parent & Tot 3 - Seahorse",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    1
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35037",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35038",
+   "name": "Parent & Tot 3 - Seahorse",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    1
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35038",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35039",
+   "name": "Parent & Tot 3 - Seahorse",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    1
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35039",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35040",
+   "name": "Parent & Tot 3 - Seahorse",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35040",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35041",
+   "name": "Parent & Tot 3 - Seahorse",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    3
+   ],
+   "start": "10:15",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35041",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35042",
+   "name": "Parent & Tot 3 - Seahorse",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    3
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35042",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35043",
+   "name": "Parent & Tot 3 - Seahorse",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    3
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35043",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35044",
+   "name": "Parent & Tot 3 - Seahorse",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    5
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35044",
+   "price": 76,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-35046",
+   "name": "Parent & Tot 1/2 - Jellyfish/Goldfish",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 1",
+    "Parent & Tot 2"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 25,
+   "days": [
+    6
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35046",
+   "price": 76,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-35047",
+   "name": "Parent & Tot 1/2 - Jellyfish/Goldfish",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 1",
+    "Parent & Tot 2"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 25,
+   "days": [
+    1
+   ],
+   "start": "10:15",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35047",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35048",
+   "name": "Parent & Tot 1/2 - Jellyfish/Goldfish",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 1",
+    "Parent & Tot 2"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 25,
+   "days": [
+    1
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35048",
+   "price": 95,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35049",
+   "name": "Parent & Tot 1/2 - Jellyfish/Goldfish",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 1",
+    "Parent & Tot 2"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 25,
+   "days": [
+    3
+   ],
+   "start": "10:45",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35049",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35050",
+   "name": "Parent & Tot 1/2 - Jellyfish/Goldfish",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 1",
+    "Parent & Tot 2"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 25,
+   "days": [
+    3
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35050",
+   "price": 95,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "seaparc-35051",
+   "name": "Parent & Tot 1/2 - Jellyfish/Goldfish",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 1",
+    "Parent & Tot 2"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 25,
+   "days": [
+    5
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35051",
+   "price": 76,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-06",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-35052",
+   "name": "Preschool 4 - Sea Lion",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 4"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    6
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35052",
+   "price": 76,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07",
+   "classCount": 8
+  },
+  {
+   "id": "seaparc-35053",
+   "name": "Preschool 5 - Narwhal",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 5"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    6
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35053",
+   "price": 76,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07",
+   "classCount": 8
   }
  ]
 }

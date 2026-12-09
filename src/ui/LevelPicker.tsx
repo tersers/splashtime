@@ -8,6 +8,8 @@ interface Props {
   /** Levels with classes for the kid's age; the rest are marked. Null without an age. */
   levelsForAge: Set<string> | null;
   onChange: (level: string | null) => void;
+  /** Marks the input as the next thing to fill in (the setup prompt focuses it). */
+  needed?: boolean;
 }
 
 const searchWords = (s: string) => s.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
@@ -21,7 +23,7 @@ export function levelLabel(o: Pick<LevelOption, 'level' | 'alias'>): string {
  * section, so "Dolphin" at Oak Bay and "Y Dolphin" never get mixed up. The
  * list opens inline rather than floating, so it scrolls with the drawer.
  */
-export function LevelPicker({ id, value, sections, levelsForAge, onChange }: Props) {
+export function LevelPicker({ id, value, sections, levelsForAge, onChange, needed }: Props) {
   const [open, setOpen] = useState(false);
   /** What's typed; null until the parent types, so the whole list shows on open. */
   const [query, setQuery] = useState<string | null>(null);
@@ -90,6 +92,7 @@ export function LevelPicker({ id, value, sections, levelsForAge, onChange }: Pro
           id={id}
           class="input"
           role="combobox"
+          data-needs-input={needed ? '' : undefined}
           aria-expanded={open}
           aria-controls={listId}
           aria-autocomplete="list"

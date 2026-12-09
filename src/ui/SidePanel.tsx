@@ -285,7 +285,8 @@ function KidCard({
   const idp = `kid-${c.id}`;
   const level = kid.hasLevel ? levels.flatMap((s) => s.options).find((o) => o.level === c.level) : undefined;
   let hint: string | null = null;
-  if (level && kid.hasAge && kid.groups.length === 0) hint = `No ${levelLabel(level)} classes for their age at these pools.`;
+  if (kid.needsLevel) hint = 'Their age fits more than one level, so classes depend on skill. Pick their swim level to see classes.';
+  else if (level && kid.hasAge && kid.groups.length === 0) hint = `No ${levelLabel(level)} classes for their age at these pools.`;
   else if (level && !kid.hasAge) hint = `Showing every ${levelLabel(level)} class. Add an age to hide ones they're too young or old for.`;
   else if (kid.hasAge) hint = "Eligibility uses their age on each pool's session start date.";
 
@@ -305,12 +306,30 @@ function KidCard({
           onInput={(e) => update({ name: e.currentTarget.value })}
         />
       </div>
+      {levels.length > 0 && (
+        <div class="field">
+          <label for={`${idp}-level`}>Swim level</label>
+          <LevelPicker
+            id={`${idp}-level`}
+            needed={kid.needsLevel || (!kid.hasAge && !kid.hasLevel)}
+            value={c.level}
+            sections={levels}
+            levelsForAge={kid.levelsForAge}
+            onChange={(l) => update({ level: l })}
+          />
+        </div>
+      )}
+      {levels.length > 0 && (
+        <div class="or">
+          or
+        </div>
+      )}
       <fieldset class="age">
         <legend>Age today</legend>
         <select
           class="input"
           aria-label="Years"
-          data-needs-age={kid.hasAge ? undefined : ''}
+          data-needs-input={kid.hasAge || kid.hasLevel || levels.length > 0 ? undefined : ''}
           value={years}
           onChange={(e) => setAge(Number(e.currentTarget.value), Number(months || 0))}
         >
@@ -339,23 +358,6 @@ function KidCard({
           ))}
         </select>
       </fieldset>
-      {levels.length > 0 && (
-        <div class="or">
-          or
-        </div>
-      )}
-      {levels.length > 0 && (
-        <div class="field">
-          <label for={`${idp}-level`}>Swim level</label>
-          <LevelPicker
-            id={`${idp}-level`}
-            value={c.level}
-            sections={levels}
-            levelsForAge={kid.levelsForAge}
-            onChange={(l) => update({ level: l })}
-          />
-        </div>
-      )}
       {hint && <p class="hint">{hint}</p>}
 
       {choice && (

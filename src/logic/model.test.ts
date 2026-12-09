@@ -58,20 +58,53 @@ describe('eligibility', () => {
 
   it('uses age on the session start date, not today', () => {
     // 29 months on Jan 4 2027 at pool A: eligible for tot (max 30, exclusive).
-    const kid = deriveKid(child({ birthYear: 2024, birthMonth: 8 }), 0, all, idx);
-    expect(kid.categoryOptions.map((c) => c.id)).toEqual(['tot', 'pre']);
+    expect(deriveKid(child({ birthYear: 2024, birthMonth: 8 }), 0, [tot], idx).groups).toHaveLength(1);
+    // 30 months on Feb 1 would be too old, but the session starts in January.
+    expect(deriveKid(child({ birthYear: 2024, birthMonth: 7 }), 0, [tot], idx).groups).toHaveLength(0);
     // Pool B's session starts later in January but in the same month, so still 29.
     const later = prog({ ...tot, id: 'x', sessionId: 'b-w', poolId: 'b' });
     expect(deriveKid(child({ birthYear: 2024, birthMonth: 8 }), 0, [later], idx).groups).toHaveLength(1);
   });
 
+  it('needs a level when the age fits more than one level of a scheme', () => {
+    // 29 months fits Parent & Tot 3 and Preschool 1: no classes until a level is picked.
+    const kid = deriveKid(child({ birthYear: 2024, birthMonth: 8 }), 0, all, idx);
+    expect(kid.needsLevel).toBe(true);
+    expect(kid.groups).toHaveLength(0);
+    expect(kid.categoryOptions).toHaveLength(0);
+    expect([...kid.levelsForAge!]).toEqual(['Parent & Tot 3', 'Preschool 1']);
+    // Same with Preschool 1 and 3 for a four-year-old.
+    expect(deriveKid(child({ birthYear: 2022, birthMonth: 6 }), 0, all, idx).needsLevel).toBe(true);
+    // Picking one settles it.
+    const picked = deriveKid(child({ birthYear: 2024, birthMonth: 8, level: 'Preschool 1' }), 0, all, idx);
+    expect(picked.needsLevel).toBe(false);
+    expect(picked.groups.map((g) => g.program.name)).toEqual(['Preschool 1']);
+  });
+
+  it('age alone is enough when it fits one level, even across several classes', () => {
+    const pre1Later = prog({ ...pre1, id: 'later', start: '17:00', days: [3] });
+    const kid = deriveKid(child({ birthYear: 2022, birthMonth: 6 }), 0, [pre1, pre1Later], idx);
+    expect(kid.needsLevel).toBe(false);
+    expect(kid.groups).toHaveLength(2);
+  });
+
+  it('counts levels per scheme, so one level at each of two schemes needs none', () => {
+    const tadpole = prog({ name: 'Tadpole', levels: ['Tadpole'], poolId: 'b', sessionId: 'b-w', ageMinMonths: 24, ageMaxMonths: 36, start: '09:00', days: [5] });
+    const kid = deriveKid(child({ birthYear: 2024, birthMonth: 8 }), 0, [tot, tadpole], idx);
+    expect(kid.needsLevel).toBe(false);
+    expect(kid.groups.map((g) => g.program.name)).toEqual(['Parent & Tot 3', 'Tadpole']);
+  });
+
   it('offers a younger/older choice only across categories and applies it', () => {
+    // Parent & Tot 3 at A and Tadpole (preschool) at B: one level per scheme, two categories.
+    const tadpole = prog({ name: 'Tadpole', levels: ['Tadpole'], poolId: 'b', sessionId: 'b-w', ageMinMonths: 24, ageMaxMonths: 36, start: '09:00', days: [5] });
+    const both = [tot, tadpole];
     const base = child({ birthYear: 2024, birthMonth: 8 });
-    expect(deriveKid(base, 0, all, idx).groups).toHaveLength(2);
-    expect(deriveKid({ ...base, preference: 'younger' }, 0, all, idx).groups.map((g) => g.program.name)).toEqual(['Parent & Tot 3']);
-    expect(deriveKid({ ...base, preference: 'older' }, 0, all, idx).groups.map((g) => g.program.name)).toEqual(['Preschool 1']);
-    // Four-year-old: one category, so no choice.
-    expect(deriveKid(child({ birthYear: 2022, birthMonth: 6 }), 0, all, idx).categoryOptions).toHaveLength(1);
+    expect(deriveKid(base, 0, both, idx).categoryOptions.map((c) => c.id)).toEqual(['tot', 'pre']);
+    expect(deriveKid({ ...base, preference: 'younger' }, 0, both, idx).groups.map((g) => g.program.name)).toEqual(['Parent & Tot 3']);
+    expect(deriveKid({ ...base, preference: 'older' }, 0, both, idx).groups.map((g) => g.program.name)).toEqual(['Tadpole']);
+    // One category, so no choice.
+    expect(deriveKid(child({ birthYear: 2022, birthMonth: 6 }), 0, [pre1], idx).categoryOptions).toHaveLength(1);
   });
 
   it('shows a picked level at every pool without an age', () => {
@@ -85,7 +118,6 @@ describe('eligibility', () => {
 
   it('with an age and a level, shows classes that fit both', () => {
     const four = child({ birthYear: 2022, birthMonth: 6 });
-    expect(deriveKid(four, 0, all, idx).groups).toHaveLength(2);
     expect(deriveKid({ ...four, level: 'Preschool 3' }, 0, all, idx).groups.map((g) => g.program.name)).toEqual(['Preschool 3']);
     // 29 months: Preschool 3 starts at 36, so nothing fits both.
     const young = deriveKid(child({ birthYear: 2024, birthMonth: 8, level: 'Preschool 3' }), 0, all, idx);
@@ -102,9 +134,11 @@ describe('eligibility', () => {
 
   it('ignores a level none of the candidate classes teach', () => {
     const four = child({ birthYear: 2022, birthMonth: 6, level: 'Swimmer 2' });
-    const kid = deriveKid(four, 0, all, idx);
+    const kid = deriveKid(four, 0, [pre1], idx);
     expect(kid.hasLevel).toBe(false);
-    expect(kid.groups).toHaveLength(2);
+    expect(kid.groups).toHaveLength(1);
+    // Ignored, so an age that fits several levels still needs one.
+    expect(deriveKid(four, 0, all, idx).needsLevel).toBe(true);
     // With no age either, nothing shows.
     expect(deriveKid({ ...four, birthYear: null }, 0, all, idx).groups).toHaveLength(0);
   });

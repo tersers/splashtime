@@ -317,7 +317,7 @@ export function Calendar(props: Props) {
 function SetupPrompt({ setup, onGoTo }: { setup: { pools: boolean; ages: boolean }; onGoTo: (which: SetupQuestion) => void }) {
   const steps: { key: SetupQuestion; done: boolean; label: string }[] = [
     { key: 'pools', done: setup.pools, label: 'Pick the pools that work for you' },
-    { key: 'ages', done: setup.ages, label: "Enter your swimmers' ages or levels" },
+    { key: 'ages', done: setup.ages, label: "Enter your swimmers' levels or ages" },
   ];
   const next = steps.find((s) => !s.done)!;
   return (
@@ -347,7 +347,7 @@ function SetupPrompt({ setup, onGoTo }: { setup: { pools: boolean; ages: boolean
         <p class="hint">Then the classes that fit show up here.</p>
         <button type="button" class="btn btn-primary setup-open" onClick={() => onGoTo(next.key)}>
           <span class="narrow-only">Open your details</span>
-          <span class="wide-only">{next.key === 'pools' ? 'Start with pools' : 'Enter ages or levels'}</span>
+          <span class="wide-only">{next.key === 'pools' ? 'Start with pools' : 'Enter levels or ages'}</span>
         </button>
       </div>
     </div>

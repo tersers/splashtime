@@ -138,7 +138,7 @@ export function App() {
   const firstDay = state.view === 'week' ? 0 : state.viewStart;
   const days = Array.from({ length: dayCount }, (_, i) => ALL_DAYS[(firstDay + i) % 7]);
 
-  const setup = { pools: selectedPools.size > 0, ages: kids.some((k) => k.hasAge || k.hasLevel) };
+  const setup = { pools: selectedPools.size > 0, ages: kids.some((k) => k.hasLevel || (k.hasAge && !k.needsLevel)) };
   const setupDone = setup.pools && setup.ages;
 
   let emptyMessage: string | null = null;
@@ -517,7 +517,7 @@ function goToQuestion(which: SetupQuestion) {
   if (!card) return;
   const smooth = !matchMedia('(prefers-reduced-motion: reduce)').matches;
   card.scrollIntoView({ block: 'nearest', behavior: smooth ? 'smooth' : 'auto' });
-  const target = card.querySelector<HTMLElement>(which === 'pools' ? 'input[type=checkbox]' : '[data-needs-age]');
+  const target = card.querySelector<HTMLElement>(which === 'pools' ? 'input[type=checkbox]' : '[data-needs-input]');
   target?.focus({ preventScroll: true });
   card.classList.remove('flash');
   void card.offsetWidth; // restart the animation on repeat clicks

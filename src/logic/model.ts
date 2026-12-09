@@ -44,6 +44,12 @@ export interface KidInfo {
    * can mark the rest. Null without an age.
    */
   levelsForAge: Set<string> | null;
+  /**
+   * The age fits more than one level of the same naming scheme (say Preschool 1
+   * to 5) and no level is picked. Past the youngest classes, levels follow skill
+   * rather than age, so no classes show until the parent picks one.
+   */
+  needsLevel: boolean;
   /** Needs an adult watching them while out of the water (see needsSupervision). */
   supervised: boolean;
   /** Categories the child is eligible for, younger first. More than one means a choice exists. */
@@ -274,8 +280,16 @@ export function deriveKid(
     return age !== null && age >= p.ageMinMonths && age < p.ageMaxMonths;
   };
   const forAge = hasAge ? candidates.filter(fitsAge) : [];
+  const levelsForAge = new Set(forAge.flatMap((p) => p.levels ?? []));
+  // Age alone only settles it when each scheme has at most one level for that age.
+  const needsLevel =
+    hasAge && !hasLevel && idx.catalog.levelSchemes.some((s) => s.levels.filter((l) => levelsForAge.has(l)).length > 1);
   // An age, a level, or both: with both, a class must fit each.
-  const eligible = hasLevel ? (hasAge ? forAge : candidates).filter((p) => p.levels!.includes(level!)) : forAge;
+  const eligible = hasLevel
+    ? (hasAge ? forAge : candidates).filter((p) => p.levels!.includes(level!))
+    : needsLevel
+      ? []
+      : forAge;
 
   const categoryOptions = [...new Map(eligible.map((p) => [p.categoryId, idx.category(p)])).values()].sort(
     (a, b) => a.order - b.order,
@@ -292,7 +306,8 @@ export function deriveKid(
     displayName,
     hasAge,
     hasLevel,
-    levelsForAge: hasAge ? new Set(forAge.flatMap((p) => p.levels ?? [])) : null,
+    levelsForAge: hasAge ? levelsForAge : null,
+    needsLevel,
     supervised: needsSupervision(child, today),
     categoryOptions,
     groups: groupSections(shown, idx),

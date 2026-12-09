@@ -1473,7 +1473,7 @@ legend {
 
 /* ---------- Level picker ---------- */
 
-/* "or" between the age and level questions: either one is enough. */
+/* "or" between the level and age questions: either one is enough. */
 .or {
   display: flex;
   align-items: center;

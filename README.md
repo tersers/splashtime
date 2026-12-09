@@ -30,15 +30,11 @@ pnpm ingest     # fetch every pool's classes into src/data/schedule.json
 
 It writes nothing if a site fails, if a class name matches no rule in `src/data/levels.ts` (add a rule or extend the ignore list), or if the result doesn't validate. Commit `schedule.json` when it changes.
 
-**Daily refresh:** `.github/workflows/refresh-schedule.yml` runs `pnpm ingest` and commits `schedule.json` to `main` when it changed; Cloudflare deploys from there. A separate Worker, `splashtime-cron` (`cron/`), starts it every day at 12:30 PM Victoria time (19:30 UTC; B.C. no longer changes its clocks) through GitHub's `workflow_dispatch` API, because GitHub's own schedule trigger ran hours late. Run it by hand from the Actions tab with "Run workflow".
+**Daily refresh:** `.github/workflows/refresh-schedule.yml` runs `pnpm ingest` and commits `schedule.json` to `main` when it changed; Cloudflare deploys from there. A cron trigger on the site's Worker (`worker/index.ts`, `triggers` in `wrangler.jsonc`) starts it every day at 12:30 PM Victoria time (19:30 UTC; B.C. no longer changes its clocks) through GitHub's `workflow_dispatch` API, because GitHub's own schedule trigger ran hours late. Run it by hand from the Actions tab with "Run workflow".
 
-The cron Worker isn't part of the Git-connected site build; deploy it by hand when `cron/` changes. One-time setup:
+The trigger needs one secret on the Worker, `GITHUB_TOKEN`: a fine-grained personal access token with access to this repository only and **Actions: Read and write**. Add it in the Cloudflare dashboard (splashtime → Settings → Variables and secrets, type Secret) or with `pnpm exec wrangler secret put GITHUB_TOKEN`. Deploys keep it. When the token expires, make a new one and replace the secret. Failed triggers show in the Worker's logs.
 
-1. On GitHub, create a fine-grained personal access token with access to this repository only and **Actions: Read and write** (Settings → Developer settings → Fine-grained tokens).
-2. `pnpm exec wrangler secret put GITHUB_TOKEN -c cron/wrangler.jsonc` and paste the token.
-3. `pnpm cf:cron:deploy`.
-
-To test it without waiting: `pnpm exec wrangler dev -c cron/wrangler.jsonc --test-scheduled`, then `curl "http://localhost:8787/__scheduled"` (put the token in `cron/.dev.vars` as `GITHUB_TOKEN=...` first). Failed runs show in the Worker's logs in the Cloudflare dashboard. When the token expires, make a new one and repeat step 2.
+To test the trigger locally: put `GITHUB_TOKEN=...` in `.dev.vars`, run `pnpm build && pnpm exec wrangler dev --test-scheduled`, then `curl "http://localhost:8787/__scheduled"` (this really starts the workflow).
 
 **New term:** add it to `src/data/terms.ts` (name, dates, and any pool's expected posting date or registration opening that its site doesn't publish), then run `pnpm ingest`. Pools that haven't posted that term's classes are greyed out in the pool list until a later run finds them.
 
@@ -46,7 +42,7 @@ To test it without waiting: `pnpm exec wrangler dev -c cron/wrangler.jsonc --tes
 
 ## Deploy (Cloudflare Workers)
 
-A Cloudflare Worker (free tier, static assets only) is connected to this GitHub repository: every push to `main` builds the site (`pnpm build`) and runs `wrangler deploy`, which publishes `dist/`. That includes the daily `schedule.json` commits, so fresh schedules go live without anyone deploying. Settings live in `wrangler.jsonc`.
+A Cloudflare Worker (free tier; static assets plus the small `worker/index.ts`) is connected to this GitHub repository: every push to `main` builds the site (`pnpm build`) and runs `wrangler deploy`, which publishes `dist/`. That includes the daily `schedule.json` commits, so fresh schedules go live without anyone deploying. Settings live in `wrangler.jsonc`.
 
 `pnpm cf:deploy` does the same by hand; `pnpm cf:preview` uploads a version to a `preview` URL without making it live.
 

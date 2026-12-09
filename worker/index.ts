@@ -1,8 +1,13 @@
-// Starts the "Refresh schedule" GitHub workflow. The cron triggers in
-// wrangler.jsonc decide when.
+// The splashtime Worker. Cloudflare serves the site's files from dist/ before
+// this code runs; it only adds:
+//  - fetch: any path that isn't a file goes back to the assets (their 404),
+//    so the site behaves exactly as when it was assets-only.
+//  - scheduled: the cron trigger in wrangler.jsonc starts the "Refresh
+//    schedule" GitHub workflow, because GitHub's own schedule ran hours late.
 
 interface Env {
-  GITHUB_TOKEN: string // fine-grained token: this repo only, Actions read and write
+  ASSETS: { fetch(request: Request): Promise<Response> }
+  GITHUB_TOKEN: string // secret. Fine-grained token: this repo only, Actions read and write
   REPO: string
   WORKFLOW: string
   BRANCH: string
@@ -28,6 +33,9 @@ async function dispatch(env: Env): Promise<void> {
 }
 
 export default {
+  fetch(request: Request, env: Env): Promise<Response> {
+    return env.ASSETS.fetch(request)
+  },
   async scheduled(_controller: unknown, env: Env): Promise<void> {
     await dispatch(env)
   },

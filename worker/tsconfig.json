@@ -1,5 +1,5 @@
 {
-  // The cron Worker: type-checked on its own so Workers code stays out of the app.
+  // The Worker script: type-checked on its own so Workers code stays out of the app.
   "extends": "../tsconfig.json",
   "compilerOptions": {
     "lib": ["ES2022", "WebWorker"],

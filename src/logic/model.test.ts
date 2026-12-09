@@ -7,6 +7,7 @@ import {
   childDisplayName,
   comboRuns,
   deriveKid,
+  formatAgeRange,
   groupSections,
   levelSections,
   adultsNeeded,
@@ -153,13 +154,29 @@ describe('eligibility', () => {
         name: 'Swim for Life',
         poolNames: ['A', 'B'],
         options: [
-          { level: 'Parent & Tot 3', poolNames: ['A'] },
-          { level: 'Preschool 1', alias: 'Octopus', poolNames: ['A', 'B'] },
-          { level: 'Preschool 3', poolNames: ['A'] },
+          { level: 'Parent & Tot 3', poolNames: ['A'], ageMinMonths: 24, ageMaxMonths: 30 },
+          { level: 'Preschool 1', alias: 'Octopus', poolNames: ['A', 'B'], ageMinMonths: 24, ageMaxMonths: 72 },
+          { level: 'Preschool 3', poolNames: ['A'], ageMinMonths: 36, ageMaxMonths: 72 },
         ],
       },
-      { id: 'ob', name: 'Oak Bay', poolNames: ['B'], options: [{ level: 'Tadpole', poolNames: ['B'] }] },
+      { id: 'ob', name: 'Oak Bay', poolNames: ['B'], options: [{ level: 'Tadpole', poolNames: ['B'], ageMinMonths: 24, ageMaxMonths: 72 }] },
     ]);
+  });
+
+  it("spans each level's ages across pools", () => {
+    const young = prog({ ...pre3, id: 'y', poolId: 'b', sessionId: 'b-w', ageMinMonths: 30, ageMaxMonths: 60 });
+    const [sfl] = levelSections([pre3, young], idx);
+    expect(sfl.options[0]).toMatchObject({ level: 'Preschool 3', ageMinMonths: 30, ageMaxMonths: 72 });
+  });
+
+  it('prints age ranges the way rec guides do', () => {
+    expect(formatAgeRange(4, 13)).toBe('4–12 mo');
+    expect(formatAgeRange(4, 24)).toBe('4–24 mo');
+    expect(formatAgeRange(24, 36)).toBe('2 yrs');
+    expect(formatAgeRange(36, 72)).toBe('3–5 yrs');
+    expect(formatAgeRange(36, 73)).toBe('3–5 yrs');
+    expect(formatAgeRange(60, 167)).toBe('5–13 yrs');
+    expect(formatAgeRange(4, 48)).toBe('4 mo–3 yrs');
   });
 
   it('groups identical parallel sections', () => {

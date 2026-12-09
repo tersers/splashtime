@@ -64,6 +64,9 @@ export interface LevelOption {
   alias?: string;
   /** Short names, in catalog order. */
   poolNames: string[];
+  /** The ages its classes take at those pools, in months (max exclusive), widest across pools. */
+  ageMinMonths: number;
+  ageMaxMonths: number;
 }
 
 /** One naming scheme's levels in the picker, e.g. Swim for Life. */
@@ -321,11 +324,19 @@ export function deriveKid(
  */
 export function levelSections(candidates: Program[], idx: CatalogIndex): LevelSection[] {
   const poolsByLevel = new Map<string, Set<string>>();
+  const agesByLevel = new Map<string, { min: number; max: number }>();
   for (const p of candidates) {
     for (const l of p.levels ?? []) {
       const set = poolsByLevel.get(l) ?? new Set<string>();
       set.add(p.poolId);
       poolsByLevel.set(l, set);
+      const ages = agesByLevel.get(l);
+      agesByLevel.set(
+        l,
+        ages
+          ? { min: Math.min(ages.min, p.ageMinMonths), max: Math.max(ages.max, p.ageMaxMonths) }
+          : { min: p.ageMinMonths, max: p.ageMaxMonths },
+      );
     }
   }
   const names = (ids: Set<string>) => idx.catalog.pools.filter((p) => ids.has(p.id)).map((p) => p.shortName);
@@ -339,11 +350,33 @@ export function levelSections(candidates: Program[], idx: CatalogIndex): LevelSe
         poolNames: names(all),
         options: levels.map((l) => {
           const alias = idx.catalog.levelAliases[l];
-          return { level: l, ...(alias && { alias }), poolNames: names(poolsByLevel.get(l)!) };
+          const ages = agesByLevel.get(l)!;
+          return {
+            level: l,
+            ...(alias && { alias }),
+            poolNames: names(poolsByLevel.get(l)!),
+            ageMinMonths: ages.min,
+            ageMaxMonths: ages.max,
+          };
         }),
       };
     })
     .filter((s) => s.options.length > 0);
+}
+
+/**
+ * A class's ages the way rec guides print them: months for babies ("4–12 mo"),
+ * else whole years of age ("3–5 yrs" for 36 to under 72 months). Booking sites
+ * disagree by a month on where a range ends (72 vs 73), so ends are rounded.
+ */
+export function formatAgeRange(minMonths: number, maxMonths: number): string {
+  // An exclusive end one month past a whole year ("up to 12 months" stored as 13) means that year.
+  const max = maxMonths % 12 === 1 ? maxMonths - 1 : maxMonths;
+  if (max <= 24) return `${minMonths}–${max} mo`;
+  const hi = Math.round(max / 12) - 1;
+  const lo = Math.floor(minMonths / 12);
+  if (minMonths < 12) return `${minMonths} mo–${hi} yrs`;
+  return lo >= hi ? `${lo} yrs` : `${lo}–${hi} yrs`;
 }
 
 /**

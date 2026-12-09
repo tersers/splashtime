@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
-import type { LevelOption, LevelSection } from '../logic/model';
+import { formatAgeRange, type LevelOption, type LevelSection } from '../logic/model';
 
 interface Props {
   id: string;
@@ -149,11 +149,15 @@ export function LevelPicker({ id, value, sections, levelsForAge, onChange, neede
                       onClick={() => choose(o)}
                     >
                       <span>{levelLabel(o)}</span>
-                      {(somePools || otherAge) && (
-                        <span class="lp-note">
-                          {[somePools && o.poolNames.join(', '), otherAge && 'not for their age'].filter(Boolean).join(' · ')}
-                        </span>
-                      )}
+                      <span class="lp-note">
+                        {[
+                          formatAgeRange(o.ageMinMonths, o.ageMaxMonths),
+                          somePools && o.poolNames.join(', '),
+                          otherAge && 'not for their age',
+                        ]
+                          .filter(Boolean)
+                          .join(' · ')}
+                      </span>
                     </div>
                   );
                 })}

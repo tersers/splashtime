@@ -1579,3 +1579,21 @@ legend {
   padding: 8px 10px;
   color: var(--muted);
 }
+
+.lp-more {
+  display: block;
+  width: 100%;
+  padding: 6px 10px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: #f1f5fe;
+  color: var(--accent, #1a73e8);
+  font: inherit;
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+}
+.age legend .optional {
+  font-weight: 400;
+  color: var(--muted);
+}

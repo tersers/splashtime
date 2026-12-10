@@ -34,6 +34,16 @@ It writes nothing if a site fails, if a class name matches no rule in `src/data/
 
 The trigger needs one secret on the Worker, `GITHUB_TOKEN`: a fine-grained personal access token with access to this repository only and **Actions: Read and write**. Add it in the Cloudflare dashboard (splashtime → Settings → Variables and secrets, type Secret) or with `pnpm exec wrangler secret put GITHUB_TOKEN`. Deploys keep it. When the token expires, make a new one and replace the secret. Failed triggers show in the Worker's logs.
 
+The workflow pushes as a GitHub App, so it still can when `main` requires pull requests. One-time setup:
+
+1. Create the App at [github.com/settings/apps/new](https://github.com/settings/apps/new): any name (say `splashtime-refresh`), homepage = this repo's URL, untick **Webhook → Active**, set **Repository permissions → Contents** to **Read and write**, keep **Only on this account**.
+2. On the App's page, copy the **Client ID**, then **Generate a private key** (a `.pem` file downloads).
+3. **Install App** → this account → **Only select repositories** → `splashtime`.
+4. In this repo, **Settings → Secrets and variables → Actions**: add variable `APP_CLIENT_ID` (the Client ID) and secret `APP_PRIVATE_KEY` (the whole `.pem` file, including the BEGIN/END lines).
+5. **Settings → Rules → Rulesets → New branch ruleset** for the default branch, with **Require a pull request before merging** (plus **Restrict deletions** and **Block force pushes**). Under **Bypass list**, add the App (and **Repository admin** if you still want to push straight to `main` yourself).
+
+Test it with "Run workflow". If the key leaks, delete it on the App's page and generate a new one.
+
 To test the trigger locally: put `GITHUB_TOKEN=...` in `.dev.vars`, run `pnpm build && pnpm exec wrangler dev --test-scheduled`, then `curl "http://localhost:8787/__scheduled"` (this really starts the workflow).
 
 **New term:** add it to `src/data/terms.ts` (name, dates, and any pool's expected posting date or registration opening that its site doesn't publish), then run `pnpm ingest`. Pools that haven't posted that term's classes are greyed out in the pool list until a later run finds them.

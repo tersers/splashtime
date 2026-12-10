@@ -319,13 +319,8 @@ function KidCard({
           />
         </div>
       )}
-      {levels.length > 0 && (
-        <div class="or">
-          or
-        </div>
-      )}
       <fieldset class="age">
-        <legend>Age today</legend>
+        <legend>Age today <span class="optional">(optional, narrows the levels)</span></legend>
         <select
           class="input"
           aria-label="Years"

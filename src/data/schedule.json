@@ -52,6 +52,16 @@
    "registrationUrl": "https://explore.wspr.ca/Westshore/public/category/browse/pro_aqu_swi-les"
   },
   {
+   "id": "panorama-winter-2027",
+   "poolId": "panorama",
+   "termId": "winter-2027",
+   "termName": "Winter 2027",
+   "name": "Winter 2027 Swim Lessons",
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-14",
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4?widgetId=15f6af07-39c5-473e-b053-96653f77a406"
+  },
+  {
    "id": "seaparc-winter-2027",
    "poolId": "seaparc",
    "termId": "winter-2027",
@@ -23368,6 +23378,2473 @@
    "price": 82,
    "startDate": "2027-01-10",
    "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207081",
+   "name": "Preschool 1 (Octopus)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    1
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207081",
+   "price": 90,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207095",
+   "name": "Preschool 2 (Crab)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    1
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207095",
+   "price": 90,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207096",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    1
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207096",
+   "price": 90,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207097",
+   "name": "Swimmer 2",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    1
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207097",
+   "price": 90,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207098",
+   "name": "Preschool 3 (Orca)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    1
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207098",
+   "price": 90,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207099",
+   "name": "Parent and Tot 3 (Seahorse)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    1
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207099",
+   "price": 90,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207101",
+   "name": "Preschool 4 (Sea Lion)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 4"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    1
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207101",
+   "price": 90,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207102",
+   "name": "Swimmer 3",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 3"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    1
+   ],
+   "start": "17:00",
+   "durationMin": 45,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207102",
+   "price": 110,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207103",
+   "name": "Swimmer 4",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 4"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    1
+   ],
+   "start": "17:45",
+   "durationMin": 45,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207103",
+   "price": 110,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207104",
+   "name": "Swimmer 5",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 5"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    1
+   ],
+   "start": "18:30",
+   "durationMin": 60,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207104",
+   "price": 130,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207238",
+   "name": "Preschool 2 (Crab)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    1
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207238",
+   "price": 90,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207239",
+   "name": "Swimmer 2",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    1
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207239",
+   "price": 90,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207240",
+   "name": "Preschool 1 (Octopus)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    1
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207240",
+   "price": 90,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207245",
+   "name": "Preschool 3 (Orca)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    1
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207245",
+   "price": 90,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207246",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    1
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207246",
+   "price": 90,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207468",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    1
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207468",
+   "price": 90,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207475",
+   "name": "Preschool 1 (Octopus)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207475",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207476",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207476",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207478",
+   "name": "Parent and Tot 1/2 (Jellyfish/ Goldfish)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 1",
+    "Parent & Tot 2"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 36,
+   "days": [
+    5
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207478",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207498",
+   "name": "Preschool 3 (Orca)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207498",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207499",
+   "name": "Parent and Tot 3 (Seahorse)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    5
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207499",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207500",
+   "name": "Preschool 3 (Orca)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "11:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207500",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207501",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207501",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207502",
+   "name": "Parent and Tot 1/2 (Jellyfish/ Goldfish)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 1",
+    "Parent & Tot 2"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 36,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207502",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207503",
+   "name": "Parent and Tot 1/2 (Jellyfish/ Goldfish)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 1",
+    "Parent & Tot 2"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 36,
+   "days": [
+    5
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207503",
+   "price": 85,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207504",
+   "name": "Parent and Tot 3 (Seahorse)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    5
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207504",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207506",
+   "name": "Parent and Tot 3 (Seahorse)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    5
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207506",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207507",
+   "name": "Parent and Tot 3 (Seahorse)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    5
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207507",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207508",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "11:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207508",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207509",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207509",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207511",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207511",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207512",
+   "name": "Swimmer 2",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207512",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207513",
+   "name": "Preschool 1 (Octopus)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207513",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207514",
+   "name": "Preschool 1 (Octopus)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207514",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207515",
+   "name": "Preschool 1 (Octopus)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207515",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207516",
+   "name": "Swimmer 2",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207516",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207517",
+   "name": "Swimmer 2",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207517",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207518",
+   "name": "Swimmer 2",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207518",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207519",
+   "name": "Preschool 4 (Sea Lion)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 4"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207519",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207520",
+   "name": "Preschool 4 (Sea Lion)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 4"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207520",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207521",
+   "name": "Preschool 2 (Crab)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "11:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207521",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207522",
+   "name": "Preschool 2 (Crab)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207522",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207523",
+   "name": "Preschool 2 (Crab)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207523",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207524",
+   "name": "Preschool 2 (Crab)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207524",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207525",
+   "name": "Preschool 3 (Orca)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207525",
+   "price": 90,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207526",
+   "name": "Preschool 5 (Narwhal)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 5"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207526",
+   "price": 85,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207527",
+   "name": "Swimmer 5",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 5"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "09:00",
+   "durationMin": 60,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207527",
+   "price": 130,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207528",
+   "name": "Swimmer 3",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 3"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 45,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207528",
+   "price": 110,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207529",
+   "name": "Swimmer 4",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 4"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "10:15",
+   "durationMin": 45,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207529",
+   "price": 110,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207530",
+   "name": "Swimmer 6",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 6"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 168,
+   "days": [
+    5
+   ],
+   "start": "10:00",
+   "durationMin": 60,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207530",
+   "price": 130,
+   "startDate": "2027-01-09",
+   "endDate": "2027-03-13",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207625",
+   "name": "Swimmer 2",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "15:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207625",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207626",
+   "name": "Preschool 2 (Crab)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "15:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207626",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207628",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "15:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207628",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207629",
+   "name": "Parent and Tot 3 (Seahorse)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    6
+   ],
+   "start": "15:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207629",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207631",
+   "name": "Preschool 1 (Octopus)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "15:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207631",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207634",
+   "name": "Preschool 3 (Orca)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "15:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207634",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207635",
+   "name": "Swimmer 6",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 6"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 168,
+   "days": [
+    6
+   ],
+   "start": "15:30",
+   "durationMin": 60,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207635",
+   "price": 130,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207670",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "15:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207670",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207671",
+   "name": "Parent and Tot 1/2 (Jellyfish/ Goldfish)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 1",
+    "Parent & Tot 2"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 36,
+   "days": [
+    6
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207671",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207672",
+   "name": "Parent and Tot 3 (Seahorse)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    6
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207672",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207675",
+   "name": "Preschool 2 (Crab)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207675",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207676",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207676",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207678",
+   "name": "Preschool 2 (Crab)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207678",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207685",
+   "name": "Swimmer 3",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 3"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "16:30",
+   "durationMin": 45,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207685",
+   "price": 110,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207687",
+   "name": "Swimmer 4",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 4"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "17:15",
+   "durationMin": 45,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207687",
+   "price": 110,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207688",
+   "name": "Preschool 1 (Octopus)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207688",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207692",
+   "name": "Swimmer 6",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 6"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 168,
+   "days": [
+    6
+   ],
+   "start": "16:30",
+   "durationMin": 60,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207692",
+   "price": 130,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207695",
+   "name": "Swimmer 2",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207695",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207698",
+   "name": "Swimmer 5",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 5"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "16:30",
+   "durationMin": 60,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207698",
+   "price": 130,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207700",
+   "name": "Preschool 4 (Sea Lion)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 4"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207700",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207704",
+   "name": "Swimmer 2",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207704",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207706",
+   "name": "Swimmer 3",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 3"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "17:15",
+   "durationMin": 45,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207706",
+   "price": 110,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207708",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207708",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207710",
+   "name": "Preschool 2 (Crab)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207710",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207712",
+   "name": "Preschool 3 (Orca)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207712",
+   "price": 90,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-14",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207737",
+   "name": "Parent and Tot 1/2 (Jellyfish/ Goldfish)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 1",
+    "Parent & Tot 2"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 36,
+   "days": [
+    2
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207737",
+   "price": 90,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207741",
+   "name": "Preschool 1 (Octopus)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207741",
+   "price": 90,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207743",
+   "name": "Preschool 2 (Crab)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207743",
+   "price": 90,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207744",
+   "name": "Preschool 3 (Orca)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207744",
+   "price": 90,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207746",
+   "name": "Preschool 4 (Sea Lion)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 4"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207746",
+   "price": 90,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207748",
+   "name": "Parent and Tot 3 (Seahorse)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207748",
+   "price": 90,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207750",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207750",
+   "price": 90,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207752",
+   "name": "Swimmer 2",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207752",
+   "price": 90,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207756",
+   "name": "Swimmer 3",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 3"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 45,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207756",
+   "price": 110,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207759",
+   "name": "Swimmer 4",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 4"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "17:45",
+   "durationMin": 45,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207759",
+   "price": 110,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207761",
+   "name": "Swimmer 2",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207761",
+   "price": 90,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207762",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207762",
+   "price": 90,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207763",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207763",
+   "price": 90,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207764",
+   "name": "Preschool 1 (Octopus)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207764",
+   "price": 90,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207765",
+   "name": "Preschool 2 (Crab)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207765",
+   "price": 90,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207766",
+   "name": "Preschool 3 (Orca)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207766",
+   "price": 90,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207771",
+   "name": "Preschool 1 (Octopus)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    3
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207771",
+   "price": 90,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207772",
+   "name": "Preschool 2 (Crab)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    3
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207772",
+   "price": 81,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-04",
+   "classCount": 9
+  },
+  {
+   "id": "panorama-207780",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    3
+   ],
+   "start": "16:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207780",
+   "price": 90,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207781",
+   "name": "Swimmer 2",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    3
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207781",
+   "price": 90,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207782",
+   "name": "Preschool 3 (Orca)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    3
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207782",
+   "price": 90,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207783",
+   "name": "Parent and Tot 1/2 (Jellyfish/ Goldfish)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 1",
+    "Parent & Tot 2"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 36,
+   "days": [
+    3
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207783",
+   "price": 85,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207785",
+   "name": "Preschool 2 (Crab)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    3
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207785",
+   "price": 90,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207786",
+   "name": "Preschool 1 (Octopus)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 1"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    3
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207786",
+   "price": 90,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207787",
+   "name": "Swimmer 1",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 1"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    3
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207787",
+   "price": 90,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207788",
+   "name": "Swimmer 3",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 3"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    3
+   ],
+   "start": "17:00",
+   "durationMin": 45,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207788",
+   "price": 110,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207789",
+   "name": "Swimmer 4",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 4"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    3
+   ],
+   "start": "17:45",
+   "durationMin": 45,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207789",
+   "price": 110,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207790",
+   "name": "Preschool 3 (Orca)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 3"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    3
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207790",
+   "price": 90,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207791",
+   "name": "Preschool 4 (Sea Lion)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 4"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    3
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207791",
+   "price": 90,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207792",
+   "name": "Parent and Tot 3 (Seahorse)",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    3
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207792",
+   "price": 90,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207793",
+   "name": "Swimmer 2",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 2"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    3
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207793",
+   "price": 90,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
+   "classCount": 10
+  },
+  {
+   "id": "panorama-207797",
+   "name": "Swimmer 5",
+   "poolId": "panorama",
+   "sessionId": "panorama-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 5"
+   ],
+   "ageMinMonths": 60,
+   "ageMaxMonths": 156,
+   "days": [
+    3
+   ],
+   "start": "18:00",
+   "durationMin": 60,
+   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "207797",
+   "price": 130,
+   "startDate": "2027-01-07",
+   "endDate": "2027-03-11",
    "classCount": 10
   },
   {

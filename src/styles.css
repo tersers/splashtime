@@ -1473,24 +1473,6 @@ legend {
 
 /* ---------- Level picker ---------- */
 
-/* "or" between the level and age questions: either one is enough. */
-.or {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 12px;
-  font-weight: 600;
-  text-transform: capitalize;
-  letter-spacing: 0.04em;
-  color: var(--muted);
-}
-.or::before,
-.or::after {
-  content: '';
-  flex: 1;
-  border-top: 1px solid var(--line);
-}
-
 .field {
   display: flex;
   flex-direction: column;

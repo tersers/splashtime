@@ -9,9 +9,10 @@
 # A failed run (a booking site down, or a class name src/data/levels.ts doesn't
 # know) changes nothing, and GitHub emails you about it.
 #
-# It pushes with a deploy key (repo secret DEPLOY_KEY) rather than GITHUB_TOKEN,
-# because main has a ruleset that requires pull requests and deploy keys are on
-# that ruleset's bypass list (see README, "Daily refresh").
+# It pushes as the repo's own GitHub App rather than with GITHUB_TOKEN, because
+# main has a ruleset that requires pull requests and the App is on that
+# ruleset's bypass list. Needs repo variable APP_CLIENT_ID and repo secret
+# APP_PRIVATE_KEY (see README, "Daily refresh").
 
 name: Refresh schedule
 
@@ -19,7 +20,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read # the push uses the deploy key, not GITHUB_TOKEN
+  contents: read # the push uses the App's token, not GITHUB_TOKEN
 
 concurrency:
   group: refresh-schedule
@@ -30,9 +31,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - name: Get App token
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ vars.APP_CLIENT_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+          permission-contents: write
+
       - uses: actions/checkout@v5
         with:
-          ssh-key: ${{ secrets.DEPLOY_KEY }}
+          token: ${{ steps.app-token.outputs.token }}
 
       - uses: pnpm/action-setup@v6 # reads the version from package.json's packageManager
 
@@ -63,9 +72,13 @@ jobs:
 
       - name: Commit
         if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          BOT: ${{ steps.app-token.outputs.app-slug }}[bot]
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          id=$(gh api "/users/$BOT" --jq .id)
+          git config user.name "$BOT"
+          git config user.email "$id+$BOT@users.noreply.github.com"
           git add src/data/schedule.json
           git commit -m 'Refresh swim schedule'
           git push

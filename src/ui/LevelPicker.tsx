@@ -28,6 +28,8 @@ export function LevelPicker({ id, value, sections, levelsForAge, onChange, neede
   /** What's typed; null until the parent types, so the whole list shows on open. */
   const [query, setQuery] = useState<string | null>(null);
   const [active, setActive] = useState(0);
+  /** Show levels outside the kid's age too. */
+  const [showAll, setShowAll] = useState(false);
   const listId = `${id}-list`;
   const root = useRef<HTMLDivElement>(null);
 
@@ -37,12 +39,14 @@ export function LevelPicker({ id, value, sections, levelsForAge, onChange, neede
     .map((s) => ({
       ...s,
       options: s.options.filter((o) => {
+        if (levelsForAge !== null && !showAll && !levelsForAge.has(o.level) && o.level !== value) return false;
         // Each typed word must start a word of the level, its alias or a pool, so "swim 2" finds Swimmer 2 but not Swimmer 12.
         const text = searchWords([o.level, o.alias ?? '', ...o.poolNames].join(' '));
         return words.every((w) => text.some((t) => t.startsWith(w)));
       }),
     }))
     .filter((s) => s.options.length > 0);
+  const hidden = levelsForAge === null || showAll ? 0 : sections.flatMap((s) => s.options).filter((o) => !levelsForAge.has(o.level)).length;
   const flat = filtered.flatMap((s) => s.options);
   const optionId = (i: number) => `${id}-opt-${i}`;
 
@@ -126,6 +130,11 @@ export function LevelPicker({ id, value, sections, levelsForAge, onChange, neede
         // Keep focus in the input while clicking an option.
         <div id={listId} class="lp-list" role="listbox" aria-label="Swim levels" onMouseDown={(e) => e.preventDefault()}>
           {filtered.length === 0 && <div class="lp-empty">No level matches “{query}”.</div>}
+          {hidden > 0 && (
+            <button type="button" class="lp-more" onClick={() => setShowAll(true)}>
+              Fits their age · Show {hidden} more
+            </button>
+          )}
           {filtered.map((s) => {
             const headId = `${id}-sec-${s.id}`;
             return (

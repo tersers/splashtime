@@ -2274,28 +2274,6 @@
    "endDate": "2027-03-06"
   },
   {
-   "id": "commonwealth-177900",
-   "name": "Sea Lion & Narwhal",
-   "poolId": "commonwealth",
-   "sessionId": "commonwealth-winter-2027",
-   "categoryId": "preschool",
-   "levels": [
-    "Preschool 4",
-    "Preschool 5"
-   ],
-   "ageMinMonths": 36,
-   "ageMaxMonths": 72,
-   "days": [
-    5
-   ],
-   "start": "12:15",
-   "durationMin": 30,
-   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/scp---swim-for-life-sea-lion-narwhal/172895",
-   "courseCode": "177900",
-   "startDate": "2027-01-02",
-   "endDate": "2027-03-06"
-  },
-  {
    "id": "commonwealth-177901",
    "name": "Sea Lion & Narwhal",
    "poolId": "commonwealth",
@@ -7516,7 +7494,7 @@
    "days": [
     3
    ],
-   "start": "09:30",
+   "start": "10:00",
    "durationMin": 30,
    "registrationUrl": "https://esquimalt.perfectmind.com/22948/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=392c0799-8e64-437d-aefe-b4e75a84eb40&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
    "courseCode": "68740",

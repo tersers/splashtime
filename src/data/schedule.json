@@ -19472,6 +19472,28 @@
    "endDate": "2027-03-07"
   },
   {
+   "id": "juan-de-fuca-26495",
+   "name": "Aqua Babies",
+   "poolId": "juan-de-fuca",
+   "sessionId": "juan-de-fuca-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Aqua Babies"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 18,
+   "days": [
+    1
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://explore.wspr.ca/Westshore/public/booking/CourseDetails/26495",
+   "courseCode": "26495",
+   "price": 112.1,
+   "startDate": "2027-01-05",
+   "endDate": "2027-03-09"
+  },
+  {
    "id": "oak-bay-265938",
    "name": "Oak Bay Intro Swimmer",
    "poolId": "oak-bay",
@@ -23357,6 +23379,52 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-14",
    "classCount": 10
+  },
+  {
+   "id": "oak-bay-270254",
+   "name": "Bubble Blowers",
+   "poolId": "oak-bay",
+   "sessionId": "oak-bay-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Bubble Blowers"
+   ],
+   "ageMinMonths": 12,
+   "ageMaxMonths": 25,
+   "days": [
+    1
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://oakbayrec.perfectmind.com/22950/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=9287d6d2-cd6d-40c4-becd-8798d397718e&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "270254",
+   "price": 72.99,
+   "startDate": "2027-01-12",
+   "endDate": "2027-03-09",
+   "classCount": 9
+  },
+  {
+   "id": "oak-bay-270255",
+   "name": "Splish Splashers",
+   "poolId": "oak-bay",
+   "sessionId": "oak-bay-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Splish Splashers"
+   ],
+   "ageMinMonths": 4,
+   "ageMaxMonths": 13,
+   "days": [
+    1
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://oakbayrec.perfectmind.com/22950/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=9287d6d2-cd6d-40c4-becd-8798d397718e&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "270255",
+   "price": 72.99,
+   "startDate": "2027-01-12",
+   "endDate": "2027-03-09",
+   "classCount": 9
   },
   {
    "id": "panorama-207081",

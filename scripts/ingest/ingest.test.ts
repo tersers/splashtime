@@ -1,11 +1,11 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { Pool, TermConfig } from '../../src/types.ts';
 import { poolAvailability } from '../../src/logic/model.ts';
-import { anDays, fetchActiveNet } from './activenet.ts';
+import { anDays, anSpots, fetchActiveNet } from './activenet.ts';
 import { buildSchedule, displayName, termFor } from './build.ts';
 import { to24h } from './http.ts';
 import { izAges, izDate } from './intelligenz.ts';
-import { pmAges } from './perfectmind.ts';
+import { pmAges, pmSpots } from './perfectmind.ts';
 import type { PoolSource, RawClass } from './types.ts';
 
 const winter: TermConfig = { id: 'winter-2027', name: 'Winter 2027', startDate: '2027-01-04', endDate: '2027-03-14' };
@@ -30,6 +30,21 @@ describe('parsing booking-site fields', () => {
     expect(izAges('1 - 2.5')).toEqual([12, 30]);
     expect(izAges('3 - 5')).toEqual([36, 72]);
     expect(izAges('4 months - 1')).toEqual([4, 24]);
+  });
+
+  it('reads how many spaces are left', () => {
+    expect(pmSpots('4 spots left')).toBe(4);
+    expect(pmSpots('1 spot left')).toBe(1);
+    expect(pmSpots('FULL - Waitlist Available')).toBe(0);
+    expect(pmSpots('Full')).toBe(0);
+    expect(pmSpots('')).toBeUndefined();
+    expect(pmSpots(null)).toBeUndefined();
+    expect(anSpots({ openings: '3', urgent_message: { status_description: '' } })).toBe(3);
+    expect(anSpots({ openings: '1', urgent_message: { status_description: '1 space(s) left' } })).toBe(1);
+    expect(anSpots({ openings: '0', urgent_message: { status_description: 'Full' } })).toBe(0);
+    // "Full" wins when enrolment lags the count.
+    expect(anSpots({ openings: '1', urgent_message: { status_description: 'Full' } })).toBe(0);
+    expect(anSpots({})).toBeUndefined();
   });
 
   it('reads Active Communities day lists', () => {

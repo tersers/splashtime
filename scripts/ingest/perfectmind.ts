@@ -31,9 +31,19 @@ interface PmCourse {
   MaxAgeMonths: number | null;
   NoAgeRestriction: boolean;
   PriceRange: string;
+  /** "4 spots left", "1 spot left", "FULL - Waitlist Available", "Full", or blank before registration opens. */
+  Spots: string | null;
 }
 
 const NO_UPPER_AGE = 18 * 12;
+
+/** Spaces left from PerfectMind's `Spots` text; undefined when it doesn't say. */
+export function pmSpots(spots: string | null): number | undefined {
+  if (!spots) return undefined;
+  const n = /(\d+)\s+spots?\s+left/i.exec(spots);
+  if (n) return Number(n[1]);
+  return /\bfull\b/i.test(spots) ? 0 : undefined;
+}
 
 function msOf(dotnetDate: string): number {
   const m = /\/Date\((-?\d+)/.exec(dotnetDate);
@@ -133,6 +143,7 @@ export async function fetchPerfectMind(
         price: parsePrice(c.PriceRange),
         classCount: occ.length,
         registrationUrl: bookingPage,
+        spotsLeft: pmSpots(c.Spots),
       });
     }
   }

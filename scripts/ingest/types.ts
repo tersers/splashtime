@@ -20,6 +20,8 @@ export interface RawClass {
   classCount?: number;
   registrationUrl?: string;
   registrationOpens?: LocalDateTimeString;
+  /** Spaces left when the booking site says; 0 means full. */
+  spotsLeft?: number;
 }
 
 /** Where a pool's classes come from. */

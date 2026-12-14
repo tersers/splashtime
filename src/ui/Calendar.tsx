@@ -44,6 +44,9 @@ export const OUTLINE_LABEL = {
   near: 'Near combo: same pool, 31–60 min apart',
 } as const;
 
+/** Occupancy comes from the daily refresh, so it can be a day out of date. */
+export const FULL_NOTE = 'Full at the last daily check. The booking site may have a waitlist or a newly opened spot.';
+
 function listNames(names: string[]): string {
   return names.length < 2 ? names.join('') : `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`;
 }
@@ -131,6 +134,7 @@ function describe(item: CalItem, day: Weekday, inRun: boolean): string {
     `${formatDays(g.days)} ${formatRange(g.start, g.end)}`,
   ];
   if (g.sections.length > 1) parts.push(`${g.sections.length} identical sections`);
+  if (g.full) parts.push(FULL_NOTE);
   if (g.parentInWater) parts.push('Parent in the water');
   if (inRun) parts.push(OUTLINE_LABEL.combo);
   else if (item.dayOutline[day] === 'split') parts.push(OUTLINE_LABEL.split);
@@ -398,7 +402,7 @@ function DayColumn(props: {
     const g = item.group;
     const solo = inRun ? null : item.dayOutline[props.day];
     const badge = inRun ? 'combo' : solo === 'split' || solo === 'near' ? solo : null;
-    const cls = ['event', item.selected && 'selected', isDim(item) && 'dim', badge && badge !== 'combo' && `outline-${badge}`]
+    const cls = ['event', item.selected && 'selected', g.full && 'full', isDim(item) && 'dim', badge && badge !== 'combo' && `outline-${badge}`]
       .filter(Boolean)
       .join(' ');
     const text = describe(item, props.day, inRun);
@@ -424,6 +428,11 @@ function DayColumn(props: {
           {g.program.name}
           {g.sections.length > 1 && <span class="ev-count"> ×{g.sections.length}</span>}
         </span>
+        {g.full && (
+          <span class="ev-full" aria-hidden="true">
+            Full
+          </span>
+        )}
         <span class="ev-meta">
           {formatRange(g.start, g.end)} · {g.pool.shortName}
           {props.showKidNames && <> · {item.kid.displayName}</>}

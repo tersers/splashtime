@@ -28,6 +28,10 @@ interface AnActivity {
   location?: { label?: string };
   detail_url: string;
   activity_online_start_time: string;
+  /** Spaces left, as text: "3". */
+  openings?: string;
+  /** `status_description` is "Full", "1 space(s) left", "In progress" or blank. */
+  urgent_message?: { status_description?: string | null };
 }
 
 interface AnMeetings {
@@ -71,6 +75,12 @@ const DAY_TOKENS: Record<string, Weekday[]> = {
   weekend: [5, 6],
   weekends: [5, 6],
 };
+
+/** Spaces left; undefined when the site doesn't say. */
+export function anSpots(a: Pick<AnActivity, 'openings' | 'urgent_message'>): number | undefined {
+  if (/^full$/i.test(a.urgent_message?.status_description?.trim() ?? '')) return 0;
+  return a.openings && /^\d+$/.test(a.openings.trim()) ? Number(a.openings) : undefined;
+}
 
 export function anDays(s: string): Weekday[] {
   const days = new Set<Weekday>();
@@ -204,6 +214,7 @@ export async function fetchActiveNet(
         ageMaxMonths: noMax ? 18 * 12 : a.age_max_year * 12 + a.age_max_month,
         registrationUrl: a.detail_url.replace(/\?.*$/, ''),
         registrationOpens: s.opens ? s.opens.slice(0, 16).replace(' ', 'T') : undefined,
+        spotsLeft: anSpots(a),
       };
     }),
   );

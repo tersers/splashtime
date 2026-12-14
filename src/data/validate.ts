@@ -142,6 +142,7 @@ export function validateCatalog(c: Catalog): string[] {
       else if (session && (p.startDate < session.startDate || p.endDate > session.endDate)) err(`${where}: runs outside its session`);
     }
     if (p.classCount !== undefined && !(Number.isInteger(p.classCount) && p.classCount > 0)) err(`${where}: classCount must be a positive whole number`);
+    if (p.spotsLeft !== undefined && !(Number.isInteger(p.spotsLeft) && p.spotsLeft >= 0)) err(`${where}: spotsLeft must be a whole number, 0 or more`);
   }
 
   return errors;

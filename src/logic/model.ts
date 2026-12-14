@@ -30,6 +30,10 @@ export interface ClassGroup {
   start: number;
   end: number;
   parentInWater: boolean;
+  /** Every section had no spaces left at the last refresh. */
+  full: boolean;
+  /** Spaces left across the sections, when the booking site says for each. */
+  spotsLeft?: number;
 }
 
 export interface KidInfo {
@@ -256,9 +260,18 @@ export function groupSections(programs: Program[], idx: CatalogIndex): ClassGrou
       start,
       end: start + p.durationMin,
       parentInWater: idx.parentInWater(p),
+      full: false,
     });
   }
-  return [...map.values()];
+  const groups = [...map.values()];
+  for (const g of groups) {
+    const spots = g.sections.map((s) => s.spotsLeft);
+    if (spots.every((n): n is number => n !== undefined)) {
+      g.spotsLeft = spots.reduce((a, b) => a + b, 0);
+      g.full = g.spotsLeft === 0;
+    }
+  }
+  return groups;
 }
 
 // ---------------------------------------------------------------------------

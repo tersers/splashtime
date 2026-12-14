@@ -222,6 +222,22 @@ export function Summary({
                     <dd>{codes.join(', ')}</dd>
                   </>
                 )}
+                {g.spotsLeft !== undefined && (
+                  <>
+                    <dt>Spaces</dt>
+                    <dd>
+                      {g.full ? (
+                        <>
+                          <span class="pick-full">Full</span> at the last daily check. The booking site may have a waitlist.
+                        </>
+                      ) : (
+                        <>
+                          {g.spotsLeft} left at the last daily check
+                        </>
+                      )}
+                    </dd>
+                  </>
+                )}
                 {g.program.price !== undefined && (
                   <>
                     <dt>Price</dt>

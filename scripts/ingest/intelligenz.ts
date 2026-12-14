@@ -45,6 +45,8 @@ interface ListedCourse {
   id: string;
   name: string;
   price?: number;
+  /** The card's "Spaces" badge; 0 means full. */
+  spaces?: number;
   startDate: string;
   endDate: string;
   rows: { day: Weekday; start: string; end: string; venue: string }[];
@@ -69,6 +71,7 @@ function parseCourses(html: string): ListedCourse[] {
       id,
       name: htmlText(block.slice(0, block.indexOf('</h4>'))),
       price: parsePrice(badge('d-price')),
+      spaces: /^\d+$/.test(badge('d-spaces')) ? Number(badge('d-spaces')) : undefined,
       startDate: izDate(badge('d-start')),
       endDate: izDate(badge('d-end')),
       rows,
@@ -167,6 +170,7 @@ export async function fetchIntelligenz(poolId: string, source: Extract<Source, {
       price: c.price,
       registrationUrl: `${source.base}/public/booking/CourseDetails/${c.id}`,
       registrationOpens: d.enrollmentOpens,
+      spotsLeft: c.spaces,
     });
   }
   return out;

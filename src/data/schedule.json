@@ -416,7 +416,7 @@
    "courseCode": "177766",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "commonwealth-177767",
@@ -574,7 +574,8 @@
    "courseCode": "177776",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-177777",
@@ -825,7 +826,7 @@
    "courseCode": "177791",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-177792",
@@ -916,7 +917,8 @@
    "courseCode": "177795",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-177796",
@@ -1373,7 +1375,8 @@
    "courseCode": "177822",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 2
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-177823",
@@ -1395,8 +1398,7 @@
    "courseCode": "177823",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-177826",
@@ -1669,8 +1671,7 @@
    "courseCode": "177864",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-177865",
@@ -1806,7 +1807,7 @@
    "courseCode": "177870",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "commonwealth-177871",
@@ -1829,7 +1830,7 @@
    "courseCode": "177871",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 5
   },
   {
    "id": "commonwealth-177872",
@@ -1992,7 +1993,7 @@
    "courseCode": "177878",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "commonwealth-177879",
@@ -2085,7 +2086,7 @@
    "courseCode": "177882",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-177883",
@@ -2482,7 +2483,7 @@
    "courseCode": "178193",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "commonwealth-178194",
@@ -2687,7 +2688,8 @@
    "courseCode": "178202",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178203",
@@ -4149,7 +4151,8 @@
    "courseCode": "178267",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178268",
@@ -4194,7 +4197,7 @@
    "courseCode": "178269",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-178270",
@@ -4351,7 +4354,7 @@
    "courseCode": "178276",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178277",
@@ -4619,7 +4622,7 @@
    "courseCode": "178289",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178290",
@@ -5715,7 +5718,8 @@
    "courseCode": "178369",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178370",
@@ -5760,7 +5764,7 @@
    "courseCode": "178371",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 3
+   "spotsLeft": 4
   },
   {
    "id": "commonwealth-178372",
@@ -5943,7 +5947,8 @@
    "courseCode": "178379",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178380",
@@ -5965,7 +5970,8 @@
    "courseCode": "178380",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178381",
@@ -6193,7 +6199,7 @@
    "courseCode": "178539",
    "startDate": "2027-02-09",
    "endDate": "2027-03-09",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-178540",
@@ -6259,8 +6265,7 @@
    "courseCode": "178771",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68617",
@@ -6384,7 +6389,8 @@
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
    "classCount": 9,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "esquimalt-68661",
@@ -7022,8 +7028,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68692",
@@ -7396,7 +7401,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68709",
@@ -8400,7 +8405,7 @@
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68760",
@@ -8621,7 +8626,8 @@
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "esquimalt-68771",
@@ -8819,7 +8825,7 @@
    "startDate": "2027-01-08",
    "endDate": "2027-03-12",
    "classCount": 10,
-   "spotsLeft": 3
+   "spotsLeft": 4
   },
   {
    "id": "esquimalt-68782",
@@ -8917,8 +8923,7 @@
    "startDate": "2027-01-08",
    "endDate": "2027-03-12",
    "classCount": 10,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68788",
@@ -9315,8 +9320,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
    "classCount": 8,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68807",
@@ -10283,7 +10287,8 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "classCount": 8,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "esquimalt-68937",
@@ -10406,7 +10411,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "classCount": 8,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68944",
@@ -10956,7 +10961,7 @@
    "endDate": "2027-03-07",
    "classCount": 8,
    "spotsLeft": 0,
-   "waitlist": false
+   "waitlist": true
   },
   {
    "id": "esquimalt-68969",
@@ -11524,8 +11529,7 @@
    "courseCode": "170613",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-170614",
@@ -12139,7 +12143,8 @@
    "courseCode": "170892",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-170893",
@@ -12344,7 +12349,7 @@
    "courseCode": "170901",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-170911",
@@ -12388,7 +12393,8 @@
    "courseCode": "170912",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-170913",
@@ -12455,7 +12461,8 @@
    "courseCode": "170915",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-170916",
@@ -12685,7 +12692,7 @@
    "courseCode": "170976",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 3
+   "spotsLeft": 4
   },
   {
    "id": "gordon-head-170977",
@@ -13279,7 +13286,8 @@
    "courseCode": "171020",
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 2
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-171021",
@@ -13805,7 +13813,7 @@
    "courseCode": "177557",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 5
+   "spotsLeft": 4
   },
   {
    "id": "gordon-head-177559",
@@ -14763,28 +14771,6 @@
    "waitlist": true
   },
   {
-   "id": "gordon-head-179876",
-   "name": "Swimmer 6",
-   "poolId": "gordon-head",
-   "sessionId": "gordon-head-winter-2027",
-   "categoryId": "swimmer",
-   "levels": [
-    "Swimmer 6"
-   ],
-   "ageMinMonths": 60,
-   "ageMaxMonths": 156,
-   "days": [
-    2
-   ],
-   "start": "16:30",
-   "durationMin": 60,
-   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-swimmer-6/174871",
-   "courseCode": "179876",
-   "startDate": "2027-01-06",
-   "endDate": "2027-03-10",
-   "spotsLeft": 7
-  },
-  {
    "id": "gordon-head-179877",
    "name": "Octopus",
    "poolId": "gordon-head",
@@ -14827,8 +14813,7 @@
    "courseCode": "179878",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-179880",
@@ -15012,7 +14997,7 @@
    "courseCode": "179899",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-179904",
@@ -15193,7 +15178,7 @@
    "courseCode": "179913",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-179915",
@@ -15439,8 +15424,7 @@
    "courseCode": "179983",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-179985",
@@ -15508,7 +15492,8 @@
    "courseCode": "179987",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-179988",
@@ -16382,7 +16367,8 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26153",
@@ -16405,7 +16391,8 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26154",
@@ -16428,7 +16415,8 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26155",
@@ -16451,7 +16439,8 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26156",
@@ -16474,7 +16463,8 @@
    "price": 135.7,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26158",
@@ -16499,7 +16489,8 @@
    "price": 177,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 8
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26159",
@@ -16523,7 +16514,8 @@
    "price": 159.3,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 8
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26160",
@@ -16594,7 +16586,8 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26223",
@@ -16617,7 +16610,8 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26224",
@@ -16765,7 +16759,8 @@
    "price": 135.7,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26230",
@@ -16884,7 +16879,8 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26240",
@@ -16979,7 +16975,7 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 6
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26244",
@@ -17002,7 +16998,7 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 6
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26245",
@@ -17025,7 +17021,7 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 6
+   "spotsLeft": 2
   },
   {
    "id": "juan-de-fuca-26246",
@@ -17048,7 +17044,7 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 6
+   "spotsLeft": 4
   },
   {
    "id": "juan-de-fuca-26247",
@@ -17095,7 +17091,7 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 6
+   "spotsLeft": 2
   },
   {
    "id": "juan-de-fuca-26249",
@@ -17118,7 +17114,8 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26250",
@@ -17141,7 +17138,8 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26251",
@@ -17164,7 +17162,8 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26252",
@@ -17187,7 +17186,8 @@
    "price": 135.7,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26253",
@@ -17211,7 +17211,8 @@
    "price": 135.7,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 8
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26254",
@@ -17236,7 +17237,8 @@
    "price": 177,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 8
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26255",
@@ -17259,7 +17261,8 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26256",
@@ -17282,7 +17285,7 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 6
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26257",
@@ -17305,7 +17308,7 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 6
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26258",
@@ -17328,7 +17331,8 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26259",
@@ -17351,7 +17355,8 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26260",
@@ -17374,7 +17379,8 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26261",
@@ -17397,7 +17403,8 @@
    "price": 135.7,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26262",
@@ -17444,7 +17451,8 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26264",
@@ -17564,7 +17572,7 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26269",
@@ -17587,8 +17595,7 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26270",
@@ -17635,7 +17642,8 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26272",
@@ -17805,7 +17813,8 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26280",
@@ -17901,7 +17910,8 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26289",
@@ -17924,7 +17934,8 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26290",
@@ -17947,7 +17958,8 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26291",
@@ -17970,7 +17982,8 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26292",
@@ -17993,7 +18006,8 @@
    "price": 135.7,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26293",
@@ -18017,7 +18031,8 @@
    "price": 135.7,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 8
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26294",
@@ -18042,7 +18057,8 @@
    "price": 177,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 8
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26295",
@@ -18065,7 +18081,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 6
+   "spotsLeft": 3
   },
   {
    "id": "juan-de-fuca-26296",
@@ -18088,7 +18104,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 6
+   "spotsLeft": 3
   },
   {
    "id": "juan-de-fuca-26297",
@@ -18111,7 +18127,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 6
+   "spotsLeft": 2
   },
   {
    "id": "juan-de-fuca-26298",
@@ -18134,7 +18150,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 6
+   "spotsLeft": 3
   },
   {
    "id": "juan-de-fuca-26299",
@@ -18157,7 +18173,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 6
+   "spotsLeft": 4
   },
   {
    "id": "juan-de-fuca-26300",
@@ -18180,7 +18196,8 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26301",
@@ -18591,7 +18608,8 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26319",
@@ -18614,7 +18632,8 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26320",
@@ -18637,7 +18656,8 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26321",
@@ -18660,7 +18680,8 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26323",
@@ -18683,7 +18704,8 @@
    "price": 122.13,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26324",
@@ -18707,7 +18729,8 @@
    "price": 122.13,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 8
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26325",
@@ -18732,7 +18755,8 @@
    "price": 159.3,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 8
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26326",
@@ -19019,7 +19043,8 @@
    "price": 100.89,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26359",
@@ -19042,7 +19067,8 @@
    "price": 100.89,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26360",
@@ -19065,7 +19091,8 @@
    "price": 100.89,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26361",
@@ -19088,7 +19115,8 @@
    "price": 100.89,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26362",
@@ -19111,7 +19139,7 @@
    "price": 122.13,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 6
+   "spotsLeft": 4
   },
   {
    "id": "juan-de-fuca-26363",
@@ -19135,7 +19163,8 @@
    "price": 122.13,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 8
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26364",
@@ -19160,7 +19189,7 @@
    "price": 159.3,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 8
+   "spotsLeft": 4
   },
   {
    "id": "juan-de-fuca-26365",
@@ -19183,7 +19212,8 @@
    "price": 100.89,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26366",
@@ -19206,7 +19236,8 @@
    "price": 100.89,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26367",
@@ -19229,7 +19260,8 @@
    "price": 100.89,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26368",
@@ -19252,7 +19284,8 @@
    "price": 100.89,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26369",
@@ -19275,7 +19308,8 @@
    "price": 100.89,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26370",
@@ -19298,7 +19332,8 @@
    "price": 122.13,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26371",
@@ -19322,7 +19357,8 @@
    "price": 122.13,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 8
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26372",
@@ -19495,7 +19531,8 @@
    "price": 122.13,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26383",
@@ -19759,7 +19796,8 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26394",
@@ -19782,7 +19820,7 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 5
   },
   {
    "id": "juan-de-fuca-26395",
@@ -19805,7 +19843,7 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 3
   },
   {
    "id": "juan-de-fuca-26396",
@@ -20167,7 +20205,8 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26417",
@@ -20190,7 +20229,8 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26418",
@@ -20213,7 +20253,8 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26419",
@@ -20236,7 +20277,8 @@
    "price": 122.13,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26420",
@@ -20259,7 +20301,8 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26422",
@@ -20572,7 +20615,7 @@
    "price": 100.89,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 6
+   "spotsLeft": 3
   },
   {
    "id": "juan-de-fuca-26449",
@@ -20595,7 +20638,8 @@
    "price": 100.89,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26450",
@@ -20618,7 +20662,8 @@
    "price": 100.89,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26451",
@@ -20641,7 +20686,8 @@
    "price": 100.89,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26452",
@@ -20664,7 +20710,8 @@
    "price": 122.13,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 6
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26453",
@@ -20688,7 +20735,8 @@
    "price": 122.13,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 8
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26454",
@@ -20713,7 +20761,8 @@
    "price": 159.3,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 8
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26455",
@@ -20736,7 +20785,7 @@
    "price": 100.89,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 6
+   "spotsLeft": 3
   },
   {
    "id": "juan-de-fuca-26456",
@@ -20759,7 +20808,7 @@
    "price": 100.89,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 6
+   "spotsLeft": 5
   },
   {
    "id": "juan-de-fuca-26457",
@@ -20782,7 +20831,7 @@
    "price": 100.89,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 6
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26495",
@@ -20829,7 +20878,7 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26507",
@@ -20877,7 +20926,8 @@
    "price": 122.13,
    "startDate": "2027-01-06",
    "endDate": "2027-03-03",
-   "spotsLeft": 8
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26512",
@@ -20900,7 +20950,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 6
+   "spotsLeft": 5
   },
   {
    "id": "juan-de-fuca-26513",
@@ -20949,7 +20999,8 @@
    "price": 159.3,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 8
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26524",
@@ -20972,7 +21023,7 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 3
   },
   {
    "id": "juan-de-fuca-26527",
@@ -20995,7 +21046,7 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 6
+   "spotsLeft": 2
   },
   {
    "id": "juan-de-fuca-26528",
@@ -21018,7 +21069,7 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "juan-de-fuca-26531",
@@ -21042,7 +21093,8 @@
    "price": 100.89,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 2
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "oak-bay-265938",
@@ -24151,7 +24203,7 @@
    "startDate": "2027-01-13",
    "endDate": "2027-03-10",
    "classCount": 9,
-   "spotsLeft": 3
+   "spotsLeft": 4
   },
   {
    "id": "oak-bay-266513",
@@ -24225,7 +24277,8 @@
    "startDate": "2027-01-14",
    "endDate": "2027-03-11",
    "classCount": 9,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "oak-bay-266518",
@@ -24447,7 +24500,7 @@
    "startDate": "2027-01-13",
    "endDate": "2027-03-10",
    "classCount": 9,
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "oak-bay-266543",

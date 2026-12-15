@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
-import type { CalItem, KidInfo } from '../logic/model';
+import { fullNote, type CalItem, type KidInfo } from '../logic/model';
 import { allPicksIcs, classScheduleIcs, downloadIcs, registrationReminderIcs } from '../logic/ics';
 import { planUrl, type PlanState } from '../logic/share';
 import { countOccurrences, formatDate, formatDays, formatLocalDateTime, formatRange } from '../logic/time';
@@ -228,7 +228,7 @@ export function Summary({
                     <dd>
                       {g.full ? (
                         <>
-                          <span class="pick-full">Full</span> at the last daily check. The booking site may have a waitlist.
+                          <span class="pick-full">Full</span> {fullNote(g.waitlist).replace(/^Full /, '')}
                         </>
                       ) : (
                         <>

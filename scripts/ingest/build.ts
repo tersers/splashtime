@@ -86,6 +86,7 @@ export function buildSchedule(raw: RawClass[], terms: TermConfig[], pools: Pool[
       endDate: c.endDate,
       ...(c.classCount !== undefined && { classCount: c.classCount }),
       ...(c.spotsLeft !== undefined && { spotsLeft: c.spotsLeft }),
+      ...(c.spotsLeft === 0 && c.waitlist !== undefined && { waitlist: c.waitlist }),
       opens: c.registrationOpens,
     });
   }

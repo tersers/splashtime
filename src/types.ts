@@ -81,6 +81,8 @@ export interface Program {
    * Missing when unknown (e.g. before registration opens on some sites).
    */
   spotsLeft?: number;
+  /** For a full class: whether its waitlist is open, when the booking site says. */
+  waitlist?: boolean;
 }
 
 export interface Catalog {

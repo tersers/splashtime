@@ -1,11 +1,11 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { Pool, TermConfig } from '../../src/types.ts';
 import { poolAvailability } from '../../src/logic/model.ts';
-import { anDays, anSpots, fetchActiveNet } from './activenet.ts';
+import { anDays, anSpots, anWaitlist, fetchActiveNet } from './activenet.ts';
 import { buildSchedule, displayName, termFor } from './build.ts';
 import { to24h } from './http.ts';
-import { izAges, izDate } from './intelligenz.ts';
-import { pmAges, pmSpots } from './perfectmind.ts';
+import { izAges, izDate, izWaitlist } from './intelligenz.ts';
+import { pmAges, pmSpots, pmWaitlist } from './perfectmind.ts';
 import type { PoolSource, RawClass } from './types.ts';
 
 const winter: TermConfig = { id: 'winter-2027', name: 'Winter 2027', startDate: '2027-01-04', endDate: '2027-03-14' };
@@ -45,6 +45,19 @@ describe('parsing booking-site fields', () => {
     // "Full" wins when enrolment lags the count.
     expect(anSpots({ openings: '1', urgent_message: { status_description: 'Full' } })).toBe(0);
     expect(anSpots({})).toBeUndefined();
+  });
+
+  it('reads whether a full class has a waitlist', () => {
+    expect(pmWaitlist('FULL - Waitlist Available')).toBe(true);
+    expect(pmWaitlist('Full')).toBe(false);
+    expect(pmWaitlist('4 spots left')).toBeUndefined();
+    expect(anWaitlist('Waiting List registration is open.')).toBe(true);
+    expect(anWaitlist('Waiting List registration is closed.')).toBe(false);
+    expect(anWaitlist(null)).toBeUndefined();
+    expect(izWaitlist('Spaces Left 0 Waitlist Available Yes Classes 10')).toBe(true);
+    expect(izWaitlist('Spaces Left 0 Waitlist Available No Classes 10')).toBe(false);
+    expect(izWaitlist('Spaces Left 0 Classes 9 Prices')).toBe(false);
+    expect(izWaitlist('Page not found')).toBeUndefined();
   });
 
   it('reads Active Communities day lists', () => {

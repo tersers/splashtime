@@ -45,6 +45,12 @@ export function pmSpots(spots: string | null): number | undefined {
   return /\bfull\b/i.test(spots) ? 0 : undefined;
 }
 
+/** For a full class: "FULL - Waitlist Available" has one open, a bare "Full" doesn't. */
+export function pmWaitlist(spots: string | null): boolean | undefined {
+  if (pmSpots(spots) !== 0) return undefined;
+  return /waitlist available/i.test(spots!);
+}
+
 function msOf(dotnetDate: string): number {
   const m = /\/Date\((-?\d+)/.exec(dotnetDate);
   if (!m) throw new Error(`Unreadable date ${dotnetDate}`);
@@ -144,6 +150,7 @@ export async function fetchPerfectMind(
         classCount: occ.length,
         registrationUrl: bookingPage,
         spotsLeft: pmSpots(c.Spots),
+        waitlist: pmWaitlist(c.Spots),
       });
     }
   }

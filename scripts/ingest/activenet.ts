@@ -171,6 +171,24 @@ async function fetchSchedule(org: string, a: AnActivity): Promise<AnSchedule> {
   };
 }
 
+/**
+ * For a full class: whether its waitlist is open. Only the activity's own page
+ * says ("Waiting List registration is open."), so this is one request per full class.
+ */
+export function anWaitlist(spaceMessage: string | null | undefined): boolean | undefined {
+  if (!spaceMessage || !/wait/i.test(spaceMessage)) return undefined;
+  return /waiting list[^.]*\bopen\b/i.test(spaceMessage);
+}
+
+async function fetchWaitlist(org: string, a: AnActivity): Promise<boolean | undefined> {
+  const url = `https://anc.ca.apm.activecommunities.com/${org}/rest/activity/detail/${a.id}?locale=en-US`;
+  const reply = await new Session().json<{ headers: { response_code: string; response_message: string }; body: { detail: { space_message?: string | null } } }>(url, {
+    headers: { Accept: 'application/json' },
+  });
+  if (reply.headers.response_code !== '0000') throw new Error(`${org} ${a.number}: ${reply.headers.response_message}`);
+  return anWaitlist(reply.body.detail.space_message);
+}
+
 async function scheduleOf(org: string, a: AnActivity): Promise<AnSchedule> {
   if (a.days_of_week && a.time_range && a.date_range_end) {
     const [from, to] = a.time_range.split(/\s+-\s+/);
@@ -199,6 +217,8 @@ export async function fetchActiveNet(
   return Promise.all(
     wanted.map(async (a): Promise<RawClass> => {
       const s = await scheduleOf(source.org, a);
+      const spotsLeft = anSpots(a);
+      const waitlist = spotsLeft === 0 ? await fetchWaitlist(source.org, a) : undefined;
       const noMax = a.age_max_year === 0 && a.age_max_month === 0;
       return {
         poolId,
@@ -214,7 +234,8 @@ export async function fetchActiveNet(
         ageMaxMonths: noMax ? 18 * 12 : a.age_max_year * 12 + a.age_max_month,
         registrationUrl: a.detail_url.replace(/\?.*$/, ''),
         registrationOpens: s.opens ? s.opens.slice(0, 16).replace(' ', 'T') : undefined,
-        spotsLeft: anSpots(a),
+        spotsLeft,
+        waitlist,
       };
     }),
   );

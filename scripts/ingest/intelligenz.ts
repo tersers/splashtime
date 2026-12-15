@@ -138,6 +138,20 @@ async function details(base: string, courseId: string): Promise<Details> {
   return { ages: izAges(ages[1]), enrollmentOpens: opens ? `${izDate(opens[1])}T${to24h(opens[2])}` : undefined };
 }
 
+/**
+ * "Waitlist Available Yes" on a course's own page; the lists leave it out. A
+ * course with no waitlist row ("This course is not currently bookable") has none.
+ */
+export function izWaitlist(detailText: string): boolean | undefined {
+  const m = /Waitlist Available\s+(Yes|No)\b/i.exec(detailText);
+  if (m) return m[1].toLowerCase() === 'yes';
+  return /Spaces Left\s+\d/i.test(detailText) ? false : undefined;
+}
+
+async function waitlistOf(base: string, courseId: string): Promise<boolean | undefined> {
+  return izWaitlist(htmlText(await new Session().text(`${base}/public/booking/CourseDetails/${courseId}`)));
+}
+
 const crawls = new Map<string, Promise<ListedCourse[]>>();
 
 export async function fetchIntelligenz(poolId: string, source: Extract<Source, { platform: 'intelligenz' }>): Promise<RawClass[]> {
@@ -171,6 +185,7 @@ export async function fetchIntelligenz(poolId: string, source: Extract<Source, {
       registrationUrl: `${source.base}/public/booking/CourseDetails/${c.id}`,
       registrationOpens: d.enrollmentOpens,
       spotsLeft: c.spaces,
+      waitlist: c.spaces === 0 ? await waitlistOf(source.base, c.id) : undefined,
     });
   }
   return out;

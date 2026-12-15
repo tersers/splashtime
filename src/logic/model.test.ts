@@ -469,6 +469,13 @@ describe('class occupancy', () => {
     expect(one).toMatchObject({ full: false, spotsLeft: 2 });
   });
 
+  it('says a full class has a waitlist when any section does', () => {
+    const full = (waitlist?: boolean) => prog({ name: 'Orca', start: '11:00', days: [5], spotsLeft: 0, waitlist });
+    expect(groupSections([full(false), full(true)], idx)[0].waitlist).toBe(true);
+    expect(groupSections([full(false), full(false)], idx)[0].waitlist).toBe(false);
+    expect(groupSections([full(false), full(undefined)], idx)[0].waitlist).toBeUndefined();
+  });
+
   it("doesn't guess when the booking site doesn't say", () => {
     const [unknown] = groupSections([at(0), at(undefined)], idx);
     expect(unknown.full).toBe(false);

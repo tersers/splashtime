@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { CSSProperties, TargetedPointerEvent } from 'preact';
 import type { AvailabilityBlock, Weekday } from '../types';
-import { comboRuns, type CalItem } from '../logic/model';
+import { comboRuns, fullNote, type CalItem } from '../logic/model';
 import { isRangePainted } from '../logic/availability';
 import { DAY_NAMES, DAY_SHORT, formatClock, formatDays, formatRange } from '../logic/time';
 
@@ -43,9 +43,6 @@ export const OUTLINE_LABEL = {
   split: 'Split: same time at two pools, a parent at each',
   near: 'Near combo: same pool, 31–60 min apart',
 } as const;
-
-/** Occupancy comes from the daily refresh, so it can be a day out of date. */
-export const FULL_NOTE = 'Full at the last daily check. The booking site may have a waitlist or a newly opened spot.';
 
 function listNames(names: string[]): string {
   return names.length < 2 ? names.join('') : `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`;
@@ -134,7 +131,7 @@ function describe(item: CalItem, day: Weekday, inRun: boolean): string {
     `${formatDays(g.days)} ${formatRange(g.start, g.end)}`,
   ];
   if (g.sections.length > 1) parts.push(`${g.sections.length} identical sections`);
-  if (g.full) parts.push(FULL_NOTE);
+  if (g.full) parts.push(fullNote(g.waitlist));
   if (g.parentInWater) parts.push('Parent in the water');
   if (inRun) parts.push(OUTLINE_LABEL.combo);
   else if (item.dayOutline[day] === 'split') parts.push(OUTLINE_LABEL.split);

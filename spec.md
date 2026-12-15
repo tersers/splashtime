@@ -40,6 +40,8 @@ There should be a prominent outline around classes that match the following crit
 
 Users should be able to select the classes, one per qualifying child (selecting any day of a multi-day class selects the whole course), and then a summary should appear below the calendar with links to register, registration open date/time, and calendar `.ics` exports (for both a registration reminder and the recurring class schedule). Once one or more classes are selected, the other kids' compatible classes stay at full strength and conflicting ones are dimmed. Overlapping classes are compatible if enough parents are available for all of them at once (see "Parents needed"), whether at the same pool or different ones.
 
+Classes that were full at the last daily refresh are greyed out and carry a "Full" tag in the card's corner, so the status doesn't rely on colour alone; the tooltip and the summary say it's as of the last daily check and whether the class's waitlist is open ("Waitlist open", "No waitlist", or "may have a waitlist" when the booking site doesn't say). A class with several identical sections has an open waitlist when any of them does. Full classes can still be picked. Identical parallel sections count as full only when every one of them is. The summary shows spaces left when the booking site reports them.
+
 ## Data source
 Lesson times are fetched at build time from each pool's booking site (PerfectMind, Active Communities, Intelligenz) by `pnpm ingest`, and committed as `src/data/schedule.json`. Terms are configured in `src/data/terms.ts`; a pool with no classes posted for the chosen term is greyed out in the pool list, with the date its schedule is expected when known. Data is validated at build time. The data model is as follows:
 
@@ -76,6 +78,8 @@ Groups programs so the younger/older choice can be detected (e.g., Parent & Tot,
 - Whether a parent must be in the water (defaults to the category's value)
 - Registration URL (optional, overrides the session's)
 - Course code and price (optional)
+- Spaces left at the last refresh (optional; 0 means full)
+- For a full class, whether its waitlist is open (optional)
 
 ### Child
 - Name

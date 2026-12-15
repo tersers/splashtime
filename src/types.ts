@@ -76,6 +76,13 @@ export interface Program {
   endDate?: DateString;
   /** Number of classes, when the booking site says (it skips holidays). */
   classCount?: number;
+  /**
+   * Spaces left at the last refresh, when the booking site says; 0 means full.
+   * Missing when unknown (e.g. before registration opens on some sites).
+   */
+  spotsLeft?: number;
+  /** For a full class: whether its waitlist is open, when the booking site says. */
+  waitlist?: boolean;
 }
 
 export interface Catalog {

@@ -20,6 +20,10 @@ export interface RawClass {
   classCount?: number;
   registrationUrl?: string;
   registrationOpens?: LocalDateTimeString;
+  /** Spaces left when the booking site says; 0 means full. */
+  spotsLeft?: number;
+  /** For a full class: whether its waitlist is open, when the booking site says. */
+  waitlist?: boolean;
 }
 
 /** Where a pool's classes come from. */

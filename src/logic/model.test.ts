@@ -458,3 +458,27 @@ describe('matching classes at other pools', () => {
     expect(items.map((i) => i.outline)).toEqual(['combo', 'combo', 'split']);
   });
 });
+
+describe('class occupancy', () => {
+  const at = (spotsLeft?: number) => prog({ name: 'Crab', start: '10:00', days: [5], spotsLeft });
+
+  it('marks a class full only when every identical section is', () => {
+    const [both] = groupSections([at(0), at(0)], idx);
+    expect(both).toMatchObject({ full: true, spotsLeft: 0 });
+    const [one] = groupSections([at(0), at(2)], idx);
+    expect(one).toMatchObject({ full: false, spotsLeft: 2 });
+  });
+
+  it('says a full class has a waitlist when any section does', () => {
+    const full = (waitlist?: boolean) => prog({ name: 'Orca', start: '11:00', days: [5], spotsLeft: 0, waitlist });
+    expect(groupSections([full(false), full(true)], idx)[0].waitlist).toBe(true);
+    expect(groupSections([full(false), full(false)], idx)[0].waitlist).toBe(false);
+    expect(groupSections([full(false), full(undefined)], idx)[0].waitlist).toBeUndefined();
+  });
+
+  it("doesn't guess when the booking site doesn't say", () => {
+    const [unknown] = groupSections([at(0), at(undefined)], idx);
+    expect(unknown.full).toBe(false);
+    expect(unknown.spotsLeft).toBeUndefined();
+  });
+});

@@ -30,6 +30,12 @@ export interface ClassGroup {
   start: number;
   end: number;
   parentInWater: boolean;
+  /** Every section had no spaces left at the last refresh. */
+  full: boolean;
+  /** Spaces left across the sections, when the booking site says for each. */
+  spotsLeft?: number;
+  /** For a full class: some section's waitlist is open (true), none are (false), or unknown. */
+  waitlist?: boolean;
 }
 
 export interface KidInfo {
@@ -228,6 +234,13 @@ export class CatalogIndex {
   }
 }
 
+/** What a full class's tooltip and summary say. Occupancy comes from the daily refresh, so it can be a day out of date. */
+export function fullNote(waitlist: boolean | undefined): string {
+  if (waitlist === true) return 'Full at the last daily check. Waitlist open.';
+  if (waitlist === false) return 'Full at the last daily check. No waitlist.';
+  return 'Full at the last daily check. The booking site may have a waitlist.';
+}
+
 export function groupKey(p: Program): string {
   return [p.poolId, p.sessionId, p.name, [...p.days].sort().join(''), p.start, p.durationMin, p.startDate ?? '', p.endDate ?? ''].join('|');
 }
@@ -256,9 +269,23 @@ export function groupSections(programs: Program[], idx: CatalogIndex): ClassGrou
       start,
       end: start + p.durationMin,
       parentInWater: idx.parentInWater(p),
+      full: false,
     });
   }
-  return [...map.values()];
+  const groups = [...map.values()];
+  for (const g of groups) {
+    const spots = g.sections.map((s) => s.spotsLeft);
+    if (spots.every((n): n is number => n !== undefined)) {
+      g.spotsLeft = spots.reduce((a, b) => a + b, 0);
+      g.full = g.spotsLeft === 0;
+    }
+    if (g.full) {
+      const lists = g.sections.map((s) => s.waitlist);
+      if (lists.some((w) => w === true)) g.waitlist = true;
+      else if (lists.every((w) => w === false)) g.waitlist = false;
+    }
+  }
+  return groups;
 }
 
 // ---------------------------------------------------------------------------

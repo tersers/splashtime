@@ -808,6 +808,56 @@ legend {
   color: #fff;
   z-index: 3;
 }
+/* Full: greyed out, plus a "Full" tag in the corner so it doesn't rely on colour alone. */
+.event.full {
+  background: #f1f3f4;
+  border-left-color: color-mix(in srgb, var(--kid) 40%, #bdc1c6);
+  color: #5f6368;
+}
+.event.full:hover {
+  background: #e3e5e8;
+}
+.event.full.selected {
+  background: color-mix(in srgb, var(--kid) 55%, #80868b);
+  color: #fff;
+}
+.event.full .ev-title {
+  padding-right: 30px;
+}
+.ev-full {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  /* All caps: trim to the cap height so the word sits in the middle of the tag. */
+  padding: 3.5px 4px;
+  text-box: trim-both cap alphabetic;
+  border-radius: 3px;
+  background: #5f6368;
+  color: #fff;
+  font-size: 9.5px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.event.full.selected .ev-full {
+  background: #fff;
+  color: #3c4043;
+}
+.pick-full {
+  display: inline-block;
+  padding: 4px 5px;
+  text-box: trim-both cap alphabetic;
+  line-height: 1;
+  vertical-align: 1px;
+  border-radius: 3px;
+  background: #5f6368;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
 .event.dim {
   opacity: 0.38;
 }

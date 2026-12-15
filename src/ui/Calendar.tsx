@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { CSSProperties, TargetedPointerEvent } from 'preact';
 import type { AvailabilityBlock, Weekday } from '../types';
-import { comboRuns, type CalItem } from '../logic/model';
+import { comboRuns, fullNote, type CalItem } from '../logic/model';
 import { isRangePainted } from '../logic/availability';
 import { DAY_NAMES, DAY_SHORT, formatClock, formatDays, formatRange } from '../logic/time';
 
@@ -131,6 +131,7 @@ function describe(item: CalItem, day: Weekday, inRun: boolean): string {
     `${formatDays(g.days)} ${formatRange(g.start, g.end)}`,
   ];
   if (g.sections.length > 1) parts.push(`${g.sections.length} identical sections`);
+  if (g.full) parts.push(fullNote(g.waitlist));
   if (g.parentInWater) parts.push('Parent in the water');
   if (inRun) parts.push(OUTLINE_LABEL.combo);
   else if (item.dayOutline[day] === 'split') parts.push(OUTLINE_LABEL.split);
@@ -398,7 +399,7 @@ function DayColumn(props: {
     const g = item.group;
     const solo = inRun ? null : item.dayOutline[props.day];
     const badge = inRun ? 'combo' : solo === 'split' || solo === 'near' ? solo : null;
-    const cls = ['event', item.selected && 'selected', isDim(item) && 'dim', badge && badge !== 'combo' && `outline-${badge}`]
+    const cls = ['event', item.selected && 'selected', g.full && 'full', isDim(item) && 'dim', badge && badge !== 'combo' && `outline-${badge}`]
       .filter(Boolean)
       .join(' ');
     const text = describe(item, props.day, inRun);
@@ -424,6 +425,11 @@ function DayColumn(props: {
           {g.program.name}
           {g.sections.length > 1 && <span class="ev-count"> ×{g.sections.length}</span>}
         </span>
+        {g.full && (
+          <span class="ev-full" aria-hidden="true">
+            Full
+          </span>
+        )}
         <span class="ev-meta">
           {formatRange(g.start, g.end)} · {g.pool.shortName}
           {props.showKidNames && <> · {item.kid.displayName}</>}

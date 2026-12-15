@@ -828,13 +828,15 @@ legend {
   position: absolute;
   top: 2px;
   right: 2px;
-  padding: 0 4px;
+  /* All caps: trim to the cap height so the word sits in the middle of the tag. */
+  padding: 3.5px 4px;
+  text-box: trim-both cap alphabetic;
   border-radius: 3px;
   background: #5f6368;
   color: #fff;
   font-size: 9.5px;
   font-weight: 700;
-  line-height: 14px;
+  line-height: 1;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -844,7 +846,10 @@ legend {
 }
 .pick-full {
   display: inline-block;
-  padding: 0 5px;
+  padding: 4px 5px;
+  text-box: trim-both cap alphabetic;
+  line-height: 1;
+  vertical-align: 1px;
   border-radius: 3px;
   background: #5f6368;
   color: #fff;

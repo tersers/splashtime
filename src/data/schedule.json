@@ -392,8 +392,7 @@
    "courseCode": "177690",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-177766",
@@ -804,7 +803,8 @@
    "courseCode": "177790",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-177791",
@@ -1671,7 +1671,8 @@
    "courseCode": "177864",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-177865",
@@ -2040,7 +2041,7 @@
    "courseCode": "177880",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 6
+   "spotsLeft": 5
   },
   {
    "id": "commonwealth-177881",
@@ -2665,8 +2666,7 @@
    "courseCode": "178201",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178202",
@@ -3144,7 +3144,8 @@
    "courseCode": "178223",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 2
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178224",
@@ -4288,7 +4289,7 @@
    "courseCode": "178273",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178274",
@@ -4354,7 +4355,8 @@
    "courseCode": "178276",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178277",
@@ -4399,7 +4401,8 @@
    "courseCode": "178278",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178279",
@@ -4510,7 +4513,7 @@
    "courseCode": "178283",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-178284",
@@ -4644,7 +4647,7 @@
    "courseCode": "178290",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 5
+   "spotsLeft": 3
   },
   {
    "id": "commonwealth-178291",
@@ -4666,8 +4669,7 @@
    "courseCode": "178291",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178292",
@@ -5103,8 +5105,7 @@
    "courseCode": "178336",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178337",
@@ -5218,7 +5219,8 @@
    "courseCode": "178341",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178342",
@@ -5604,7 +5606,8 @@
    "courseCode": "178364",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 2
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178365",
@@ -6177,7 +6180,7 @@
    "courseCode": "178392",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178539",
@@ -6265,7 +6268,7 @@
    "courseCode": "178771",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "esquimalt-68617",
@@ -6979,7 +6982,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 9
+   "spotsLeft": 8
   },
   {
    "id": "esquimalt-68690",
@@ -7500,7 +7503,8 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "esquimalt-68715",
@@ -7670,7 +7674,8 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "esquimalt-68722",
@@ -7819,7 +7824,7 @@
    "endDate": "2027-03-10",
    "classCount": 10,
    "spotsLeft": 0,
-   "waitlist": true
+   "waitlist": false
   },
   {
    "id": "esquimalt-68730",
@@ -8578,7 +8583,8 @@
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": false
   },
   {
    "id": "esquimalt-68769",
@@ -9915,8 +9921,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
    "classCount": 8,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68837",
@@ -10139,7 +10144,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "classCount": 8,
-   "spotsLeft": 5
+   "spotsLeft": 4
   },
   {
    "id": "esquimalt-68928",
@@ -11871,7 +11876,8 @@
    "courseCode": "170628",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-170864",
@@ -11893,30 +11899,7 @@
    "courseCode": "170864",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
-  },
-  {
-   "id": "gordon-head-170865",
-   "name": "Jellyfish & Goldfish",
-   "poolId": "gordon-head",
-   "sessionId": "gordon-head-winter-2027",
-   "categoryId": "parent-tot",
-   "levels": [
-    "Parent & Tot 1",
-    "Parent & Tot 2"
-   ],
-   "ageMinMonths": 4,
-   "ageMaxMonths": 24,
-   "days": [
-    1
-   ],
-   "start": "17:00",
-   "durationMin": 30,
-   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-jellyfish-goldfish/165860",
-   "courseCode": "170865",
-   "startDate": "2027-01-05",
-   "endDate": "2027-03-09",
-   "spotsLeft": 10
+   "spotsLeft": 2
   },
   {
    "id": "gordon-head-170866",
@@ -11938,8 +11921,7 @@
    "courseCode": "170866",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-170867",
@@ -12075,8 +12057,7 @@
    "courseCode": "170873",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-170874",
@@ -12098,7 +12079,8 @@
    "courseCode": "170874",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-170875",
@@ -12349,7 +12331,8 @@
    "courseCode": "170901",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-170911",
@@ -12530,8 +12513,7 @@
    "courseCode": "170918",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-170946",
@@ -12894,8 +12876,7 @@
    "courseCode": "170996",
    "startDate": "2027-01-08",
    "endDate": "2027-03-12",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-170997",
@@ -13447,7 +13428,8 @@
    "courseCode": "171027",
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-171028",
@@ -14421,7 +14403,8 @@
    "courseCode": "179722",
    "startDate": "2027-01-08",
    "endDate": "2027-03-12",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-179724",
@@ -14535,7 +14518,7 @@
    "courseCode": "179774",
    "startDate": "2027-01-08",
    "endDate": "2027-03-12",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-179775",
@@ -14557,8 +14540,7 @@
    "courseCode": "179775",
    "startDate": "2027-01-08",
    "endDate": "2027-03-12",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-179858",
@@ -15178,7 +15160,8 @@
    "courseCode": "179913",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-179915",
@@ -15202,28 +15185,6 @@
    "endDate": "2027-03-10",
    "spotsLeft": 0,
    "waitlist": true
-  },
-  {
-   "id": "gordon-head-179916",
-   "name": "Seahorse",
-   "poolId": "gordon-head",
-   "sessionId": "gordon-head-winter-2027",
-   "categoryId": "parent-tot",
-   "levels": [
-    "Parent & Tot 3"
-   ],
-   "ageMinMonths": 24,
-   "ageMaxMonths": 48,
-   "days": [
-    2
-   ],
-   "start": "15:00",
-   "durationMin": 30,
-   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-seahorse/174911",
-   "courseCode": "179916",
-   "startDate": "2027-01-06",
-   "endDate": "2027-03-10",
-   "spotsLeft": 4
   },
   {
    "id": "gordon-head-179917",
@@ -15267,7 +15228,7 @@
    "courseCode": "179919",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "gordon-head-179969",
@@ -15335,7 +15296,7 @@
    "courseCode": "179976",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-179977",
@@ -15379,7 +15340,7 @@
    "courseCode": "179978",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "gordon-head-179981",
@@ -15424,7 +15385,8 @@
    "courseCode": "179983",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-179985",
@@ -15560,7 +15522,8 @@
    "courseCode": "179990",
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-179991",
@@ -15924,7 +15887,7 @@
    "courseCode": "180017",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "gordon-head-180020",
@@ -16175,7 +16138,7 @@
    "courseCode": "180039",
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 5
+   "spotsLeft": 4
   },
   {
    "id": "gordon-head-180044",
@@ -16198,8 +16161,7 @@
    "courseCode": "180044",
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26142",
@@ -16416,7 +16378,7 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "spotsLeft": 0,
-   "waitlist": true
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26155",
@@ -17091,7 +17053,7 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26249",
@@ -17212,7 +17174,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "spotsLeft": 0,
-   "waitlist": true
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26254",
@@ -17308,7 +17270,8 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26258",
@@ -17572,7 +17535,8 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26269",
@@ -17642,8 +17606,7 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26272",
@@ -17910,8 +17873,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26289",
@@ -18127,7 +18089,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26298",
@@ -19139,7 +19101,7 @@
    "price": 122.13,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "juan-de-fuca-26363",
@@ -19820,7 +19782,7 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 5
+   "spotsLeft": 4
   },
   {
    "id": "juan-de-fuca-26395",
@@ -19843,7 +19805,7 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "juan-de-fuca-26396",
@@ -19866,7 +19828,7 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 4
   },
   {
    "id": "juan-de-fuca-26397",
@@ -20615,7 +20577,7 @@
    "price": 100.89,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "juan-de-fuca-26449",
@@ -20687,7 +20649,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "spotsLeft": 0,
-   "waitlist": true
+   "waitlist": false
   },
   {
    "id": "juan-de-fuca-26452",
@@ -20785,7 +20747,7 @@
    "price": 100.89,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "juan-de-fuca-26456",
@@ -20878,7 +20840,8 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26507",
@@ -20950,7 +20913,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 5
+   "spotsLeft": 4
   },
   {
    "id": "juan-de-fuca-26513",
@@ -20973,8 +20936,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26515",
@@ -21046,7 +21008,8 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 2
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26528",
@@ -21069,7 +21032,7 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 3
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26531",
@@ -21286,7 +21249,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 5
+   "spotsLeft": 4
   },
   {
    "id": "oak-bay-266246",
@@ -21310,7 +21273,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-14",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "oak-bay-266247",
@@ -24203,7 +24166,7 @@
    "startDate": "2027-01-13",
    "endDate": "2027-03-10",
    "classCount": 9,
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "oak-bay-266513",
@@ -24500,7 +24463,7 @@
    "startDate": "2027-01-13",
    "endDate": "2027-03-10",
    "classCount": 9,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "oak-bay-266543",
@@ -24799,7 +24762,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "oak-bay-266603",
@@ -24898,8 +24861,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "oak-bay-266635",
@@ -24973,7 +24935,8 @@
    "startDate": "2027-01-12",
    "endDate": "2027-03-09",
    "classCount": 9,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "oak-bay-266638",
@@ -25096,7 +25059,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "oak-bay-266645",
@@ -25145,7 +25108,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-14",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "oak-bay-266647",
@@ -25318,8 +25281,7 @@
    "startDate": "2027-01-12",
    "endDate": "2027-03-09",
    "classCount": 9,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 2
   },
   {
    "id": "panorama-207081",
@@ -25894,7 +25856,7 @@
    "durationMin": 30,
    "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
    "courseCode": "207503",
-   "price": 85,
+   "price": 90,
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10
@@ -27460,10 +27422,10 @@
    "durationMin": 30,
    "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
    "courseCode": "207772",
-   "price": 81,
+   "price": 90,
    "startDate": "2027-01-07",
-   "endDate": "2027-03-04",
-   "classCount": 9
+   "endDate": "2027-03-11",
+   "classCount": 10
   },
   {
    "id": "panorama-207780",
@@ -27553,7 +27515,7 @@
    "durationMin": 30,
    "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=27a66cd1-ec01-4518-8b79-752fd7213d79&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
    "courseCode": "207783",
-   "price": 85,
+   "price": 90,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
    "classCount": 10
@@ -27811,7 +27773,8 @@
    "price": 124,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 5
   },
   {
    "id": "seaparc-34903",
@@ -27835,7 +27798,9 @@
    "price": 117,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-34904",
@@ -27859,7 +27824,8 @@
    "price": 130,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-34905",
@@ -27882,7 +27848,8 @@
    "price": 117,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-34906",
@@ -27905,7 +27872,8 @@
    "price": 130,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-34907",
@@ -27928,7 +27896,8 @@
    "price": 130,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-34908",
@@ -27951,7 +27920,8 @@
    "price": 104,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-34909",
@@ -27974,7 +27944,8 @@
    "price": 76,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-34910",
@@ -27997,7 +27968,8 @@
    "price": 76,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 6
   },
   {
    "id": "seaparc-34911",
@@ -28020,7 +27992,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 5
   },
   {
    "id": "seaparc-34912",
@@ -28043,7 +28016,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 6
   },
   {
    "id": "seaparc-34913",
@@ -28066,7 +28040,8 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-34914",
@@ -28089,7 +28064,8 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-34915",
@@ -28112,7 +28088,8 @@
    "price": 76,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 5
   },
   {
    "id": "seaparc-34916",
@@ -28135,7 +28112,9 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-34917",
@@ -28158,7 +28137,8 @@
    "price": 76,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 5
   },
   {
    "id": "seaparc-34918",
@@ -28181,7 +28161,8 @@
    "price": 76,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 5
   },
   {
    "id": "seaparc-34919",
@@ -28204,7 +28185,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-34920",
@@ -28227,7 +28209,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-34921",
@@ -28250,7 +28233,8 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-34922",
@@ -28273,7 +28257,8 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-34923",
@@ -28296,7 +28281,8 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-34924",
@@ -28319,7 +28305,8 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 5
   },
   {
    "id": "seaparc-34925",
@@ -28342,7 +28329,8 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-34926",
@@ -28365,7 +28353,9 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-34927",
@@ -28388,7 +28378,8 @@
    "price": 76,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-34928",
@@ -28411,7 +28402,8 @@
    "price": 76,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 5
   },
   {
    "id": "seaparc-34929",
@@ -28434,7 +28426,8 @@
    "price": 76,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 5
   },
   {
    "id": "seaparc-34930",
@@ -28457,7 +28450,8 @@
    "price": 76,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-34931",
@@ -28480,7 +28474,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 5
   },
   {
    "id": "seaparc-34932",
@@ -28503,7 +28498,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-34933",
@@ -28526,7 +28522,8 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-34934",
@@ -28549,7 +28546,8 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 5
   },
   {
    "id": "seaparc-34935",
@@ -28572,7 +28570,8 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-34936",
@@ -28595,7 +28594,8 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-34937",
@@ -28618,7 +28618,8 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-34938",
@@ -28641,7 +28642,8 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-34939",
@@ -28664,7 +28666,8 @@
    "price": 76,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-34940",
@@ -28687,7 +28690,8 @@
    "price": 76,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-34980",
@@ -28710,7 +28714,9 @@
    "price": 76,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-34981",
@@ -28733,7 +28739,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-34982",
@@ -28756,7 +28763,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-34983",
@@ -28779,7 +28787,9 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-34984",
@@ -28802,7 +28812,9 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-34985",
@@ -28825,7 +28837,8 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-34986",
@@ -28848,7 +28861,8 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-34987",
@@ -28871,7 +28885,8 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-34988",
@@ -28894,7 +28909,8 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-34989",
@@ -28917,7 +28933,8 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-34990",
@@ -28940,7 +28957,8 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-34991",
@@ -28963,7 +28981,8 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-34992",
@@ -28986,7 +29005,8 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-34993",
@@ -29009,7 +29029,8 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-34994",
@@ -29032,7 +29053,8 @@
    "price": 90,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-34995",
@@ -29055,7 +29077,8 @@
    "price": 90,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-34996",
@@ -29078,7 +29101,9 @@
    "price": 72,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-34998",
@@ -29101,7 +29126,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-34999",
@@ -29124,7 +29150,8 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-35000",
@@ -29147,7 +29174,8 @@
    "price": 76,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-35001",
@@ -29170,7 +29198,9 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35002",
@@ -29193,7 +29223,9 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35003",
@@ -29216,7 +29248,8 @@
    "price": 76,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-35004",
@@ -29239,7 +29272,9 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35005",
@@ -29262,7 +29297,8 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-35006",
@@ -29285,7 +29321,8 @@
    "price": 76,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-35007",
@@ -29308,7 +29345,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 5
   },
   {
    "id": "seaparc-35008",
@@ -29331,7 +29369,9 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35009",
@@ -29354,7 +29394,8 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-35010",
@@ -29377,7 +29418,9 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35011",
@@ -29400,7 +29443,9 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35012",
@@ -29423,7 +29468,8 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-35013",
@@ -29446,7 +29492,8 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-35014",
@@ -29469,7 +29516,8 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-35015",
@@ -29492,7 +29540,8 @@
    "price": 76,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-35016",
@@ -29515,7 +29564,9 @@
    "price": 76,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35017",
@@ -29538,7 +29589,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-35018",
@@ -29561,7 +29613,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-35019",
@@ -29584,7 +29637,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-35020",
@@ -29607,7 +29661,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-35021",
@@ -29630,7 +29685,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-35022",
@@ -29653,7 +29709,8 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-35023",
@@ -29676,7 +29733,8 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-35024",
@@ -29699,7 +29757,8 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-35025",
@@ -29722,7 +29781,8 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-35026",
@@ -29745,7 +29805,8 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-35027",
@@ -29768,7 +29829,8 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-35028",
@@ -29791,7 +29853,8 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-35029",
@@ -29814,7 +29877,9 @@
    "price": 76,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35030",
@@ -29837,7 +29902,8 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-35031",
@@ -29860,7 +29926,9 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35032",
@@ -29883,7 +29951,8 @@
    "price": 72,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-35033",
@@ -29906,7 +29975,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-35034",
@@ -29929,7 +29999,9 @@
    "price": 76,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35035",
@@ -29952,7 +30024,8 @@
    "price": 85.5,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "classCount": 9
+   "classCount": 9,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-35036",
@@ -29975,7 +30048,9 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35037",
@@ -29998,7 +30073,8 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-35038",
@@ -30021,7 +30097,8 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-35039",
@@ -30044,7 +30121,8 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-35040",
@@ -30067,7 +30145,8 @@
    "price": 95,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-35041",
@@ -30090,7 +30169,8 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-35042",
@@ -30113,7 +30193,8 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-35043",
@@ -30136,7 +30217,8 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-35044",
@@ -30159,7 +30241,9 @@
    "price": 76,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35046",
@@ -30183,7 +30267,9 @@
    "price": 76,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35047",
@@ -30207,7 +30293,8 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-35048",
@@ -30231,7 +30318,8 @@
    "price": 95,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-35049",
@@ -30255,7 +30343,8 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-35050",
@@ -30279,7 +30368,8 @@
    "price": 95,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "classCount": 10
+   "classCount": 10,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-35051",
@@ -30303,7 +30393,8 @@
    "price": 76,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-35052",
@@ -30326,7 +30417,9 @@
    "price": 76,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35053",
@@ -30349,7 +30442,9 @@
    "price": 76,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "classCount": 8
+   "classCount": 8,
+   "spotsLeft": 0,
+   "waitlist": true
   }
  ]
 }

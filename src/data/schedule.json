@@ -52,6 +52,17 @@
    "registrationUrl": "https://explore.wspr.ca/Westshore/public/category/browse/pro_aqu_swi-les"
   },
   {
+   "id": "westhills-y-winter-2027",
+   "poolId": "westhills-y",
+   "termId": "winter-2027",
+   "termName": "Winter 2027",
+   "name": "Winter 2027 Swim Lessons",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-14",
+   "registrationOpens": "2026-12-29T12:00",
+   "registrationUrl": "https://anc.ca.apm.activecommunities.com/vancouverislandy/activity/search?onlineSiteId=0&activity_select_param=2&activity_keyword=WHY%20swim%20lesson&viewMode=list"
+  },
+  {
    "id": "panorama-winter-2027",
    "poolId": "panorama",
    "termId": "winter-2027",
@@ -618,7 +629,8 @@
    "courseCode": "177778",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-177779",
@@ -1028,7 +1040,7 @@
    "courseCode": "177804",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-177805",
@@ -2035,7 +2047,7 @@
    "courseCode": "177883",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-177886",
@@ -2175,8 +2187,7 @@
    "courseCode": "177891",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-177892",
@@ -3722,8 +3733,7 @@
    "courseCode": "178254",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178255",
@@ -4517,7 +4527,7 @@
    "courseCode": "178291",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 2
+   "spotsLeft": 3
   },
   {
    "id": "commonwealth-178292",
@@ -5319,7 +5329,7 @@
    "courseCode": "178352",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178353",
@@ -5729,7 +5739,7 @@
    "courseCode": "178376",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-178377",
@@ -5979,7 +5989,8 @@
    "courseCode": "178387",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178388",
@@ -6001,7 +6012,7 @@
    "courseCode": "178388",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-178392",
@@ -6501,7 +6512,7 @@
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
    "classCount": 9,
-   "spotsLeft": 7
+   "spotsLeft": 6
   },
   {
    "id": "esquimalt-68669",
@@ -7561,8 +7572,7 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68721",
@@ -7761,7 +7771,7 @@
    "endDate": "2027-03-10",
    "classCount": 10,
    "spotsLeft": 0,
-   "waitlist": false
+   "waitlist": true
   },
   {
    "id": "esquimalt-68731",
@@ -9812,7 +9822,7 @@
    "endDate": "2027-03-06",
    "classCount": 8,
    "spotsLeft": 0,
-   "waitlist": false
+   "waitlist": true
   },
   {
    "id": "esquimalt-68836",
@@ -10708,7 +10718,7 @@
    "endDate": "2027-03-07",
    "classCount": 8,
    "spotsLeft": 0,
-   "waitlist": true
+   "waitlist": false
   },
   {
    "id": "esquimalt-68962",
@@ -11006,7 +11016,8 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "classCount": 8,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "esquimalt-68975",
@@ -11178,7 +11189,8 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "classCount": 8,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "esquimalt-68983",
@@ -11881,8 +11893,7 @@
    "courseCode": "170868",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-170869",
@@ -14666,8 +14677,7 @@
    "courseCode": "179875",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-179877",
@@ -15710,8 +15720,7 @@
    "courseCode": "180007",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-180013",
@@ -15779,7 +15788,7 @@
    "courseCode": "180015",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 2
+   "spotsLeft": 3
   },
   {
    "id": "gordon-head-180017",
@@ -17961,7 +17970,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "juan-de-fuca-26297",
@@ -18030,7 +18039,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "juan-de-fuca-26300",
@@ -23816,8 +23825,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "oak-bay-266491",
@@ -24338,7 +24346,8 @@
    "startDate": "2027-01-12",
    "endDate": "2027-03-09",
    "classCount": 9,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "oak-bay-266541",
@@ -25818,8 +25827,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "panorama-207506",
@@ -26330,7 +26338,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 6
+   "spotsLeft": 5
   },
   {
    "id": "panorama-207528",
@@ -26797,7 +26805,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-14",
    "classCount": 10,
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "panorama-207692",
@@ -27066,7 +27074,7 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "panorama-207743",
@@ -30561,6 +30569,1631 @@
    "endDate": "2027-03-09",
    "classCount": 10,
    "spotsLeft": 4
+  },
+  {
+   "id": "westhills-y-30643",
+   "name": "Bobber",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Bobber"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-30am---bobber-3-5yrs/25910",
+   "courseCode": "30643",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31182",
+   "name": "Bobber",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Bobber"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-9-30am---bobber-3-5yrs/26449",
+   "courseCode": "31182",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31184",
+   "name": "Bobber",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Bobber"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-00am---bobber-3-5yrs/26451",
+   "courseCode": "31184",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31185",
+   "name": "Bobber",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Bobber"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-00am---bobber-3-5yrs/26452",
+   "courseCode": "31185",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31186",
+   "name": "Bobber",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Bobber"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-11-00am---bobber-3-5yrs/26453",
+   "courseCode": "31186",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31187",
+   "name": "Bobber",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Bobber"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-4-30pm---bobber-3-5yrs/26454",
+   "courseCode": "31187",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31188",
+   "name": "Bobber",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Bobber"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-30pm---bobber-3-5yrs/26455",
+   "courseCode": "31188",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31189",
+   "name": "Bobber",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Bobber"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "18:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-30pm---bobber-3-5yrs/26456",
+   "courseCode": "31189",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31190",
+   "name": "Floater",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Floater"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-9-30am---floater-3-5yrs/26457",
+   "courseCode": "31190",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31191",
+   "name": "Floater",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Floater"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-30am---floater-3-5yrs/26458",
+   "courseCode": "31191",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31192",
+   "name": "Floater",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Floater"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-00am---floater-3-5yrs/26459",
+   "courseCode": "31192",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31193",
+   "name": "Floater",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Floater"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-00am---floater-3-5yrs/26460",
+   "courseCode": "31193",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31194",
+   "name": "Floater",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Floater"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-11-00am---floater-3-5yrs/26461",
+   "courseCode": "31194",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31195",
+   "name": "Floater",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Floater"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-4-30pm---floater-3-5yrs/26462",
+   "courseCode": "31195",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31196",
+   "name": "Floater",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Floater"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-30pm---floater-3-5yrs/26463",
+   "courseCode": "31196",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31197",
+   "name": "Glider",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Glider"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-9-30am---glider-3-5yrs/26464",
+   "courseCode": "31197",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31198",
+   "name": "Glider",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Glider"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-30am---glider-3-5yrs/26465",
+   "courseCode": "31198",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31199",
+   "name": "Glider",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Glider"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-00am---glider-3-5yrs/26466",
+   "courseCode": "31199",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31200",
+   "name": "Glider",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Glider"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-00am---glider-3-5yrs/26467",
+   "courseCode": "31200",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31201",
+   "name": "Glider",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Glider"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-4-30pm---glider-3-5yrs/26468",
+   "courseCode": "31201",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31202",
+   "name": "Glider",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Glider"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-30pm---glider-3-5yrs/26469",
+   "courseCode": "31202",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31203",
+   "name": "Divers",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Diver"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-9-30am---divers-3-5yrs/26470",
+   "courseCode": "31203",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31204",
+   "name": "Divers",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Diver"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-30am---divers-3-5yrs/26471",
+   "courseCode": "31204",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31205",
+   "name": "Divers",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Diver"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-00am---divers-3-5yrs/26472",
+   "courseCode": "31205",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31206",
+   "name": "Divers",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Diver"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-00am---divers-3-5yrs/26473",
+   "courseCode": "31206",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31207",
+   "name": "Divers",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Diver"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-4-30pm---divers-3-5yrs/26474",
+   "courseCode": "31207",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31208",
+   "name": "Surfers",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Surfer"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-9-30am---surfers-3-5yrs/26475",
+   "courseCode": "31208",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31209",
+   "name": "Surfers",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Surfer"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-11-00am---surfers-3-5yrs/26476",
+   "courseCode": "31209",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31210",
+   "name": "Surfers",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Surfer"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-00pm---surfers-3-5yrs/26477",
+   "courseCode": "31210",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31211",
+   "name": "Jumpers",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Jumper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    5
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-30am---jumpers-3-5yrs/26478",
+   "courseCode": "31211",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31212",
+   "name": "Jumpers",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Jumper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    6
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-00am---jumpers-3-5yrs/26479",
+   "courseCode": "31212",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31213",
+   "name": "Jumpers",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Y Jumper"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "days": [
+    2
+   ],
+   "start": "18:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-30pm---jumpers-3-5yrs/26480",
+   "courseCode": "31213",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31214",
+   "name": "Otter",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Otter"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-00am---otter-6-12yrs/26481",
+   "courseCode": "31214",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31215",
+   "name": "Otter",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Otter"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-11-00am---otter-6-12yrs/26482",
+   "courseCode": "31215",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31216",
+   "name": "Otter",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Otter"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-30am---otter-6-12yrs/26483",
+   "courseCode": "31216",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31217",
+   "name": "Otter",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Otter"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-30am---otter-6-12yrs/26484",
+   "courseCode": "31217",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31218",
+   "name": "Otter",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Otter"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-11-00am---otter-6-12yrs/26485",
+   "courseCode": "31218",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31219",
+   "name": "Otter",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Otter"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-00pm---otter-6-12yrs/26486",
+   "courseCode": "31219",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31220",
+   "name": "Otter",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Otter"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-00pm---otter-6-12yrs/26487",
+   "courseCode": "31220",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31221",
+   "name": "Otter",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Otter"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "18:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-30pm---otter-6-12yrs/26488",
+   "courseCode": "31221",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31222",
+   "name": "Seal",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Seal"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-00am---seal-6-12yrs/26489",
+   "courseCode": "31222",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31223",
+   "name": "Seal",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Seal"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-11-00am---seal-6-12yrs/26490",
+   "courseCode": "31223",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31224",
+   "name": "Seal",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Seal"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-30am---seal-6-12yrs/26491",
+   "courseCode": "31224",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31225",
+   "name": "Seal",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Seal"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-30am---seal-6-12yrs/26492",
+   "courseCode": "31225",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31226",
+   "name": "Seal",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Seal"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-00pm---seal-6-12yrs/26493",
+   "courseCode": "31226",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31227",
+   "name": "Seal",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Seal"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-00pm---seal-6-12yrs/26494",
+   "courseCode": "31227",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31228",
+   "name": "Seal",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Seal"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "18:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-30pm---seal-6-12yrs/26495",
+   "courseCode": "31228",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31229",
+   "name": "Dolphin",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Dolphin"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-00am---dolphin-6-12yrs/26496",
+   "courseCode": "31229",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31230",
+   "name": "Dolphin",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Dolphin"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-11-00am---dolphin-6-12yrs/26497",
+   "courseCode": "31230",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31231",
+   "name": "Dolphin",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Dolphin"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-30am---dolphin-6-12yrs/26498",
+   "courseCode": "31231",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31232",
+   "name": "Dolphin",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Dolphin"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-30am---dolphin-6-12yrs/26499",
+   "courseCode": "31232",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31233",
+   "name": "Dolphin",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Dolphin"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-00pm--dolphin-6-12yrs/26500",
+   "courseCode": "31233",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31234",
+   "name": "Dolphin",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Dolphin"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-00pm--dolphin-6-12yrs/26501",
+   "courseCode": "31234",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31235",
+   "name": "Dolphin",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Dolphin"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "18:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-30pm--dolphin-6-12yrs/26502",
+   "courseCode": "31235",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31236",
+   "name": "Swimmer",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Swimmer"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-00am---swimmer-6-12yrs/26503",
+   "courseCode": "31236",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31237",
+   "name": "Swimmer",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Swimmer"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-11-00am---swimmer-6-12yrs/26504",
+   "courseCode": "31237",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31238",
+   "name": "Swimmer",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Swimmer"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-30am---swimmer-6-12yrs/26505",
+   "courseCode": "31238",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31239",
+   "name": "Swimmer",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Swimmer"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "10:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-30am---swimmer-6-12yrs/26506",
+   "courseCode": "31239",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31240",
+   "name": "Swimmer",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Swimmer"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-00pm---swimmer-6-12yrs/26507",
+   "courseCode": "31240",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31241",
+   "name": "Swimmer",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Swimmer"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "18:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-00pm---swimmer-6-12yrs/26508",
+   "courseCode": "31241",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31242",
+   "name": "Star 1/Star 2",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Star 1",
+    "Y Star 2"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "10:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-00am---star-1-star-2-6-12yrs/26509",
+   "courseCode": "31242",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31243",
+   "name": "Star 1/Star 2",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Star 1",
+    "Y Star 2"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "09:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-30am---star-1-star-2-6-12yrs/26510",
+   "courseCode": "31243",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31244",
+   "name": "Star 1/Star 2",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Star 1",
+    "Y Star 2"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-00pm---star-1-star-2-6-12yrs/26511",
+   "courseCode": "31244",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31245",
+   "name": "Star 1/Star 2",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Star 1",
+    "Y Star 2"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-30pm---star-1-star-2-6-12yrs/26512",
+   "courseCode": "31245",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31246",
+   "name": "Star 3/Star 4",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Star 3",
+    "Y Star 4"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    5
+   ],
+   "start": "11:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-11-00am---star-3-star-4-6-12yrs/26513",
+   "courseCode": "31246",
+   "startDate": "2027-01-16",
+   "endDate": "2027-03-13"
+  },
+  {
+   "id": "westhills-y-31247",
+   "name": "Star 3/Star 4",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Star 3",
+    "Y Star 4"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    6
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-00am---star-3-star-4-6-12yrs/26514",
+   "courseCode": "31247",
+   "startDate": "2027-01-17",
+   "endDate": "2027-03-14"
+  },
+  {
+   "id": "westhills-y-31248",
+   "name": "Star 3/Star 4",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Star 3",
+    "Y Star 4"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "17:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-30pm---star-3-star-4-6-12yrs/26515",
+   "courseCode": "31248",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31249",
+   "name": "Star 3/Star 4",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Y Star 3",
+    "Y Star 4"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 156,
+   "days": [
+    2
+   ],
+   "start": "16:30",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-4-30pm---star-3-star-4-6-12yrs/26516",
+   "courseCode": "31249",
+   "startDate": "2027-01-13",
+   "endDate": "2027-03-10"
+  },
+  {
+   "id": "westhills-y-31292",
+   "name": "Parent and Tot Swim Lesson",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Y Parent & Tot"
+   ],
+   "ageMinMonths": 0,
+   "ageMaxMonths": 60,
+   "days": [
+    2
+   ],
+   "start": "09:15",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-parent-and-tot-swim-lesson---wednesday-9-15am/26559",
+   "courseCode": "31292",
+   "startDate": "2027-01-13",
+   "endDate": "2027-01-13"
+  },
+  {
+   "id": "westhills-y-31293",
+   "name": "Parent and Tot Swim Lesson",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Y Parent & Tot"
+   ],
+   "ageMinMonths": 0,
+   "ageMaxMonths": 60,
+   "days": [
+    2
+   ],
+   "start": "09:15",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-parent-and-tot-swim-lesson---wednesday-9-15am/26560",
+   "courseCode": "31293",
+   "startDate": "2027-01-20",
+   "endDate": "2027-01-20"
+  },
+  {
+   "id": "westhills-y-31294",
+   "name": "Parent and Tot Swim Lesson",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Y Parent & Tot"
+   ],
+   "ageMinMonths": 0,
+   "ageMaxMonths": 60,
+   "days": [
+    2
+   ],
+   "start": "09:15",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-parent-and-tot-swim-lesson---wednesday-9-15am/26561",
+   "courseCode": "31294",
+   "startDate": "2027-01-27",
+   "endDate": "2027-01-27"
+  },
+  {
+   "id": "westhills-y-31295",
+   "name": "Parent and Tot Swim Lesson",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Y Parent & Tot"
+   ],
+   "ageMinMonths": 0,
+   "ageMaxMonths": 60,
+   "days": [
+    2
+   ],
+   "start": "09:15",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-parent-and-tot-swim-lesson---wednesday-9-15am/26562",
+   "courseCode": "31295",
+   "startDate": "2027-02-03",
+   "endDate": "2027-02-03"
+  },
+  {
+   "id": "westhills-y-31296",
+   "name": "Parent and Tot Swim Lesson",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Y Parent & Tot"
+   ],
+   "ageMinMonths": 0,
+   "ageMaxMonths": 60,
+   "days": [
+    2
+   ],
+   "start": "09:15",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-parent-and-tot-swim-lesson---wednesday-9-15am/26563",
+   "courseCode": "31296",
+   "startDate": "2027-02-10",
+   "endDate": "2027-02-10"
+  },
+  {
+   "id": "westhills-y-31297",
+   "name": "Parent and Tot Swim Lesson",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Y Parent & Tot"
+   ],
+   "ageMinMonths": 0,
+   "ageMaxMonths": 60,
+   "days": [
+    2
+   ],
+   "start": "09:15",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-parent-and-tot-swim-lesson---wednesday-9-15am/26564",
+   "courseCode": "31297",
+   "startDate": "2027-02-17",
+   "endDate": "2027-02-17"
+  },
+  {
+   "id": "westhills-y-31298",
+   "name": "Parent and Tot Swim Lesson",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Y Parent & Tot"
+   ],
+   "ageMinMonths": 0,
+   "ageMaxMonths": 60,
+   "days": [
+    2
+   ],
+   "start": "09:15",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-parent-and-tot-swim-lesson---wednesday-9-15am/26565",
+   "courseCode": "31298",
+   "startDate": "2027-02-24",
+   "endDate": "2027-02-24"
+  },
+  {
+   "id": "westhills-y-31299",
+   "name": "Parent and Tot Swim Lesson",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Y Parent & Tot"
+   ],
+   "ageMinMonths": 0,
+   "ageMaxMonths": 60,
+   "days": [
+    2
+   ],
+   "start": "09:15",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-parent-and-tot-swim-lesson---wednesday-9-15am/26566",
+   "courseCode": "31299",
+   "startDate": "2027-03-03",
+   "endDate": "2027-03-03"
+  },
+  {
+   "id": "westhills-y-31300",
+   "name": "Parent and Tot Swim Lesson",
+   "poolId": "westhills-y",
+   "sessionId": "westhills-y-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Y Parent & Tot"
+   ],
+   "ageMinMonths": 0,
+   "ageMaxMonths": 60,
+   "days": [
+    2
+   ],
+   "start": "09:15",
+   "durationMin": 30,
+   "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-parent-and-tot-swim-lesson---wednesday-9-15am/26567",
+   "courseCode": "31300",
+   "startDate": "2027-03-10",
+   "endDate": "2027-03-10"
   }
  ]
 }

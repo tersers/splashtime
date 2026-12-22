@@ -926,8 +926,7 @@
    "courseCode": "177795",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-177796",
@@ -10193,8 +10192,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "classCount": 8,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68935",
@@ -11893,7 +11891,8 @@
    "courseCode": "170868",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-170869",
@@ -12050,8 +12049,7 @@
    "courseCode": "170892",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-170893",
@@ -12187,8 +12185,7 @@
    "courseCode": "170898",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-170899",
@@ -12894,7 +12891,7 @@
    "courseCode": "171000",
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 4
+   "spotsLeft": 5
   },
   {
    "id": "gordon-head-171001",
@@ -12916,7 +12913,7 @@
    "courseCode": "171001",
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "gordon-head-171008",
@@ -13697,7 +13694,7 @@
    "courseCode": "172582",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "gordon-head-177557",
@@ -14259,8 +14256,7 @@
    "courseCode": "179665",
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-179666",
@@ -15111,28 +15107,6 @@
    "waitlist": true
   },
   {
-   "id": "gordon-head-179917",
-   "name": "Seahorse",
-   "poolId": "gordon-head",
-   "sessionId": "gordon-head-winter-2027",
-   "categoryId": "parent-tot",
-   "levels": [
-    "Parent & Tot 3"
-   ],
-   "ageMinMonths": 24,
-   "ageMaxMonths": 48,
-   "days": [
-    2
-   ],
-   "start": "16:00",
-   "durationMin": 30,
-   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-seahorse/174912",
-   "courseCode": "179917",
-   "startDate": "2027-01-06",
-   "endDate": "2027-03-10",
-   "spotsLeft": 4
-  },
-  {
    "id": "gordon-head-179919",
    "name": "Swimmer 4",
    "poolId": "gordon-head",
@@ -15222,28 +15196,6 @@
    "endDate": "2027-03-10",
    "spotsLeft": 0,
    "waitlist": true
-  },
-  {
-   "id": "gordon-head-179977",
-   "name": "Crab",
-   "poolId": "gordon-head",
-   "sessionId": "gordon-head-winter-2027",
-   "categoryId": "preschool",
-   "levels": [
-    "Preschool 2"
-   ],
-   "ageMinMonths": 36,
-   "ageMaxMonths": 72,
-   "days": [
-    2
-   ],
-   "start": "15:30",
-   "durationMin": 30,
-   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-crab/174972",
-   "courseCode": "179977",
-   "startDate": "2027-01-06",
-   "endDate": "2027-03-10",
-   "spotsLeft": 4
   },
   {
    "id": "gordon-head-179978",
@@ -15586,7 +15538,7 @@
    "courseCode": "179997",
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 5
+   "spotsLeft": 4
   },
   {
    "id": "gordon-head-180000",
@@ -15947,8 +15899,7 @@
    "courseCode": "180025",
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-180026",
@@ -16061,7 +16012,7 @@
    "courseCode": "180044",
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26142",
@@ -18451,7 +18402,7 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "juan-de-fuca-26318",
@@ -25188,7 +25139,7 @@
    "startDate": "2027-01-12",
    "endDate": "2027-03-09",
    "classCount": 9,
-   "spotsLeft": 2
+   "spotsLeft": 3
   },
   {
    "id": "panorama-207081",
@@ -25974,7 +25925,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 5
+   "spotsLeft": 4
   },
   {
    "id": "panorama-207513",
@@ -28181,7 +28132,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "classCount": 8,
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-34918",
@@ -28422,7 +28373,8 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
    "classCount": 8,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-34928",
@@ -28592,7 +28544,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-34935",
@@ -29101,7 +29053,7 @@
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-34996",
@@ -29494,7 +29446,7 @@
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-35013",
@@ -29567,7 +29519,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
    "classCount": 8,
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-35016",

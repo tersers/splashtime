@@ -948,7 +948,7 @@
    "courseCode": "177796",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 4
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-177797",
@@ -2024,7 +2024,7 @@
    "courseCode": "177882",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-177883",
@@ -2640,7 +2640,7 @@
    "courseCode": "178206",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178207",
@@ -3846,7 +3846,8 @@
    "courseCode": "178259",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178260",
@@ -4824,7 +4825,8 @@
    "courseCode": "178304",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178305",
@@ -4869,8 +4871,7 @@
    "courseCode": "178306",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178307",
@@ -5943,7 +5944,7 @@
    "courseCode": "178385",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-178386",
@@ -6189,7 +6190,7 @@
    "courseCode": "180396",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 4
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68617",
@@ -8531,7 +8532,8 @@
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "esquimalt-68770",
@@ -9944,8 +9946,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
    "classCount": 8,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68841",
@@ -11411,8 +11412,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "classCount": 8,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68993",
@@ -11482,7 +11482,7 @@
    "courseCode": "170614",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 5
   },
   {
    "id": "gordon-head-170615",
@@ -12503,8 +12503,7 @@
    "courseCode": "170948",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-170972",
@@ -12913,7 +12912,7 @@
    "courseCode": "171001",
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 3
+   "spotsLeft": 4
   },
   {
    "id": "gordon-head-171008",
@@ -15538,7 +15537,7 @@
    "courseCode": "179997",
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 4
+   "spotsLeft": 5
   },
   {
    "id": "gordon-head-180000",
@@ -15628,7 +15627,8 @@
    "courseCode": "180005",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-180006",
@@ -17967,7 +17967,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 3
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26299",
@@ -24892,8 +24892,7 @@
    "startDate": "2027-01-14",
    "endDate": "2027-03-11",
    "classCount": 9,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "oak-bay-266644",
@@ -24990,7 +24989,7 @@
    "startDate": "2027-01-12",
    "endDate": "2027-03-09",
    "classCount": 9,
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "oak-bay-266650",
@@ -26632,7 +26631,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-14",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "panorama-207676",
@@ -27842,7 +27841,8 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-34905",
@@ -28568,7 +28568,7 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-34936",
@@ -28616,7 +28616,7 @@
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
    "classCount": 10,
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-34938",
@@ -29005,7 +29005,7 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-34994",
@@ -29616,7 +29616,7 @@
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
    "classCount": 9,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-35021",
@@ -29981,7 +29981,7 @@
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
    "classCount": 9,
-   "spotsLeft": 3
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-35036",
@@ -30224,7 +30224,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "classCount": 8,
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-35047",
@@ -30249,7 +30249,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 6
+   "spotsLeft": 5
   },
   {
    "id": "seaparc-35048",

@@ -1861,7 +1861,7 @@
    "courseCode": "177873",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 6
+   "spotsLeft": 5
   },
   {
    "id": "commonwealth-177874",
@@ -3865,7 +3865,8 @@
    "courseCode": "178260",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178261",
@@ -6162,8 +6163,7 @@
    "courseCode": "180368",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-180396",
@@ -13842,7 +13842,7 @@
    "courseCode": "177570",
    "startDate": "2027-01-08",
    "endDate": "2027-03-12",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "gordon-head-177571",
@@ -25331,7 +25331,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "panorama-207103",
@@ -26435,30 +26435,6 @@
    "classCount": 10,
    "spotsLeft": 0,
    "waitlist": true
-  },
-  {
-   "id": "panorama-207635",
-   "name": "Swimmer 6",
-   "poolId": "panorama",
-   "sessionId": "panorama-winter-2027",
-   "categoryId": "swimmer",
-   "levels": [
-    "Swimmer 6"
-   ],
-   "ageMinMonths": 60,
-   "ageMaxMonths": 168,
-   "days": [
-    6
-   ],
-   "start": "15:30",
-   "durationMin": 60,
-   "registrationUrl": "https://panoramarec.perfectmind.com/22938/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=63472096-8f35-438b-a33b-7f789cddc44d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
-   "courseCode": "207635",
-   "price": 130,
-   "startDate": "2027-01-10",
-   "endDate": "2027-03-14",
-   "classCount": 10,
-   "spotsLeft": 8
   },
   {
    "id": "panorama-207670",
@@ -29638,7 +29614,7 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-35025",

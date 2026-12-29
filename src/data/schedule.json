@@ -105,7 +105,7 @@
    "courseCode": "177675",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-177676",
@@ -172,7 +172,8 @@
    "courseCode": "177678",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-177679",
@@ -470,7 +471,7 @@
    "courseCode": "177771",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-177772",
@@ -924,7 +925,8 @@
    "courseCode": "177795",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-177796",
@@ -1492,7 +1494,7 @@
    "courseCode": "177830",
    "startDate": "2027-01-08",
    "endDate": "2027-03-05",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-177831",
@@ -2000,7 +2002,7 @@
    "courseCode": "177881",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "commonwealth-177882",
@@ -4026,8 +4028,7 @@
    "courseCode": "178267",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178268",
@@ -5167,7 +5168,7 @@
    "courseCode": "178345",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-178346",
@@ -5327,7 +5328,8 @@
    "courseCode": "178352",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178353",
@@ -5716,8 +5718,7 @@
    "courseCode": "178375",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178376",
@@ -5829,8 +5830,7 @@
    "courseCode": "178380",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178381",
@@ -5944,7 +5944,8 @@
    "courseCode": "178385",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178386",
@@ -6012,7 +6013,7 @@
    "courseCode": "178388",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178392",
@@ -6145,7 +6146,7 @@
    "courseCode": "179275",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-180368",
@@ -6189,8 +6190,7 @@
    "courseCode": "180396",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 2
   },
   {
    "id": "esquimalt-68617",
@@ -7427,8 +7427,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 0,
-   "waitlist": false
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68715",
@@ -7624,7 +7623,7 @@
    "endDate": "2027-03-10",
    "classCount": 10,
    "spotsLeft": 0,
-   "waitlist": false
+   "waitlist": true
   },
   {
    "id": "esquimalt-68725",
@@ -8069,7 +8068,8 @@
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "esquimalt-68745",
@@ -8337,8 +8337,7 @@
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
    "classCount": 10,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68760",
@@ -9850,7 +9849,8 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
    "classCount": 8,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "esquimalt-68837",
@@ -9949,7 +9949,8 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
    "classCount": 8,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "esquimalt-68841",
@@ -11219,7 +11220,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "classCount": 8,
-   "spotsLeft": 3
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68984",
@@ -11737,8 +11738,7 @@
    "courseCode": "170625",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-170626",
@@ -12077,8 +12077,7 @@
    "courseCode": "170893",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 4
   },
   {
    "id": "gordon-head-170894",
@@ -12396,7 +12395,7 @@
    "courseCode": "170916",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 2
+   "spotsLeft": 3
   },
   {
    "id": "gordon-head-170917",
@@ -12487,8 +12486,7 @@
    "courseCode": "170947",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 3
   },
   {
    "id": "gordon-head-170948",
@@ -12897,7 +12895,7 @@
    "courseCode": "171000",
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 5
+   "spotsLeft": 6
   },
   {
    "id": "gordon-head-171001",
@@ -12919,7 +12917,7 @@
    "courseCode": "171001",
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "gordon-head-171008",
@@ -13676,8 +13674,7 @@
    "courseCode": "172581",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-172582",
@@ -14748,7 +14745,7 @@
    "courseCode": "179880",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "gordon-head-179881",
@@ -14885,7 +14882,8 @@
    "courseCode": "179896",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-179899",
@@ -14974,7 +14972,7 @@
    "courseCode": "179907",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 4
+   "spotsLeft": 5
   },
   {
    "id": "gordon-head-179908",
@@ -15315,7 +15313,8 @@
    "courseCode": "179986",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-179987",
@@ -15543,7 +15542,7 @@
    "courseCode": "179997",
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 5
+   "spotsLeft": 6
   },
   {
    "id": "gordon-head-180000",
@@ -20854,7 +20853,7 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "juan-de-fuca-26527",
@@ -22439,8 +22438,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "oak-bay-266380",
@@ -25002,7 +25000,7 @@
    "startDate": "2027-01-12",
    "endDate": "2027-03-09",
    "classCount": 9,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "oak-bay-266650",
@@ -27051,7 +27049,7 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "panorama-207750",
@@ -27223,7 +27221,8 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 3
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "panorama-207764",
@@ -27988,7 +27987,7 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-34915",
@@ -28693,7 +28692,7 @@
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
    "classCount": 9,
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-34983",
@@ -28865,7 +28864,7 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-34990",
@@ -29157,7 +29156,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
    "classCount": 8,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-35004",
@@ -29329,7 +29328,8 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35011",
@@ -30183,7 +30183,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 5
+   "spotsLeft": 4
   },
   {
    "id": "seaparc-35048",
@@ -30258,7 +30258,7 @@
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
    "classCount": 10,
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-35051",
@@ -30357,7 +30357,7 @@
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
    "classCount": 9,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-35121",
@@ -30475,7 +30475,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-30am---bobber-3-5yrs/25910",
    "courseCode": "30643",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31182",
@@ -30496,7 +30498,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-9-30am---bobber-3-5yrs/26449",
    "courseCode": "31182",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31184",
@@ -30517,7 +30521,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-00am---bobber-3-5yrs/26451",
    "courseCode": "31184",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31185",
@@ -30538,7 +30544,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-00am---bobber-3-5yrs/26452",
    "courseCode": "31185",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31186",
@@ -30559,7 +30567,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-11-00am---bobber-3-5yrs/26453",
    "courseCode": "31186",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31187",
@@ -30580,7 +30590,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-4-30pm---bobber-3-5yrs/26454",
    "courseCode": "31187",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31188",
@@ -30601,7 +30613,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-30pm---bobber-3-5yrs/26455",
    "courseCode": "31188",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31189",
@@ -30622,7 +30636,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-30pm---bobber-3-5yrs/26456",
    "courseCode": "31189",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31190",
@@ -30664,7 +30680,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-30am---floater-3-5yrs/26458",
    "courseCode": "31191",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31192",
@@ -30706,7 +30724,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-00am---floater-3-5yrs/26460",
    "courseCode": "31193",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31194",
@@ -30727,7 +30747,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-11-00am---floater-3-5yrs/26461",
    "courseCode": "31194",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31195",
@@ -30748,7 +30770,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-4-30pm---floater-3-5yrs/26462",
    "courseCode": "31195",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31196",
@@ -30769,7 +30793,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-30pm---floater-3-5yrs/26463",
    "courseCode": "31196",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31197",
@@ -30811,7 +30837,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-30am---glider-3-5yrs/26465",
    "courseCode": "31198",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31199",
@@ -30853,7 +30881,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-00am---glider-3-5yrs/26467",
    "courseCode": "31200",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31201",
@@ -30895,7 +30925,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-30pm---glider-3-5yrs/26469",
    "courseCode": "31202",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31203",
@@ -30916,7 +30948,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-9-30am---divers-3-5yrs/26470",
    "courseCode": "31203",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31204",
@@ -30937,7 +30971,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-30am---divers-3-5yrs/26471",
    "courseCode": "31204",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31205",
@@ -30958,7 +30994,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-00am---divers-3-5yrs/26472",
    "courseCode": "31205",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31206",
@@ -30979,7 +31017,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-00am---divers-3-5yrs/26473",
    "courseCode": "31206",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31207",
@@ -31000,7 +31040,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-4-30pm---divers-3-5yrs/26474",
    "courseCode": "31207",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31208",
@@ -31084,7 +31126,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-30am---jumpers-3-5yrs/26478",
    "courseCode": "31211",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31212",
@@ -31147,7 +31191,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-00am---otter-6-12yrs/26481",
    "courseCode": "31214",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31215",
@@ -31168,7 +31214,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-11-00am---otter-6-12yrs/26482",
    "courseCode": "31215",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31216",
@@ -31189,7 +31237,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-30am---otter-6-12yrs/26483",
    "courseCode": "31216",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31217",
@@ -31210,7 +31260,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-30am---otter-6-12yrs/26484",
    "courseCode": "31217",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31218",
@@ -31231,7 +31283,8 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-11-00am---otter-6-12yrs/26485",
    "courseCode": "31218",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0
   },
   {
    "id": "westhills-y-31219",
@@ -31252,7 +31305,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-00pm---otter-6-12yrs/26486",
    "courseCode": "31219",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31220",
@@ -31315,7 +31370,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-00am---seal-6-12yrs/26489",
    "courseCode": "31222",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31223",
@@ -31336,7 +31393,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-11-00am---seal-6-12yrs/26490",
    "courseCode": "31223",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31224",
@@ -31357,7 +31416,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-30am---seal-6-12yrs/26491",
    "courseCode": "31224",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31225",
@@ -31378,7 +31439,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-30am---seal-6-12yrs/26492",
    "courseCode": "31225",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31226",
@@ -31462,7 +31525,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-00am---dolphin-6-12yrs/26496",
    "courseCode": "31229",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31230",
@@ -31483,7 +31548,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-11-00am---dolphin-6-12yrs/26497",
    "courseCode": "31230",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31231",
@@ -31504,7 +31571,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-30am---dolphin-6-12yrs/26498",
    "courseCode": "31231",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31232",
@@ -31525,7 +31594,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-30am---dolphin-6-12yrs/26499",
    "courseCode": "31232",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31233",
@@ -31546,7 +31617,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-00pm--dolphin-6-12yrs/26500",
    "courseCode": "31233",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31234",
@@ -31588,7 +31661,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-30pm--dolphin-6-12yrs/26502",
    "courseCode": "31235",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31236",
@@ -31630,7 +31705,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-11-00am---swimmer-6-12yrs/26504",
    "courseCode": "31237",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31238",
@@ -31651,7 +31728,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-30am---swimmer-6-12yrs/26505",
    "courseCode": "31238",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31239",
@@ -31672,7 +31751,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-10-30am---swimmer-6-12yrs/26506",
    "courseCode": "31239",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31240",
@@ -31714,7 +31795,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-00pm---swimmer-6-12yrs/26508",
    "courseCode": "31241",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31242",
@@ -31736,7 +31819,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-00am---star-1-star-2-6-12yrs/26509",
    "courseCode": "31242",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31243",
@@ -31758,7 +31843,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-30am---star-1-star-2-6-12yrs/26510",
    "courseCode": "31243",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31244",
@@ -31780,7 +31867,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-00pm---star-1-star-2-6-12yrs/26511",
    "courseCode": "31244",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31245",
@@ -31802,7 +31891,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-30pm---star-1-star-2-6-12yrs/26512",
    "courseCode": "31245",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31246",
@@ -31824,7 +31915,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-11-00am---star-3-star-4-6-12yrs/26513",
    "courseCode": "31246",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31247",
@@ -31846,7 +31939,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-00am---star-3-star-4-6-12yrs/26514",
    "courseCode": "31247",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31248",
@@ -31868,7 +31963,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-30pm---star-3-star-4-6-12yrs/26515",
    "courseCode": "31248",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31249",

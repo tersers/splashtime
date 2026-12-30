@@ -195,8 +195,7 @@
    "courseCode": "177679",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-177680",
@@ -606,8 +605,7 @@
    "courseCode": "177777",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-177778",
@@ -1106,7 +1104,7 @@
    "courseCode": "177807",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 2
+   "spotsLeft": 3
   },
   {
    "id": "commonwealth-177811",
@@ -1790,7 +1788,7 @@
    "courseCode": "177870",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 2
+   "spotsLeft": 3
   },
   {
    "id": "commonwealth-177871",
@@ -1979,7 +1977,7 @@
    "courseCode": "177880",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 3
+   "spotsLeft": 4
   },
   {
    "id": "commonwealth-177881",
@@ -2002,7 +2000,7 @@
    "courseCode": "177881",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-177882",
@@ -2070,7 +2068,7 @@
    "courseCode": "177886",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 4
+   "spotsLeft": 5
   },
   {
    "id": "commonwealth-177887",
@@ -2306,7 +2304,8 @@
    "courseCode": "177896",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-177898",
@@ -2708,7 +2707,7 @@
    "courseCode": "178209",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178210",
@@ -3320,7 +3319,8 @@
    "courseCode": "178236",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178237",
@@ -3686,8 +3686,7 @@
    "courseCode": "178252",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178253",
@@ -4732,8 +4731,7 @@
    "courseCode": "178300",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178301",
@@ -5168,7 +5166,7 @@
    "courseCode": "178345",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178346",
@@ -5328,8 +5326,7 @@
    "courseCode": "178352",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178353",
@@ -5852,8 +5849,7 @@
    "courseCode": "178381",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178382",
@@ -5990,8 +5986,7 @@
    "courseCode": "178387",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178388",
@@ -6124,7 +6119,7 @@
    "courseCode": "178771",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 2
+   "spotsLeft": 3
   },
   {
    "id": "commonwealth-179275",
@@ -7623,7 +7618,7 @@
    "endDate": "2027-03-10",
    "classCount": 10,
    "spotsLeft": 0,
-   "waitlist": true
+   "waitlist": false
   },
   {
    "id": "esquimalt-68725",
@@ -8808,7 +8803,7 @@
    "startDate": "2027-01-08",
    "endDate": "2027-03-12",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "esquimalt-68786",
@@ -11344,8 +11339,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "classCount": 8,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68990",
@@ -11489,7 +11483,7 @@
    "courseCode": "170614",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 5
+   "spotsLeft": 3
   },
   {
    "id": "gordon-head-170615",
@@ -11533,7 +11527,7 @@
    "courseCode": "170616",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 3
+   "spotsLeft": 4
   },
   {
    "id": "gordon-head-170617",
@@ -12100,7 +12094,7 @@
    "courseCode": "170894",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 6
+   "spotsLeft": 5
   },
   {
    "id": "gordon-head-170895",
@@ -12417,8 +12411,7 @@
    "courseCode": "170917",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-170918",
@@ -12486,7 +12479,7 @@
    "courseCode": "170947",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 3
+   "spotsLeft": 4
   },
   {
    "id": "gordon-head-170948",
@@ -12508,7 +12501,8 @@
    "courseCode": "170948",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-170972",
@@ -12644,7 +12638,8 @@
    "courseCode": "170989",
    "startDate": "2027-01-08",
    "endDate": "2027-03-12",
-   "spotsLeft": 3
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-170990",
@@ -12872,8 +12867,7 @@
    "courseCode": "170999",
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 2
   },
   {
    "id": "gordon-head-171000",
@@ -12917,7 +12911,8 @@
    "courseCode": "171001",
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 2
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-171008",
@@ -13262,7 +13257,8 @@
    "courseCode": "171023",
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-171024",
@@ -14123,7 +14119,8 @@
    "courseCode": "179365",
    "startDate": "2027-01-08",
    "endDate": "2027-03-12",
-   "spotsLeft": 3
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-179366",
@@ -14972,7 +14969,7 @@
    "courseCode": "179907",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 5
+   "spotsLeft": 6
   },
   {
    "id": "gordon-head-179908",
@@ -15591,29 +15588,6 @@
    "waitlist": true
   },
   {
-   "id": "gordon-head-180004",
-   "name": "Seahorse",
-   "poolId": "gordon-head",
-   "sessionId": "gordon-head-winter-2027",
-   "categoryId": "parent-tot",
-   "levels": [
-    "Parent & Tot 3"
-   ],
-   "ageMinMonths": 24,
-   "ageMaxMonths": 48,
-   "days": [
-    1
-   ],
-   "start": "16:30",
-   "durationMin": 30,
-   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/gh---swim-for-life-seahorse/174999",
-   "courseCode": "180004",
-   "startDate": "2027-01-05",
-   "endDate": "2027-03-09",
-   "spotsLeft": 0,
-   "waitlist": true
-  },
-  {
    "id": "gordon-head-180005",
    "name": "Swimmer 2",
    "poolId": "gordon-head",
@@ -15656,7 +15630,8 @@
    "courseCode": "180006",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-180007",
@@ -16798,8 +16773,7 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26244",
@@ -17037,7 +17011,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "spotsLeft": 0,
-   "waitlist": false
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26254",
@@ -17423,7 +17397,8 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26270",
@@ -17470,7 +17445,8 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26272",
@@ -18943,7 +18919,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
    "spotsLeft": 0,
-   "waitlist": false
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26362",
@@ -19063,8 +19039,7 @@
    "price": 100.89,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26367",
@@ -19259,8 +19234,7 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26379",
@@ -19623,7 +19597,7 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 1
+   "spotsLeft": 3
   },
   {
    "id": "juan-de-fuca-26394",
@@ -19936,7 +19910,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "spotsLeft": 0,
-   "waitlist": false
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26412",
@@ -20247,8 +20221,7 @@
    "price": 100.89,
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26438",
@@ -20490,7 +20463,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "spotsLeft": 0,
-   "waitlist": false
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26451",
@@ -25593,7 +25566,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 7
+   "spotsLeft": 6
   },
   {
    "id": "panorama-207498",
@@ -26110,8 +26083,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "panorama-207523",
@@ -26184,8 +26156,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "panorama-207526",
@@ -26679,7 +26650,8 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-14",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "panorama-207692",
@@ -26900,8 +26872,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-14",
    "classCount": 10,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "panorama-207737",
@@ -26950,7 +26921,8 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "panorama-207743",
@@ -27024,8 +26996,7 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "panorama-207748",
@@ -27049,7 +27020,7 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 3
   },
   {
    "id": "panorama-207750",
@@ -27938,7 +27909,7 @@
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
    "classCount": 9,
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-34913",
@@ -28060,7 +28031,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "classCount": 8,
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-34918",
@@ -28228,7 +28199,8 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 5
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-34925",
@@ -28329,30 +28301,6 @@
    "spotsLeft": 2
   },
   {
-   "id": "seaparc-34929",
-   "name": "Swimmer 1",
-   "poolId": "seaparc",
-   "sessionId": "seaparc-winter-2027",
-   "categoryId": "swimmer",
-   "levels": [
-    "Swimmer 1"
-   ],
-   "ageMinMonths": 72,
-   "ageMaxMonths": 180,
-   "days": [
-    6
-   ],
-   "start": "09:00",
-   "durationMin": 30,
-   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
-   "courseCode": "34929",
-   "price": 76,
-   "startDate": "2027-01-10",
-   "endDate": "2027-03-07",
-   "classCount": 8,
-   "spotsLeft": 5
-  },
-  {
    "id": "seaparc-34930",
    "name": "Swimmer 1",
    "poolId": "seaparc",
@@ -28422,8 +28370,7 @@
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
    "classCount": 9,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-34933",
@@ -28520,7 +28467,8 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 4
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-34937",
@@ -28936,7 +28884,8 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-34994",
@@ -29229,32 +29178,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "classCount": 8,
-   "spotsLeft": 0,
-   "waitlist": true
-  },
-  {
-   "id": "seaparc-35007",
-   "name": "Preschool 3 - Orca",
-   "poolId": "seaparc",
-   "sessionId": "seaparc-winter-2027",
-   "categoryId": "preschool",
-   "levels": [
-    "Preschool 3"
-   ],
-   "ageMinMonths": 36,
-   "ageMaxMonths": 73,
-   "days": [
-    0
-   ],
-   "start": "12:30",
-   "durationMin": 30,
-   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
-   "courseCode": "35007",
-   "price": 85.5,
-   "startDate": "2027-01-04",
-   "endDate": "2027-03-08",
-   "classCount": 9,
-   "spotsLeft": 5
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-35008",
@@ -29378,7 +29302,8 @@
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35013",
@@ -29964,7 +29889,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-35038",
@@ -30283,7 +30208,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
    "classCount": 8,
-   "spotsLeft": 1
+   "spotsLeft": 5
   },
   {
    "id": "seaparc-35052",
@@ -30360,30 +30285,6 @@
    "spotsLeft": 1
   },
   {
-   "id": "seaparc-35121",
-   "name": "Preschool 3 - Orca",
-   "poolId": "seaparc",
-   "sessionId": "seaparc-winter-2027",
-   "categoryId": "preschool",
-   "levels": [
-    "Preschool 3"
-   ],
-   "ageMinMonths": 36,
-   "ageMaxMonths": 73,
-   "days": [
-    0
-   ],
-   "start": "17:00",
-   "durationMin": 30,
-   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
-   "courseCode": "35121",
-   "price": 85.5,
-   "startDate": "2027-01-04",
-   "endDate": "2027-03-08",
-   "classCount": 9,
-   "spotsLeft": 5
-  },
-  {
    "id": "seaparc-35123",
    "name": "Preschool 2 - Crab",
    "poolId": "seaparc",
@@ -30455,6 +30356,103 @@
    "endDate": "2027-03-09",
    "classCount": 10,
    "spotsLeft": 4
+  },
+  {
+   "id": "seaparc-35162",
+   "name": "Preschool 2 - Crab",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 2"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    6
+   ],
+   "start": "09:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35162",
+   "price": 76,
+   "startDate": "2027-01-10",
+   "endDate": "2027-03-07",
+   "classCount": 8,
+   "spotsLeft": 2
+  },
+  {
+   "id": "seaparc-35178",
+   "name": "Parent & Tot 3 - Seahorse",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "parent-tot",
+   "levels": [
+    "Parent & Tot 3"
+   ],
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "days": [
+    0
+   ],
+   "start": "12:30",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35178",
+   "price": 85.5,
+   "startDate": "2027-01-04",
+   "endDate": "2027-03-08",
+   "classCount": 9,
+   "spotsLeft": 3
+  },
+  {
+   "id": "seaparc-35180",
+   "name": "Preschool 4 - Sea Lion",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "preschool",
+   "levels": [
+    "Preschool 4"
+   ],
+   "ageMinMonths": 36,
+   "ageMaxMonths": 73,
+   "days": [
+    2
+   ],
+   "start": "17:00",
+   "durationMin": 30,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=aeaf9560-ea84-4c34-97c3-1a1d00d4b5f8&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35180",
+   "price": 95,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10,
+   "spotsLeft": 4
+  },
+  {
+   "id": "seaparc-35181",
+   "name": "Swimmer 5/6",
+   "poolId": "seaparc",
+   "sessionId": "seaparc-winter-2027",
+   "categoryId": "swimmer",
+   "levels": [
+    "Swimmer 5",
+    "Swimmer 6"
+   ],
+   "ageMinMonths": 72,
+   "ageMaxMonths": 204,
+   "days": [
+    2
+   ],
+   "start": "17:45",
+   "durationMin": 45,
+   "registrationUrl": "https://seaparcrecreation.perfectmind.com/22953/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=538328e3-1e86-4c04-8e17-b96088bd4f1d&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
+   "courseCode": "35181",
+   "price": 130,
+   "startDate": "2027-01-06",
+   "endDate": "2027-03-10",
+   "classCount": 10,
+   "spotsLeft": 8
   },
   {
    "id": "westhills-y-30643",
@@ -30659,7 +30657,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-9-30am---floater-3-5yrs/26457",
    "courseCode": "31190",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31191",
@@ -30703,7 +30703,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-00am---floater-3-5yrs/26459",
    "courseCode": "31192",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31193",
@@ -30816,7 +30818,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-9-30am---glider-3-5yrs/26464",
    "courseCode": "31197",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31198",
@@ -30860,7 +30864,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-00am---glider-3-5yrs/26466",
    "courseCode": "31199",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14"
+   "endDate": "2027-03-14",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31200",
@@ -30994,9 +31000,7 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---sunday-9-00am---divers-3-5yrs/26472",
    "courseCode": "31205",
    "startDate": "2027-01-17",
-   "endDate": "2027-03-14",
-   "spotsLeft": 0,
-   "waitlist": true
+   "endDate": "2027-03-14"
   },
   {
    "id": "westhills-y-31206",
@@ -31105,7 +31109,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-00pm---surfers-3-5yrs/26477",
    "courseCode": "31210",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31211",
@@ -31284,7 +31290,8 @@
    "courseCode": "31218",
    "startDate": "2027-01-17",
    "endDate": "2027-03-14",
-   "spotsLeft": 0
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31219",
@@ -31328,7 +31335,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-00pm---otter-6-12yrs/26487",
    "courseCode": "31220",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31221",
@@ -31462,7 +31471,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-00pm---seal-6-12yrs/26493",
    "courseCode": "31226",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31227",
@@ -31483,7 +31494,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-00pm---seal-6-12yrs/26494",
    "courseCode": "31227",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31228",
@@ -31640,7 +31653,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-00pm--dolphin-6-12yrs/26501",
    "courseCode": "31234",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31235",
@@ -31684,7 +31699,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---saturday-10-00am---swimmer-6-12yrs/26503",
    "courseCode": "31236",
    "startDate": "2027-01-16",
-   "endDate": "2027-03-13"
+   "endDate": "2027-03-13",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31237",
@@ -31774,7 +31791,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-00pm---swimmer-6-12yrs/26507",
    "courseCode": "31240",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31241",
@@ -31987,7 +32006,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-4-30pm---star-3-star-4-6-12yrs/26516",
    "courseCode": "31249",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31292",

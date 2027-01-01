@@ -1999,7 +1999,7 @@
    "courseCode": "177881",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-177882",
@@ -2045,7 +2045,8 @@
    "courseCode": "177883",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-177887",
@@ -2140,7 +2141,7 @@
    "courseCode": "177890",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-177891",
@@ -3183,7 +3184,8 @@
    "courseCode": "178231",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178232",
@@ -3663,7 +3665,7 @@
    "courseCode": "178252",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-178253",
@@ -3799,7 +3801,7 @@
    "courseCode": "178258",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-178259",
@@ -4459,7 +4461,7 @@
    "courseCode": "178290",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-178291",
@@ -7721,7 +7723,7 @@
    "endDate": "2027-03-10",
    "classCount": 10,
    "spotsLeft": 0,
-   "waitlist": true
+   "waitlist": false
   },
   {
    "id": "esquimalt-68731",
@@ -8360,7 +8362,7 @@
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
    "classCount": 10,
-   "spotsLeft": 6
+   "spotsLeft": 5
   },
   {
    "id": "esquimalt-68765",
@@ -9402,7 +9404,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
    "classCount": 8,
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "esquimalt-68816",
@@ -11368,7 +11370,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "classCount": 8,
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "esquimalt-68993",
@@ -11482,7 +11484,7 @@
    "courseCode": "170616",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "gordon-head-170617",
@@ -11687,7 +11689,8 @@
    "courseCode": "170625",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-170626",
@@ -12026,7 +12029,7 @@
    "courseCode": "170893",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "gordon-head-170894",
@@ -14967,7 +14970,8 @@
    "courseCode": "179909",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-179911",
@@ -15331,8 +15335,7 @@
    "courseCode": "179989",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-179990",
@@ -16677,7 +16680,8 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "juan-de-fuca-26242",
@@ -17836,7 +17840,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26296",
@@ -21044,7 +21048,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "oak-bay-266246",
@@ -22363,7 +22367,8 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "oak-bay-266380",
@@ -25445,7 +25450,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "panorama-207468",
@@ -26851,7 +26856,7 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "panorama-207741",
@@ -26925,8 +26930,7 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "panorama-207746",
@@ -29061,7 +29065,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
    "classCount": 8,
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-35004",
@@ -30091,7 +30095,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 6
+   "spotsLeft": 5
   },
   {
    "id": "seaparc-35049",
@@ -31405,7 +31409,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-5-00pm---seal-6-12yrs/26493",
    "courseCode": "31226",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31227",

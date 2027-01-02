@@ -290,28 +290,6 @@
    "waitlist": true
   },
   {
-   "id": "commonwealth-177685",
-   "name": "Swimmer 4",
-   "poolId": "commonwealth",
-   "sessionId": "commonwealth-winter-2027",
-   "categoryId": "swimmer",
-   "levels": [
-    "Swimmer 4"
-   ],
-   "ageMinMonths": 60,
-   "ageMaxMonths": 156,
-   "days": [
-    0
-   ],
-   "start": "16:30",
-   "durationMin": 45,
-   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/scp---swim-for-life-swimmer-4/172680",
-   "courseCode": "177685",
-   "startDate": "2027-01-04",
-   "endDate": "2027-03-08",
-   "spotsLeft": 4
-  },
-  {
    "id": "commonwealth-177686",
    "name": "Swimmer 5",
    "poolId": "commonwealth",
@@ -1240,8 +1218,7 @@
    "courseCode": "177816",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-177817",
@@ -1492,29 +1469,6 @@
    "startDate": "2027-01-08",
    "endDate": "2027-03-05",
    "spotsLeft": 2
-  },
-  {
-   "id": "commonwealth-177831",
-   "name": "Sea Lion & Narwhal",
-   "poolId": "commonwealth",
-   "sessionId": "commonwealth-winter-2027",
-   "categoryId": "preschool",
-   "levels": [
-    "Preschool 4",
-    "Preschool 5"
-   ],
-   "ageMinMonths": 36,
-   "ageMaxMonths": 72,
-   "days": [
-    4
-   ],
-   "start": "16:00",
-   "durationMin": 30,
-   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/scp---swim-for-life-sea-lion-narwhal/172826",
-   "courseCode": "177831",
-   "startDate": "2027-01-08",
-   "endDate": "2027-03-05",
-   "spotsLeft": 3
   },
   {
    "id": "commonwealth-177837",
@@ -1837,29 +1791,6 @@
    "waitlist": true
   },
   {
-   "id": "commonwealth-177873",
-   "name": "Jellyfish & Goldfish",
-   "poolId": "commonwealth",
-   "sessionId": "commonwealth-winter-2027",
-   "categoryId": "parent-tot",
-   "levels": [
-    "Parent & Tot 1",
-    "Parent & Tot 2"
-   ],
-   "ageMinMonths": 4,
-   "ageMaxMonths": 24,
-   "days": [
-    1
-   ],
-   "start": "18:30",
-   "durationMin": 30,
-   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/scp---swim-for-life-jellyfish-goldfish/172868",
-   "courseCode": "177873",
-   "startDate": "2027-01-05",
-   "endDate": "2027-03-09",
-   "spotsLeft": 5
-  },
-  {
    "id": "commonwealth-177874",
    "name": "Jellyfish & Goldfish",
    "poolId": "commonwealth",
@@ -1976,7 +1907,7 @@
    "courseCode": "177880",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 4
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-177881",
@@ -1999,7 +1930,8 @@
    "courseCode": "177881",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-177882",
@@ -2164,7 +2096,8 @@
    "courseCode": "177891",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-177892",
@@ -2685,7 +2618,8 @@
    "courseCode": "178209",
    "startDate": "2027-01-02",
    "endDate": "2027-03-06",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178210",
@@ -3276,7 +3210,8 @@
    "courseCode": "178235",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178236",
@@ -3435,8 +3370,7 @@
    "courseCode": "178242",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178243",
@@ -4301,7 +4235,8 @@
    "courseCode": "178280",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "commonwealth-178281",
@@ -4483,7 +4418,7 @@
    "courseCode": "178291",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-178292",
@@ -5331,28 +5266,6 @@
    "waitlist": true
   },
   {
-   "id": "commonwealth-178361",
-   "name": "Swimmer 2",
-   "poolId": "commonwealth",
-   "sessionId": "commonwealth-winter-2027",
-   "categoryId": "swimmer",
-   "levels": [
-    "Swimmer 2"
-   ],
-   "ageMinMonths": 60,
-   "ageMaxMonths": 156,
-   "days": [
-    2
-   ],
-   "start": "19:30",
-   "durationMin": 30,
-   "registrationUrl": "https://ca.apm.activecommunities.com/saanich/Activity_Search/scp---swim-for-life-swimmer-2/173356",
-   "courseCode": "178361",
-   "startDate": "2027-01-06",
-   "endDate": "2027-03-10",
-   "spotsLeft": 4
-  },
-  {
    "id": "commonwealth-178362",
    "name": "Swimmer 2",
    "poolId": "commonwealth",
@@ -5986,8 +5899,7 @@
    "courseCode": "178392",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "commonwealth-178539",
@@ -6119,7 +6031,7 @@
    "courseCode": "180368",
    "startDate": "2027-01-03",
    "endDate": "2027-03-07",
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "commonwealth-180396",
@@ -6808,7 +6720,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "esquimalt-68687",
@@ -7203,8 +7115,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68706",
@@ -7648,8 +7559,7 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68728",
@@ -8338,7 +8248,7 @@
    "endDate": "2027-03-11",
    "classCount": 10,
    "spotsLeft": 0,
-   "waitlist": true
+   "waitlist": false
   },
   {
    "id": "esquimalt-68763",
@@ -8882,7 +8792,8 @@
    "startDate": "2027-01-08",
    "endDate": "2027-03-12",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "esquimalt-68792",
@@ -9777,7 +9688,7 @@
    "endDate": "2027-03-06",
    "classCount": 8,
    "spotsLeft": 0,
-   "waitlist": true
+   "waitlist": false
   },
   {
    "id": "esquimalt-68836",
@@ -9801,8 +9712,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
    "classCount": 8,
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "esquimalt-68837",
@@ -11172,7 +11082,8 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "classCount": 8,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "esquimalt-68984",
@@ -11917,8 +11828,7 @@
    "courseCode": "170871",
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-170873",
@@ -12096,8 +12006,7 @@
    "courseCode": "170896",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-170897",
@@ -12574,7 +12483,7 @@
    "courseCode": "170977",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 5
+   "spotsLeft": 2
   },
   {
    "id": "gordon-head-170989",
@@ -12778,8 +12687,7 @@
    "courseCode": "170997",
    "startDate": "2027-01-08",
    "endDate": "2027-03-12",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-170998",
@@ -12824,7 +12732,7 @@
    "courseCode": "170999",
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-171000",
@@ -14054,7 +13962,7 @@
    "courseCode": "179364",
    "startDate": "2027-01-08",
    "endDate": "2027-03-12",
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "gordon-head-179365",
@@ -14191,7 +14099,7 @@
    "courseCode": "179664",
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 4
+   "spotsLeft": 5
   },
   {
    "id": "gordon-head-179665",
@@ -14630,7 +14538,7 @@
    "courseCode": "179875",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "gordon-head-179877",
@@ -14858,7 +14766,8 @@
    "courseCode": "179899",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-179904",
@@ -14902,8 +14811,7 @@
    "courseCode": "179905",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-179907",
@@ -14925,7 +14833,7 @@
    "courseCode": "179907",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 6
+   "spotsLeft": 4
   },
   {
    "id": "gordon-head-179908",
@@ -14947,8 +14855,7 @@
    "courseCode": "179908",
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-179909",
@@ -15084,7 +14991,8 @@
    "courseCode": "179919",
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "gordon-head-179969",
@@ -15267,8 +15175,7 @@
    "courseCode": "179986",
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-179987",
@@ -15425,8 +15332,7 @@
    "courseCode": "179994",
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "gordon-head-179995",
@@ -15928,7 +15834,7 @@
    "courseCode": "180039",
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
-   "spotsLeft": 5
+   "spotsLeft": 4
   },
   {
    "id": "gordon-head-180044",
@@ -16656,8 +16562,7 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26241",
@@ -16680,8 +16585,7 @@
    "price": 112.1,
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26242",
@@ -17352,8 +17256,7 @@
    "price": 112.1,
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26270",
@@ -17816,8 +17719,7 @@
    "price": 177,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26295",
@@ -18052,8 +17954,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26306",
@@ -18175,8 +18076,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26311",
@@ -18634,8 +18534,7 @@
    "price": 112.1,
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26339",
@@ -19336,8 +19235,7 @@
    "price": 100.89,
    "startDate": "2027-01-09",
    "endDate": "2027-03-06",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26385",
@@ -19457,8 +19355,7 @@
    "price": 100.89,
    "startDate": "2027-01-04",
    "endDate": "2027-03-08",
-   "spotsLeft": 0,
-   "waitlist": true
+   "spotsLeft": 1
   },
   {
    "id": "juan-de-fuca-26390",
@@ -20882,30 +20779,6 @@
    "spotsLeft": 6
   },
   {
-   "id": "oak-bay-265939",
-   "name": "Oak Bay Intro Swimmer",
-   "poolId": "oak-bay",
-   "sessionId": "oak-bay-winter-2027",
-   "categoryId": "swimmer",
-   "levels": [
-    "Oak Bay Intro Swimmer"
-   ],
-   "ageMinMonths": 72,
-   "ageMaxMonths": 156,
-   "days": [
-    6
-   ],
-   "start": "09:00",
-   "durationMin": 30,
-   "registrationUrl": "https://oakbayrec.perfectmind.com/22950/Clients/BookMe4BookingPages/BookingCoursesPage?calendarId=2ed4865e-9b2b-4e1b-8b03-e5ecbbe3c32c&widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False",
-   "courseCode": "265939",
-   "price": 82,
-   "startDate": "2027-01-10",
-   "endDate": "2027-03-14",
-   "classCount": 10,
-   "spotsLeft": 6
-  },
-  {
    "id": "oak-bay-265941",
    "name": "Oak Bay Intro Swimmer",
    "poolId": "oak-bay",
@@ -21048,7 +20921,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "oak-bay-266246",
@@ -24858,7 +24731,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "oak-bay-266645",
@@ -25155,7 +25028,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 2
   },
   {
    "id": "panorama-207097",
@@ -25253,7 +25126,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "panorama-207102",
@@ -25277,7 +25150,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "panorama-207103",
@@ -25674,7 +25547,7 @@
    "startDate": "2027-01-09",
    "endDate": "2027-03-13",
    "classCount": 10,
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "panorama-207504",
@@ -27374,7 +27247,8 @@
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "panorama-207785",
@@ -27646,7 +27520,7 @@
    "startDate": "2027-01-10",
    "endDate": "2027-03-07",
    "classCount": 8,
-   "spotsLeft": 3
+   "spotsLeft": 2
   },
   {
    "id": "seaparc-34903",
@@ -28403,7 +28277,8 @@
    "startDate": "2027-01-06",
    "endDate": "2027-03-10",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-34936",
@@ -29875,7 +29750,8 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 1
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "seaparc-35039",
@@ -30070,7 +29946,7 @@
    "startDate": "2027-01-05",
    "endDate": "2027-03-09",
    "classCount": 10,
-   "spotsLeft": 4
+   "spotsLeft": 3
   },
   {
    "id": "seaparc-35048",
@@ -30145,7 +30021,7 @@
    "startDate": "2027-01-07",
    "endDate": "2027-03-11",
    "classCount": 10,
-   "spotsLeft": 2
+   "spotsLeft": 1
   },
   {
    "id": "seaparc-35051",
@@ -31296,7 +31172,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-30pm---otter-6-12yrs/26488",
    "courseCode": "31221",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31222",
@@ -31455,7 +31333,9 @@
    "registrationUrl": "https://ca.apm.activecommunities.com/vancouverislandy/Activity_Search/why-swim-lesson---wednesday-6-30pm---seal-6-12yrs/26495",
    "courseCode": "31228",
    "startDate": "2027-01-13",
-   "endDate": "2027-03-10"
+   "endDate": "2027-03-10",
+   "spotsLeft": 0,
+   "waitlist": true
   },
   {
    "id": "westhills-y-31229",
